@@ -1,0 +1,20 @@
+{
+ "files": {
+  "dictionary.json": {
+   "bytes": 21948,
+   "sha256": "79c0bc077605d52ec821a110790749fc6c28ce3eebac3955920c557b68c19a5b",
+   "version": 3
+  },
+  "phrases.json": {
+   "bytes": 32340,
+   "sha256": "0dc90b9ed4ad83f17f6bd36738f5b7d88f5e80042ebc34ff4f89ec84f6fc3501",
+   "version": 3
+  },
+  "receipt-rules.json": {
+   "bytes": 2253,
+   "sha256": "857b6d7178214bc5651325452e3a519bdc8710150fa1c77714a63445e5d67c2a",
+   "version": 1
+  }
+ },
+ "schema": 1
+}

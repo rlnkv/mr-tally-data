@@ -1,0 +1,162 @@
+{
+ "discountWords": [
+  "rabatt",
+  "preisvorteil",
+  "coupon",
+  "gutschein",
+  "aktion"
+ ],
+ "notProductWords": [
+  "tel",
+  "fax",
+  "ust",
+  "www",
+  "datum",
+  "zeit",
+  "vielen",
+  "danke",
+  "menge",
+  "artikel",
+  "posten",
+  "anzahl",
+  "rechnung",
+  "beleg",
+  "kasse",
+  "kassierer",
+  "bon",
+  "bonnr",
+  "bezeichnung",
+  "rabattaktion",
+  "preis"
+ ],
+ "paymentWords": [
+  "mastercard",
+  "visa",
+  "girocard",
+  "maestro",
+  "amex",
+  "american express",
+  "ec-karte",
+  "ec karte",
+  "ec-cash",
+  "kartenzahlung",
+  "barzahlung",
+  "kreditkarte",
+  "bar eur",
+  "bargeld",
+  "gegeben",
+  "zurück",
+  "rückgeld",
+  "rueckgeld",
+  "wechselgeld",
+  "kundenbeleg",
+  "zahlung",
+  "bezahlt",
+  "contactless",
+  "kontaktlos",
+  "karte",
+  "mwst",
+  "netto",
+  "brutto",
+  "steuer",
+  "umsatz",
+  "payback",
+  "erreichte",
+  "ersparnis",
+  "aktionsersparnis",
+  "punkte",
+  "punktestand",
+  "für diesen",
+  "lassen sie"
+ ],
+ "stores": [
+  {
+   "match": [
+    "edeka",
+    "e center",
+    "e-center",
+    "marktkauf"
+   ],
+   "name": "Edeka",
+   "notes": "Most important. Prices sit in a right-hand column with tax letters A/B; discounts are separate lines starting with a minus.",
+   "skipLines": [
+    "deutschlandcard",
+    "genussmomente"
+   ]
+  },
+  {
+   "match": [
+    "rewe"
+   ],
+   "name": "Rewe",
+   "skipLines": [
+    "rewe bonus",
+    "bonus-guthaben"
+   ]
+  },
+  {
+   "match": [
+    "lidl"
+   ],
+   "name": "Lidl",
+   "skipLines": [
+    "lidl plus"
+   ]
+  },
+  {
+   "match": [
+    "aldi"
+   ],
+   "name": "Aldi"
+  },
+  {
+   "match": [
+    "netto marken-discount",
+    "netto marken discount"
+   ],
+   "name": "Netto",
+   "notes": "The word 'netto' alone is also a tax line: only trust it as a store name at the very top."
+  },
+  {
+   "match": [
+    "penny"
+   ],
+   "name": "Penny"
+  },
+  {
+   "match": [
+    "kaufland"
+   ],
+   "name": "Kaufland"
+  },
+  {
+   "match": [
+    "dm-drogerie",
+    "dm drogerie"
+   ],
+   "name": "dm"
+  },
+  {
+   "match": [
+    "rossmann"
+   ],
+   "name": "Rossmann"
+  }
+ ],
+ "subtotalWords": [
+  "zwischensumme",
+  "zwischen-summe",
+  "subtotal"
+ ],
+ "totalWords": [
+  "summe",
+  "sume",
+  "gesamt",
+  "gesamtsumme",
+  "gesamtbetrag",
+  "rechnungsbetrag",
+  "total",
+  "zu zahlen",
+  "endbetrag"
+ ]
+}
