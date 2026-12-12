@@ -6,6 +6,7 @@
   "gutschein",
   "aktion"
  ],
+ "howWordsWork": "Words are found as whole words, in any letter case; a space matches any spaces. A * at the end means 'and anything after it' (preis* also finds Preisvorteil). totalWords may be anywhere in a line; subtotalWords and discountWords anywhere, even inside a longer word; paymentWords and notProductWords must START the line, unless they begin with a * (then anywhere). skipLines of a store are lines that are never products.",
  "notProductWords": [
   "tel",
   "fax",
@@ -26,8 +27,13 @@
   "bon",
   "bonnr",
   "bezeichnung",
-  "rabattaktion",
-  "preis"
+  "*rabattaktion",
+  "preis*",
+  "steuer",
+  "brutto",
+  "netto",
+  "stück",
+  "nr"
  ],
  "paymentWords": [
   "mastercard",
@@ -67,7 +73,21 @@
   "punkte",
   "punktestand",
   "für diesen",
-  "lassen sie"
+  "lassen sie",
+  "eckarte",
+  "ec cash",
+  "eccash",
+  "kredit",
+  "bar",
+  "geg",
+  "euro",
+  "ihr punktestand",
+  "basis",
+  "cash",
+  "change",
+  "tax",
+  "service charge",
+  "service chg"
  ],
  "stores": [
   {
@@ -99,8 +119,9 @@
     "lidl"
    ],
    "name": "Lidl",
+   "notes": "'Lidl Plus Rabatt' lines are real discounts: never skip them. Only the app advert is skipped.",
    "skipLines": [
-    "lidl plus"
+    "lidl plus app"
    ]
   },
   {
@@ -125,7 +146,8 @@
   },
   {
    "match": [
-    "kaufland"
+    "kaufland",
+    "kauf land"
    ],
    "name": "Kaufland"
   },
@@ -146,17 +168,22 @@
  "subtotalWords": [
   "zwischensumme",
   "zwischen-summe",
-  "subtotal"
+  "subtotal",
+  "sub total",
+  "subtt*"
  ],
  "totalWords": [
   "summe",
   "sume",
+  "sumne",
+  "sunme",
+  "sunne",
   "gesamt",
   "gesamtsumme",
   "gesamtbetrag",
   "rechnungsbetrag",
   "total",
-  "zu zahlen",
+  "zu zah*",
   "endbetrag"
  ]
 }

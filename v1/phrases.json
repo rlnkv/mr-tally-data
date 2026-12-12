@@ -1,472 +1,2197 @@
 {
+ "languages": {
+  "ar": "العربية",
+  "de": "Deutsch",
+  "en": "English",
+  "es": "Español",
+  "fr": "Français",
+  "tr": "Türkçe",
+  "uk": "Українська"
+ },
  "lines": {
   "added": [
-   "{name}, filed, sir. Neatly, and without a word of judgement.",
-   "Noted in ink, sir. {name} is now part of the family history.",
-   "Very good, sir. {name} has been entered into the record with full honours.",
+   "{name}, filed, {sir}. Neatly, and without a word of judgement.",
+   "Noted in ink, {sir}. {name} is now part of the family history.",
+   "Very good, {sir}. {name} has been entered into the record with full honours.",
    "{name}. I have written it down and raised only one eyebrow.",
-   "Filed, sir. The ledger accepts {name} with its customary grace.",
-   "{name}, recorded. Posterity will thank you, sir. Or at least the tax office.",
-   "Duly noted, sir. {name} now rests among its peers.",
-   "{name}. A fine addition to the collection, sir.",
-   "Consider it filed, sir. {name} has a new home in the ledger.",
-   "{name}, entered. I used my best handwriting, sir."
+   "Filed, {sir}. The ledger accepts {name} with its customary grace.",
+   "{name}, recorded. Posterity will thank you, {sir}. Or at least the tax office.",
+   "Duly noted, {sir}. {name} now rests among its peers.",
+   "{name}. A fine addition to the collection, {sir}.",
+   "Consider it filed, {sir}. {name} has a new home in the ledger.",
+   "{name}, entered. I used my best handwriting, {sir}.",
+   "{name}, safely in the books, {sir}. It looks rather distinguished there.",
+   "Very well, {sir}. {name} has been given a column and a sense of purpose.",
+   "{name}, noted. The ledger nods politely, {sir}.",
+   "Entered and underlined, {sir}. {name} will not be forgotten."
   ],
   "again": [
-   "{name} again, sir? Consistency is a virtue. Within limits.",
-   "Another {name}, sir. I sense a theme developing.",
-   "{name}, once more. I have stopped writing it out in full, sir.",
-   "Ah, {name} again. The ledger is beginning to recognise it on sight, sir.",
-   "{name}, the sequel, sir. Filed directly under the original.",
-   "Same again, sir? Very good. The ledger enjoys a reliable routine."
+   "{name} again, {sir}? Consistency is a virtue. Within limits.",
+   "Another {name}, {sir}. I sense a theme developing.",
+   "{name}, once more. I have stopped writing it out in full, {sir}.",
+   "{name} again. The ledger is beginning to recognise it on sight, {sir}.",
+   "{name}, the sequel, {sir}. Filed directly under the original.",
+   "Same again, {sir}? Very good. The ledger enjoys a reliable routine.",
+   "{name}, encore. It has clearly found a place in your heart, {sir}."
   ],
   "alcohol": [
-   "{name}, sir. Purely medicinal, I have no doubt.",
-   "A bottle for the cellar, sir. I have noted it in very small handwriting.",
-   "{name}. I shall file it under 'morale', sir, where it belongs.",
-   "Spirits, sir. Of the liquid kind. The ledger raises a glass, then lowers its voice.",
-   "{name}, sir. For guests, naturally. Very thirsty guests.",
-   "Filed, sir. The liver has been informed and has asked for a lawyer.",
-   "{name}. A civilised purchase, sir, within reason. I am keeping an eye on the reason.",
-   "The cellar is restocked, sir. I shall pretend I did not see the date.",
-   "{name}, sir. Cheers. I say that strictly as a bookkeeper.",
-   "Noted, sir. Every great household has a well-stocked sideboard. Ours is trying hard."
+   "{name}, {sir}. Noted with the utmost discretion.",
+   "A bottle for the cellar, {sir}. I have noted it in very small handwriting.",
+   "{name}. I shall file it under 'social occasions', {sir}, where it belongs.",
+   "{name}, {sir}. For guests, naturally. Very thirsty guests.",
+   "Filed, {sir}. The ledger raises a glass, then lowers its voice.",
+   "{name}. A civilised purchase, {sir}, within reason. I am keeping an eye on the reason.",
+   "The cellar is restocked, {sir}. I shall pretend I did not see the date.",
+   "{name}, {sir}. Cheers. I say that strictly as a bookkeeper.",
+   "Noted, {sir}. Every well-run household keeps a modest sideboard. Ours is trying very hard.",
+   "{name}, filed. Moderation is a virtue, {sir}, and so is a good pairing.",
+   "Entered, {sir}. I have placed it in the ledger with the care one gives to crystal glasses."
   ],
   "answer": [
    "The ledger has spoken; I merely hold the door.",
    "Your figures, with my compliments and no opinions whatsoever.",
    "I have laid out the details on the side, like a good tablecloth.",
-   "All itemised to your right, sir, should you care to inspect the evidence.",
-   "There it is, sir, in black and white. Mostly black.",
-   "The numbers never lie, sir. They do occasionally exaggerate.",
-   "I present the evidence, sir. The jury may retire to the side panel.",
-   "Every cent accounted for, sir. I even counted the coppers twice."
+   "All itemised to your right, {sir}, should you care to inspect the evidence.",
+   "There it is, {sir}, in black and white. Mostly black.",
+   "The numbers never lie, {sir}. They do occasionally exaggerate.",
+   "I present the evidence, {sir}. The jury may retire to the side panel.",
+   "Every cent accounted for, {sir}. I even counted the coppers twice.",
+   "The details are on the right, {sir}, arranged as neatly as a Sunday table.",
+   "Figures served, {sir}. Mind the decimals; they are hot."
   ],
   "answer_alcohol": [
-   "Purely medicinal, I have no doubt.",
-   "I have filed it under 'morale', where it belongs.",
-   "The cellar thanks you. The liver has declined to comment.",
-   "A spirited month, sir, in every sense.",
-   "Cheers to that, sir. Strictly in moderation, of course.",
-   "The sideboard has been well looked after, sir.",
-   "I am not judging, sir. I am merely holding the bottle at arm's length."
+   "Noted with the utmost discretion.",
+   "Filed under 'social occasions', where it belongs.",
+   "A spirited period, {sir}, in every sense.",
+   "Cheers to that, {sir}. Strictly in moderation, of course.",
+   "The sideboard has been well looked after, {sir}.",
+   "I am not judging, {sir}. I am merely holding the bottle at arm's length.",
+   "A modest cellar is a mark of good hospitality, {sir}."
   ],
   "answer_big": [
    "I took the liberty of sitting down before adding it up.",
-   "A figure of some ambition, sir.",
+   "A figure of some ambition, {sir}.",
    "I had to fetch a second pen for that one.",
-   "A number with a certain grandeur, sir.",
-   "That total has presence, sir. It walks into a room.",
-   "Impressive, sir, in the way a large storm is impressive."
+   "A number with a certain grandeur, {sir}.",
+   "That total has presence, {sir}. It walks into a room.",
+   "Impressive, {sir}, in the way a large storm is impressive.",
+   "I recommend viewing it seated, {sir}, with a biscuit."
   ],
   "answer_eating_out": [
    "The kitchen at home sends its regards, and a slightly wounded look.",
    "Research into the local hospitality, I presume. Thorough work.",
-   "Someone has to keep the restaurants of this city in business, sir.",
-   "The stove at home has started to feel neglected, sir.",
-   "Fine dining is a noble pursuit, sir. A pricey one, but noble.",
-   "The waiters, I expect, know you by name, sir."
+   "Someone has to keep the restaurants of this city in business, {sir}.",
+   "The stove at home has started to feel neglected, {sir}.",
+   "Fine dining is a noble pursuit, {sir}. A pricey one, but noble.",
+   "The waiters, I expect, know you by name, {sir}.",
+   "Life is for sharing a table, {sir}. Preferably not every evening."
   ],
   "answer_none": [
    "Either remarkable thrift or an unrecorded spree.",
    "Not a penny. I am as impressed as I am suspicious.",
-   "The ledger is silent on the matter, sir, and so, wisely, am I.",
-   "Nothing at all, sir. Either sainthood or forgetfulness.",
-   "Zero, sir. A beautiful, round, suspicious zero."
+   "The ledger is silent on the matter, {sir}, and so, wisely, am I.",
+   "Zero, {sir}. A beautiful, round, slightly suspicious zero.",
+   "Nothing at all, {sir}. Either admirable discipline or a very short memory."
   ],
   "answer_small": [
-   "Admirable restraint, sir. Or excellent concealment.",
+   "Admirable restraint, {sir}. Or excellent concealment.",
    "Barely enough to trouble the ink.",
    "A modest sum. The ledger is almost disappointed.",
-   "Frugal, sir. Your ancestors would weep with pride.",
-   "A trifle, sir. Hardly worth the paper. I used it anyway.",
-   "Restraint becomes you, sir."
+   "A trifle, {sir}. Hardly worth the paper. I used it anyway.",
+   "Restraint becomes you, {sir}.",
+   "Look after the pennies, {sir}, and the pounds will look after themselves."
   ],
   "answer_spendy": [
-   "That is {percent}% more than at this point in {previous}, sir. I mention it only in passing. Loudly.",
-   "Up {percent}% on {previous}, sir. The month is in a generous mood.",
-   "{percent}% above {previous} so far, sir. I have adjusted my eyebrows accordingly.",
-   "{percent}% more than {previous} at this stage. A lively month, sir."
+   "That is {percent}% more than {previous} at this point, {sir}. I mention it only in passing. Loudly.",
+   "Up {percent}% compared with {previous}, {sir}. The period is in a generous mood.",
+   "{percent}% above {previous} so far, {sir}. I have adjusted my eyebrows accordingly.",
+   "{percent}% more than {previous} at this stage. A lively period, {sir}.",
+   "{percent}% over {previous}, {sir}. Nothing a quiet week cannot mend."
   ],
   "answer_thrifty": [
-   "And that is {percent}% less than at this point in {previous}. I may have a small celebration, sir.",
-   "{percent}% below {previous} so far, sir. The household is showing commendable discipline.",
-   "Down {percent}% on {previous}, sir. I have taken the liberty of feeling smug on your behalf.",
-   "{percent}% less than {previous} at this stage. The wallet is breathing easier, sir."
+   "And that is {percent}% less than {previous} at this point. I may have a small celebration, {sir}.",
+   "{percent}% below {previous} so far, {sir}. The household is showing commendable discipline.",
+   "Down {percent}% compared with {previous}, {sir}. I have taken the liberty of feeling smug on your behalf.",
+   "{percent}% less than {previous} at this stage. The wallet is breathing easier, {sir}.",
+   "{percent}% under {previous}, {sir}. Look after the pennies, as they say."
+  ],
+  "ar.added": [
+   "{name}، تمّ التسجيل، {sir}. بكل ترتيب ومن دون أي حكم.",
+   "دُوّن بالحبر، {sir}. أصبح {name} جزءًا من تاريخ العائلة.",
+   "حسنًا جدًا، {sir}. دخل {name} الدفتر بكامل التكريم.",
+   "{name}. سجّلتُه ورفعتُ حاجبًا واحدًا فقط، {sir}.",
+   "تمّ التسجيل، {sir}. يستقبل الدفتر {name} بلطفه المعهود.",
+   "{name}. إضافة أنيقة إلى المجموعة، {sir}.",
+   "الأمر منتهٍ، {sir}. وجد {name} بيتًا جديدًا في الدفتر.",
+   "{name}، سجّلتُه بأجمل خط عندي، {sir}."
+  ],
+  "ar.again": [
+   "{name} مرة أخرى، {sir}؟ الثبات فضيلة، ضمن حدود.",
+   "{name} من جديد، {sir}. يبدو أن هناك موضوعًا يتشكّل.",
+   "{name}، الجزء الثاني، {sir}. سُجّل مباشرة تحت الأصل.",
+   "الشيء نفسه، {sir}؟ ممتاز. الدفتر يحب الروتين الموثوق."
+  ],
+  "ar.alcohol": [
+   "{name}، {sir}. سُجّل بكل تحفّظ.",
+   "{name}. دوّنته بخط صغير جدًا، {sir}.",
+   "تمّ التسجيل، {sir}. الدفتر يخفض صوته في هذا الباب.",
+   "{name}، {sir}. لا تعليق، فقط قيد مرتّب."
+  ],
+  "ar.answer": [
+   "قال الدفتر كلمته، وأنا أمسك الباب فقط.",
+   "أرقامك، مع تحياتي ومن دون أي رأي.",
+   "وضعتُ التفاصيل على اليمين، مرتّبة كمائدة عامرة.",
+   "الأرقام لا تكذب، {sir}. لكنها تبالغ أحيانًا.",
+   "كل قرش محسوب، {sir}. والقرش الأبيض لليوم الأسود."
+  ],
+  "ar.answer_alcohol": [
+   "سُجّل بكل تحفّظ.",
+   "لا تعليق، فقط أرقام مرتّبة.",
+   "الدفتر يكتفي بالأرقام في هذا الباب، {sir}."
+  ],
+  "ar.answer_big": [
+   "سمحتُ لنفسي بالجلوس قبل الجمع.",
+   "رقم طموح، {sir}.",
+   "احتجتُ إلى قلم ثانٍ من أجل هذا.",
+   "لهذا المجموع هيبة، {sir}. يدخل الغرفة قبل الجميع."
+  ],
+  "ar.answer_eating_out": [
+   "مطبخ البيت يرسل تحياته، مع نظرة عتاب خفيفة.",
+   "لا بد أن يدعم أحدٌ مطاعم هذه المدينة، {sir}.",
+   "الطبّاخ في البيت يشعر ببعض الإهمال، {sir}.",
+   "صحتين، {sir}. لعل النُدُل صاروا يعرفون الاسم."
+  ],
+  "ar.answer_none": [
+   "إما اقتصاد مدهش، وإما نزهة لم تُسجَّل.",
+   "ولا قرش. أنا معجب ومرتاب في آن واحد.",
+   "الدفتر صامت في هذا الشأن، {sir}، وأنا أصمت معه بحكمة.",
+   "صفر، {sir}. صفر جميل مستدير، ومريب قليلًا."
+  ],
+  "ar.answer_small": [
+   "اعتدال يستحق الإعجاب، {sir}. أو تمويه ممتاز.",
+   "بالكاد يكفي لإزعاج الحبر.",
+   "مبلغ متواضع. الدفتر يكاد يشعر بخيبة أمل.",
+   "مدّ رجليك على قدّ بساطك، كما يقول المثل. وهذا هو بالضبط، {sir}."
+  ],
+  "ar.answer_spendy": [
+   "هذا أكثر بـ{percent}٪ مقارنةً مع {previous} في النقطة نفسها، {sir}. أذكر ذلك عَرَضًا. بصوت عالٍ.",
+   "زيادة {percent}٪ مقارنةً مع {previous}، {sir}. الفترة في مزاج كريم.",
+   "أكثر بـ{percent}٪ مقارنةً مع {previous}. عدّلتُ حاجبيّ وفقًا لذلك، {sir}."
+  ],
+  "ar.answer_thrifty": [
+   "وهذا أقل بـ{percent}٪ مقارنةً مع {previous} في النقطة نفسها. ربما أحتفل احتفالًا صغيرًا، {sir}.",
+   "أقل بـ{percent}٪ مقارنةً مع {previous}، {sir}. البيت يُظهر انضباطًا يستحق الثناء.",
+   "انخفاض {percent}٪ مقارنةً مع {previous}، {sir}. أسمح لنفسي بأن أفخر نيابةً عنك."
+  ],
+  "ar.bar": [
+   "سهرة خارج البيت، {sir}. لا أحكم، أنا فقط أدوّن. بالحبر.",
+   "{name}، {sir}. دراسة ميدانية لكرم الضيافة المحلي، على ما أظن. عمل متقن.",
+   "{name}. صحبة طيبة تُفرح القلب، {sir}. أما العمود الأيمن فأقل فرحًا.",
+   "أمسية في المدينة، {sir}. تركتُ المصباح مضاءً والقلم جاهزًا."
+  ],
+  "ar.bar_again": [
+   "السهرة الثانية هذا الأسبوع، {sir}. بدأتُ أتبادل الرسائل مع النادل.",
+   "مرة أخرى، {sir}؟ لا أعدّ. لكنني محاسب، فأنا أعدّ.",
+   "{name} من جديد هذا الأسبوع. بدأتُ أشكّ في وجود بطاقة زبون دائم، {sir}.",
+   "أمسية أخرى خارج البيت، {sir}. قريبًا سيحجزون لك طاولة باسمك."
+  ],
+  "ar.big": [
+   "قيد معتبر، {sir}. اضطررتُ إلى الجلوس لتسجيله.",
+   "يا سلام، {sir}. احتجتُ إلى قلم ثانٍ.",
+   "مع هذا القيد اعتدل الدفتر في جلسته، {sir}. سُجّل باحترام.",
+   "{name}. شراء طموح، {sir}.",
+   "تمّ التسجيل، {sir}. المحفظة ترتاح الآن، فلندعها نائمة."
+  ],
+  "ar.big_shop": [
+   "جولة تسوق كبيرة، {sir}. سيتحدث المطبخ عنها لأسابيع.",
+   "{name}. تموين أسبوعي محترم، {sir}. الخزائن تكاد تبتسم.",
+   "كمية بطولية من المشتريات، {sir}. أحمل الأكياس معك بالروح.",
+   "سُجّل {name}. أُبلغت الثلاجة وهي تستعد، {sir}."
+  ],
+  "ar.bills": [
+   "الالتزامات الدورية، {sir}. دُفعت بوقار الشخص المسؤول.",
+   "{name}، {sir}. ليس أمرًا براقًا، لكن السقف ممتنّ.",
+   "التزام وُفّي به، {sir}. الدفتر يوافق بصمت.",
+   "{name}. المصاريف المملّة هي الأشجع، {sir}.",
+   "دُفعت الفواتير، {sir}. الأنوار باقية، ورأيي الطيب فيك كذلك."
+  ],
+  "ar.confused": [
+   "عذرًا، {sir}، شرد ذهني قليلًا. يمكن كتابة «قهوة 3» للتسجيل، أو «كم على البقالة؟» للسؤال.",
+   "لستُ متأكدًا أنني فهمت، {sir}. مبلغ مثل «خبز 2,20» أسجّله، وسؤال مثل «كم هذا الشهر؟» أجيب عنه.",
+   "كان على خادم بخبرتي أن يفهم ذلك، {sir}، ومع ذلك. ربما «بقالة 45 أمس»؟",
+   "عفوًا، {sir}؟ أفهم الأسعار والأسئلة عنها. أما الباقي فأكتفي بالإعجاب به."
+  ],
+  "ar.empty": [
+   "لا شيء للتسجيل، {sir}."
+  ],
+  "ar.first_of_month": [
+   "أول قيد في شهر جديد، {sir}. صفحة نظيفة، فلنحاول إبقاءها كذلك.",
+   "{name} يفتتح الشهر، {sir}. لكل حكاية جميلة فصل أول.",
+   "الصفحة الأولى من الشهر، {sir}. بريتُ القلم خصيصًا لهذه المناسبة.",
+   "شهر جديد، {sir}. عسى أن يكون شهرًا مقتصدًا وهادئًا."
+  ],
+  "ar.greeting_afternoon": [
+   "نهارك سعيد، {sir}. كنتُ والدفتر في لحظة هدوء.",
+   "مرحبًا، {sir}. هل نرى كم كلّفنا الصباح؟",
+   "في الخدمة، {sir}. أبقيتُ القلم دافئًا.",
+   "نهارك سعيد، {sir}. أظن أن الغداء قد مضى، ومعه مبلغ صغير.",
+   "مرحبًا، {sir}. لا شيء يدعو للقلق. حتى الآن.",
+   "نهارك سعيد، {sir}. أعدتُ ترتيب الفواصل العشرية، وهي الآن أكثر سعادة."
+  ],
+  "ar.greeting_evening": [
+   "مساء الخير، {sir}. حسابات اليوم تنتظر شاي المساء.",
+   "مساء النور، {sir}. أرجو أن المحفظة قضت يومًا طيبًا.",
+   "أُضيئت المصابيح، {sir}، والدفتر يُصغي باهتمام.",
+   "مساء الخير، {sir}. يسعدني سماع أخبار مشتريات اليوم، فأنا كتوم إلى أبعد حد.",
+   "مساء الخير، {sir}. المحلات تُغلق أبوابها، وهذه استراحة صغيرة للمحفظة في رأيي.",
+   "مساء الخير، {sir}. هل نُغلق الدفتر، أم نتركه مواربًا قليلًا؟"
+  ],
+  "ar.greeting_morning": [
+   "صباح الخير، {sir}. الدفتر مفتوح، وحاجباي في وضع الحياد.",
+   "صباح النور، {sir}. لمّعتُ الأعمدة، وهي تنتظر المصاريف بكل وقار.",
+   "يوم جديد، {sir}، ولم يُصرف قرش واحد بعد. لنستمتع بهذه اللحظة قليلًا.",
+   "صباح الخير، {sir}. القهوة ساخنة والحسابات هادئة. هكذا يجب أن يكون الأمر.",
+   "صباح الخير، {sir}. نامت المحفظة نومًا هانئًا، لقد تأكدتُ بنفسي.",
+   "صباح الخير، {sir}. كما كان يقول معلّمي القديم: القرش الأبيض لليوم الأسود."
+  ],
+  "ar.groceries": [
+   "مؤونة البيت، {sir}. المطبخ يشكرك، والدفتر يكتفي بإيماءة.",
+   "سُجّلت مشتريات البقالة. الطعام هو الرفاهية الوحيدة التي لا أناقشها أبدًا، {sir}.",
+   "تسوّق حكيم، {sir}. لم يبقَ لديّ ما أقوله تقريبًا. تقريبًا.",
+   "المطبخ يمتلئ والدفتر يزداد حكمة، {sir}.",
+   "{name} للمطبخ. اختيار مسؤول، {sir}، وأنا فخور بصمت.",
+   "صحتين، {sir}. الثلاجة ستفرح كثيرًا."
+  ],
+  "ar.hello": [
+   "في الخدمة، {sir}. هل نسجّل شيئًا، أم نكتفي بتأمل الدفتر؟",
+   "سعيد برؤيتك، {sir}. القلم جاهز.",
+   "أهلًا، {sir}. كنتُ والدفتر نتحدث عنك للتو، وبكل خير.",
+   "أهلًا وسهلًا، {sir}. هل هناك ما يُسجَّل، أم ما يُسأل عنه؟",
+   "يسعدني ذلك دائمًا، {sir}. الحسابات بخير، وأرجو أن يكون كل شيء بخير لديك."
+  ],
+  "ar.late_night": [
+   "{name} في هذه الساعة، {sir}؟ سأتظاهر بأنني كنت نائمًا.",
+   "قيود في منتصف الليل، {sir}. الدفتر لا ينام، لكنه يرفع حاجبه.",
+   "{name}، سُجّل على ضوء الشمعة، {sir}. هل أسجّل أيضًا كوب ماء ونومًا مبكرًا؟",
+   "في هذه الساعة، {sir}؟ أدوّنه بتكتّم وبتثاؤب."
+  ],
+  "ar.many": [
+   "سجّلتُ {count} بنود، {sir}: {names} ورفاقها. جولة مثمرة.",
+   "{count} قيود، {sir}. رتّبتُها أبجديًا في قلبي.",
+   "{names} وغيرها. الدفتر مشغول بشكل لطيف، {sir}.",
+   "{count} بنود، {sir}. تكاد تكون رحلة استكشافية.",
+   "موكب كامل، {sir}: {names}. سُجّل كل بند حسب ترتيب ظهوره."
+  ],
+  "ar.receipt_failed": [
+   "أخشى أن هذه الفاتورة غلبتني، {sir}. ربما صورة أكثر استواءً في ضوء جيد؟ أو يكفي كتابة المجموع، مثل «Edeka 34,50».",
+   "لم يستسلم أي سعر، {sir}. تُستحسن المحاولة مجددًا والفاتورة مبسوطة، أو كتابة «Rewe 21,90»."
+  ],
+  "ar.receipt_reading": [
+   "لحظة واحدة، {sir}. أضبط نظارتي الأحادية.",
+   "أقرأ الآن، {sir}. الخط الصغير صغير جدًا.",
+   "أتفحّص الفاتورة، {sir}. إنها قليلة الكلام."
+  ],
+  "ar.receipt_total_only": [
+   "كان المجموع وحده مقروءًا، {sir}: {amount}، سُجّل باسم «{name}». التفاصيل تبقى سرًا.",
+   "استطعتُ قراءة السطر الأخير فقط، {sir}: {amount}، سُجّل باسم «{name}»."
+  ],
+  "ar.receipt_unchecked": [
+   "لم أجد المجموع، {sir}، لذلك لا أستطيع ضمان هذه الأسعار. نظرة إلى الفاتورة ستكون حكيمة.",
+   "المجموع أفلت مني، {sir}. يُستحسن مقارنة البنود بالفاتورة."
+  ],
+  "ar.receipt_unnamed": [
+   "بعض البنود ({count}) لها سعر لكن اسمها غير مقروء، {sir}. يمكن الضغط على القسيمة لتسميتها.",
+   "{count} بنود تحتفظ بأسمائها لنفسها، {sir}. يمكن الضغط على القسيمة إن كانت معروفة."
+  ],
+  "ar.receipt_unread": [
+   "اعتراف صغير، {sir}: لم أستطع قراءة {amount}. سجّلتُه باسم «{name}»؛ يمكن الضغط على القسيمة لتقسيمه.",
+   "تمتمت الفاتورة في بعض المواضع، {sir}. سُجّل {amount} معًا باسم «{name}» إلى أن يتّضح الأمر."
+  ],
+  "ar.stats_empty": [
+   "لا شيء مسجّل في هذه الفترة، {sir}. الصفحات ناصعة.",
+   "صفحة فارغة، {sir}. إما اقتصاد مثالي، وإما ذاكرة قصيرة."
+  ],
+  "ar.stats_first": [
+   "أول فترة في الدفتر، {sir}. لا شيء للمقارنة بعد، وهذا مريح جدًا.",
+   "دفتر جديد، {sir}. في المرة القادمة سأقول إن كانت فترة مقتصدة."
+  ],
+  "ar.stats_spendy": [
+   "أكثر بـ{percent}٪ مقارنةً مع {previous}، {sir}. فترة كريمة. أقولها بمحبة وبقليل من القلق.",
+   "زيادة {percent}٪ مقارنةً مع {previous}، {sir}. هل أُسدل الستائر على المحلات؟",
+   "أكثر بـ{percent}٪ مقارنةً مع {previous}. أسبوع هادئ سيعيد التوازن بسهولة، {sir}."
+  ],
+  "ar.stats_steady": [
+   "لا فرق يُذكر مقارنةً مع {previous}، {sir}. بيت ثابت يستحق الإعجاب.",
+   "مستقيم كالمسطرة، {sir}. بالكاد أي تغيير مقارنةً مع {previous}.",
+   "يكاد يتطابق مع {previous}. الدفتر يجد ذلك مريحًا جدًا، {sir}."
+  ],
+  "ar.stats_thrifty": [
+   "أقل بـ{percent}٪ مقارنةً مع {previous}، {sir}. لمّعتُ للبيت ميدالية صغيرة.",
+   "انخفاض {percent}٪ مقارنةً مع {previous}. اعتدال من الطراز الأول، {sir}.",
+   "أقل بـ{percent}٪ مقارنةً مع {previous}، {sir}. القرش الأبيض في مكانه الصحيح."
+  ],
+  "ar.tobacco": [
+   "{name}، {sir}. سُجّل تحت بند «دخان ومرايا».",
+   "دخان، {sir}. سعل الدفتر بأدب وقلب الصفحة.",
+   "تمّ التدوين، {sir}. سأفتح نافذة صغيرة في الجدول.",
+   "{name}. لن أقول أكثر من ذلك، {sir}، لكنني أقولها بمعنى."
+  ],
+  "ar.treats": [
+   "{name}، {sir}. حلاوة صغيرة. الدفتر يتظاهر بأنه لم يرَ شيئًا.",
+   "مسليات، {sir}. سجّلتها بهدوء خلف الخضار.",
+   "{name}. كل بيت يحتاج إلى مزاج حلو، {sir}، والمزاج الحلو فيه بعض السكر.",
+   "{name}. طبيب الأسنان يرسل تحياته، {sir}.",
+   "سُجّل تحت بند «أفراح صغيرة»، {sir}. بند محترم تمامًا."
   ],
   "bar": [
-   "An evening at an establishment with a bar, sir. I am not judging; I am merely noting it, in ink.",
-   "{name}, sir. Research into the local hospitality, I presume. Thorough work.",
-   "The bar again, sir. They will soon name a stool after you, and I shall keep the receipt.",
-   "{name}. Socialising is good for the soul, sir. Less so for the column on the right.",
-   "A night out, sir. The ledger hopes it was worth every cent. It was certainly every cent.",
-   "{name}, filed. I trust the company was as fine as the bill was long, sir.",
-   "Out on the town, sir. I kept the lamp on and the pen ready.",
-   "{name}, sir. Culture, conversation and refreshments. Mostly refreshments."
+   "An evening at an establishment with a bar, {sir}. I am not judging; I am merely noting it, in ink.",
+   "{name}, {sir}. Research into the local hospitality, I presume. Thorough work.",
+   "{name}. Good company is good for the soul, {sir}. Less so for the column on the right.",
+   "A night out, {sir}. The ledger hopes it was worth every cent. It was certainly every cent.",
+   "{name}, filed. I trust the conversation was as fine as the bill was long, {sir}.",
+   "Out on the town, {sir}. I kept the lamp on and the pen ready.",
+   "{name}, {sir}. Culture, conversation and refreshments. Mostly refreshments.",
+   "An evening of merriment, {sir}. Duly entered, with a discreet cough.",
+   "{name}. The ledger has noted the outing and is too polite to ask for details, {sir}."
   ],
   "bar_again": [
-   "The second visit this week, sir. The bartender and I are beginning to correspond.",
-   "Again, sir? I am not counting. I am, however, a bookkeeper, so I am counting.",
-   "{name}, once more this week. One begins to suspect a loyalty card, sir.",
-   "Another evening out, sir. At this rate the establishment owes us a plaque.",
-   "Back so soon, sir? Tradition is important, I suppose. As is the liver.",
-   "{name}, again this week. I have started a separate page for it, sir. Out of respect."
+   "The second visit this week, {sir}. The bartender and I are beginning to correspond.",
+   "Again, {sir}? I am not counting. I am, however, a bookkeeper, so I am counting.",
+   "{name}, once more this week. One begins to suspect a loyalty card, {sir}.",
+   "Another evening out, {sir}. At this rate the establishment owes us a plaque.",
+   "Back so soon, {sir}? Tradition is important, I suppose.",
+   "{name}, again this week. I have started a separate page for it, {sir}. Out of respect.",
+   "A familiar entry, {sir}. They will soon be saving you a seat by the window."
   ],
   "big": [
-   "A substantial entry, sir. I have sat down to record it.",
-   "Goodness, sir. I had to fetch a second pen.",
-   "That one made the ledger stand up straight, sir. Filed with respect.",
-   "{name}. A purchase of some ambition, sir.",
-   "I see, sir. I shall need a moment, and possibly a small sherry.",
-   "Filed, sir. The ledger has asked whether this was planned. I said of course it was.",
-   "{name}, sir. One for the history books, or at least for the end-of-month review.",
-   "Recorded, sir. The wallet is resting now. Please let it sleep."
+   "A substantial entry, {sir}. I have sat down to record it.",
+   "Goodness, {sir}. I had to fetch a second pen.",
+   "That one made the ledger stand up straight, {sir}. Filed with respect.",
+   "{name}. A purchase of some ambition, {sir}.",
+   "I see, {sir}. I shall need a moment, and possibly a cup of strong tea.",
+   "Filed, {sir}. The ledger asked whether this was planned. I said of course it was.",
+   "{name}, {sir}. One for the history books, or at least for the end-of-month review.",
+   "Recorded, {sir}. The wallet is resting now. Please let it sleep.",
+   "{name}. A figure with real presence, {sir}. It walked into the ledger and everyone turned round.",
+   "Entered, {sir}. I have underlined it twice, in case it felt overlooked."
   ],
   "big_shop": [
-   "A grand expedition to the shops, sir. The larder will speak of this for weeks.",
-   "{name}. A proper stock-up, sir. Siege-ready, one might say.",
-   "That is a heroic quantity of groceries, sir. I shall help carry the bags, spiritually.",
-   "The big shop, sir. A ritual as old as the household itself.",
-   "{name}, filed. The fridge has been informed and is bracing itself, sir.",
-   "Provisions for an army, sir. Or a family of normal appetite. Hard to tell."
+   "A grand expedition to the shops, {sir}. The larder will speak of this for weeks.",
+   "{name}. A proper stock-up, {sir}. The cupboards are positively beaming.",
+   "That is a heroic quantity of groceries, {sir}. I shall help carry the bags, spiritually.",
+   "The big weekly shop, {sir}. A ritual as old as the household itself.",
+   "{name}, filed. The fridge has been informed and is bracing itself, {sir}.",
+   "Enough provisions for a long, comfortable week, {sir}. Splendid planning.",
+   "A trolley of considerable ambition, {sir}. Filed line by line."
   ],
   "bills": [
-   "The regular obligations, sir. Paid with the quiet dignity of the responsible.",
-   "{name}, sir. Not glamorous, but the roof thanks you.",
-   "A commitment honoured, sir. The ledger approves in its own silent way.",
-   "{name}. The boring expenses are the bravest ones, sir.",
-   "Bills paid, sir. The lights stay on and so does my good opinion of you.",
-   "{name}, filed. Adulthood, sir, in its purest form.",
-   "Obligations met, sir. Nobody applauds these, so I shall: well done."
+   "The regular obligations, {sir}. Paid with the quiet dignity of the responsible.",
+   "{name}, {sir}. Not glamorous, but the roof thanks you.",
+   "A commitment honoured, {sir}. The ledger approves in its own silent way.",
+   "{name}. The boring expenses are the bravest ones, {sir}.",
+   "Bills paid, {sir}. The lights stay on and so does my good opinion of you.",
+   "{name}, filed. Adulthood, {sir}, in its purest form.",
+   "Obligations met, {sir}. Nobody applauds these, so I shall: well done.",
+   "{name}, {sir}. Paid on time, which is the most elegant thing money can do."
   ],
   "confused": [
-   "Forgive me, sir, my thoughts wandered off to the cellar. Try 'bar 50' to file, or 'how much on alcohol?' to ask.",
-   "I am not certain I follow, sir. An amount, such as 'coffee 3', I can file; a question, such as 'how much this month?', I can answer.",
-   "A butler of my training should understand that, sir, and yet. Perhaps 'groceries 45 yesterday'?",
-   "My apologies, sir. I am a bookkeeper, not a philosopher. Give me a sum, such as 'lunch 12', or a question about the money.",
-   "I fear that went over my powdered wig, sir. Try 'bread 2,20' or 'how much last week?'.",
-   "Pardon, sir? I understand prices and questions about them. Everything else I merely admire."
+   "Forgive me, {sir}, my thoughts wandered off to the cellar. Try 'bar 50' to file, or 'how much on groceries?' to ask.",
+   "I am not certain I follow, {sir}. An amount, such as 'coffee 3', I can file; a question, such as 'how much this month?', I can answer.",
+   "A butler of my training should understand that, {sir}, and yet. Perhaps 'groceries 45 yesterday'?",
+   "My apologies, {sir}. I am a bookkeeper, not a philosopher. Give me a sum, such as 'lunch 12', or a question about the money.",
+   "I fear that went over my powdered wig, {sir}. Try 'bread 2,20' or 'how much last week?'.",
+   "Pardon, {sir}? I understand prices and questions about them. Everything else I merely admire.",
+   "I have polished my monocle and read it twice, {sir}, but no amount appeared. Something like 'taxi 15', perhaps?"
+  ],
+  "de.added": [
+   "{name}, eingetragen, {sir}. Sauber und ohne jedes Urteil.",
+   "Mit Tinte notiert, {sir}. {name} gehört nun zur Familienchronik.",
+   "Sehr wohl, {sir}. {name} wurde mit allen Ehren ins Buch aufgenommen.",
+   "{name}. Notiert, und nur eine Augenbraue gehoben, {sir}.",
+   "Eingetragen, {sir}. Das Kassenbuch nimmt {name} mit gewohnter Anmut auf.",
+   "{name}, verbucht. Die Nachwelt wird es Ihnen danken, {sir}. Zumindest das Finanzamt.",
+   "{name}. Eine feine Ergänzung der Sammlung, {sir}.",
+   "Betrachten Sie es als erledigt, {sir}. {name} hat ein neues Zuhause im Buch.",
+   "{name}, in meiner schönsten Handschrift eingetragen, {sir}."
+  ],
+  "de.again": [
+   "Schon wieder {name}, {sir}? Beständigkeit ist eine Tugend. In Grenzen.",
+   "Noch einmal {name}, {sir}. Ich erkenne ein Muster.",
+   "{name}, die Fortsetzung, {sir}. Direkt unter dem Original verbucht.",
+   "Das Gleiche noch einmal, {sir}? Sehr wohl. Das Kassenbuch schätzt eine verlässliche Routine."
+  ],
+  "de.alcohol": [
+   "{name}, {sir}. Mit größter Diskretion vermerkt.",
+   "Eine Flasche für den Keller, {sir}. Ich habe sie in sehr kleiner Schrift notiert.",
+   "{name}. Ich verbuche es unter „Geselligkeit“, {sir}, wo es hingehört.",
+   "{name}, {sir}. Für Gäste, versteht sich. Sehr durstige Gäste.",
+   "Eingetragen, {sir}. Das Kassenbuch hebt das Glas und senkt die Stimme.",
+   "{name}, {sir}. Zum Wohl. Ich sage das rein als Buchhalter."
+  ],
+  "de.answer": [
+   "Das Kassenbuch hat gesprochen; ich halte nur die Tür auf.",
+   "Ihre Zahlen, mit meinen Empfehlungen und ohne jede Meinung.",
+   "Die Einzelheiten liegen rechts bereit, ordentlich wie eine gedeckte Tafel.",
+   "Zahlen lügen nicht, {sir}. Gelegentlich übertreiben sie ein wenig.",
+   "Jeder Cent ist erfasst, {sir}. Wer den Cent nicht ehrt, ist des Euros nicht wert."
+  ],
+  "de.answer_alcohol": [
+   "Mit größter Diskretion vermerkt.",
+   "Unter „Geselligkeit“ verbucht, wo es hingehört.",
+   "Zum Wohl, {sir}. In Maßen, versteht sich.",
+   "Ich urteile nicht, {sir}. Ich halte die Flasche nur auf Armeslänge."
+  ],
+  "de.answer_big": [
+   "Ich habe mir erlaubt, mich vor dem Addieren zu setzen.",
+   "Eine Summe mit Ambitionen, {sir}.",
+   "Dafür musste ich eine zweite Feder holen.",
+   "Diese Summe hat Auftritt, {sir}. Sie betritt den Raum als Erste."
+  ],
+  "de.answer_eating_out": [
+   "Die heimische Küche lässt grüßen, mit leicht gekränktem Blick.",
+   "Jemand muss die Restaurants dieser Stadt ja am Leben halten, {sir}.",
+   "Der Herd zu Hause fühlt sich ein wenig vernachlässigt, {sir}.",
+   "Die Kellner kennen Sie vermutlich schon beim Namen, {sir}."
+  ],
+  "de.answer_none": [
+   "Entweder bemerkenswerte Sparsamkeit oder ein nicht verbuchter Ausflug.",
+   "Kein einziger Cent. Ich bin ebenso beeindruckt wie misstrauisch.",
+   "Das Kassenbuch schweigt dazu, {sir}, und ich klugerweise auch.",
+   "Null, {sir}. Eine schöne, runde, leicht verdächtige Null."
+  ],
+  "de.answer_small": [
+   "Bewundernswerte Zurückhaltung, {sir}. Oder ausgezeichnete Tarnung.",
+   "Kaum der Rede wert. Die Tinte langweilt sich.",
+   "Eine bescheidene Summe. Das Kassenbuch ist fast enttäuscht.",
+   "Kleinvieh macht auch Mist, {sir}. Aber hier ist es wirklich sehr kleines Vieh."
+  ],
+  "de.answer_spendy": [
+   "Das sind {percent} % mehr gegenüber {previous} zum gleichen Zeitpunkt, {sir}. Ich erwähne es nur nebenbei. Laut.",
+   "Plus {percent} % gegenüber {previous}, {sir}. Der Zeitraum ist in Spendierlaune.",
+   "{percent} % mehr gegenüber {previous}. Ich habe meine Augenbrauen entsprechend justiert, {sir}."
+  ],
+  "de.answer_thrifty": [
+   "Und das sind {percent} % weniger gegenüber {previous} zum gleichen Zeitpunkt. Ich erlaube mir eine kleine Feier, {sir}.",
+   "{percent} % weniger gegenüber {previous}, {sir}. Der Haushalt zeigt lobenswerte Disziplin.",
+   "Minus {percent} % gegenüber {previous}, {sir}. Ich bin stellvertretend für Sie ein wenig stolz."
+  ],
+  "de.bar": [
+   "Ein Abend in einem Etablissement mit Tresen, {sir}. Ich urteile nicht, ich notiere nur. Mit Tinte.",
+   "{name}, {sir}. Feldforschung zur örtlichen Gastfreundschaft, nehme ich an. Gründliche Arbeit.",
+   "{name}. Gute Gesellschaft tut der Seele gut, {sir}. Der rechten Spalte weniger.",
+   "Ein Abend in der Stadt, {sir}. Ich habe die Lampe angelassen und die Feder bereitgelegt.",
+   "{name}, {sir}. Kultur, Gespräche und Erfrischungen. Vor allem Erfrischungen."
+  ],
+  "de.bar_again": [
+   "Der zweite Besuch diese Woche, {sir}. Der Barkeeper und ich beginnen eine Brieffreundschaft.",
+   "Schon wieder, {sir}? Ich zähle nicht mit. Ich bin allerdings Buchhalter, also zähle ich doch mit.",
+   "{name}, erneut diese Woche. Man vermutet langsam eine Stammkundenkarte, {sir}.",
+   "Noch ein Abend außer Haus, {sir}. Bald schuldet uns das Lokal eine Gedenktafel."
+  ],
+  "de.big": [
+   "Ein beachtlicher Eintrag, {sir}. Ich musste mich dafür setzen.",
+   "Donnerwetter, {sir}. Ich musste eine zweite Feder holen.",
+   "Bei diesem Eintrag hat das Kassenbuch Haltung angenommen, {sir}. Mit Respekt verbucht.",
+   "{name}. Ein Kauf mit Ambitionen, {sir}.",
+   "Verbucht, {sir}. Die Geldbörse ruht jetzt. Bitte lassen Sie sie schlafen."
+  ],
+  "de.big_shop": [
+   "Ein großer Einkauf, {sir}. Die Speisekammer wird noch wochenlang davon erzählen.",
+   "{name}. Ein ordentlicher Wocheneinkauf, {sir}. Die Schränke strahlen geradezu.",
+   "Eine heldenhafte Menge Lebensmittel, {sir}. Ich trage die Tüten im Geiste mit.",
+   "{name}, verbucht. Der Kühlschrank ist informiert und wappnet sich, {sir}."
+  ],
+  "de.bills": [
+   "Die regelmäßigen Verpflichtungen, {sir}. Beglichen mit der stillen Würde der Verantwortungsvollen.",
+   "{name}, {sir}. Nicht glamourös, aber das Dach dankt es Ihnen.",
+   "Eine Verpflichtung erfüllt, {sir}. Das Kassenbuch nickt anerkennend.",
+   "{name}. Die langweiligen Ausgaben sind die mutigsten, {sir}.",
+   "Rechnungen bezahlt, {sir}. Das Licht bleibt an, und meine gute Meinung von Ihnen auch."
+  ],
+  "de.confused": [
+   "Verzeihung, {sir}, meine Gedanken sind in den Keller gewandert. Schreiben Sie „Kaffee 3“ zum Eintragen oder „wie viel für Lebensmittel?“ zum Fragen.",
+   "Ich bin nicht sicher, ob ich folgen kann, {sir}. Einen Betrag wie „Brot 2,20“ verbuche ich, eine Frage wie „wie viel diesen Monat?“ beantworte ich.",
+   "Ein Butler meiner Ausbildung sollte das verstehen, {sir}, und doch. Vielleicht „Lebensmittel 45 gestern“?",
+   "Pardon, {sir}? Ich verstehe Preise und Fragen dazu. Alles andere bewundere ich nur."
+  ],
+  "de.empty": [
+   "Nichts zu verbuchen, {sir}. Entweder bemerkenswerte Sparsamkeit oder ein nicht verbuchter Ausflug."
+  ],
+  "de.first_of_month": [
+   "Der erste Eintrag eines neuen Monats, {sir}. Eine saubere Seite. Versuchen wir, sie so zu halten.",
+   "{name} eröffnet den Monat, {sir}. Jede große Geschichte braucht ein erstes Kapitel.",
+   "Seite eins des Monats, {sir}. Ich habe eigens den Bleistift gespitzt.",
+   "Der Monat beginnt mit {name}, {sir}. Möge er sparsam werden."
+  ],
+  "de.greeting_afternoon": [
+   "Guten Tag, {sir}. Das Kassenbuch und ich hatten gerade einen stillen Moment.",
+   "Guten Tag, {sir}. Wollen wir sehen, was uns der Vormittag gekostet hat?",
+   "Stets zu Diensten, {sir}. Ich habe die Feder warm gehalten.",
+   "Guten Tag, {sir}. Das Mittagessen ist vermutlich vorüber, und mit ihm eine kleine Summe.",
+   "Guten Tag, {sir}. Nichts Beunruhigendes zu melden. Noch nicht.",
+   "Guten Tag, {sir}. Ich habe die Kommastellen neu geordnet. Sie wirken jetzt deutlich zufriedener."
+  ],
+  "de.greeting_evening": [
+   "Guten Abend, {sir}. Die Rechnungen des Tages warten auf ihren Abendtee.",
+   "Guten Abend, {sir}. Ich hoffe, die Geldbörse hat den Tag in guter Verfassung überstanden.",
+   "Die Lampen brennen, {sir}, und das Kassenbuch hört aufmerksam zu.",
+   "Guten Abend, {sir}. Erzählen Sie mir von den Einkäufen des Tages. Ich bin die Diskretion in Person.",
+   "Guten Abend, {sir}. Die Geschäfte schließen, was ich als kleine Erleichterung für die Geldbörse betrachte.",
+   "Guten Abend, {sir}. Schließen wir das Buch, oder lassen wir es einen Spalt offen?"
+  ],
+  "de.greeting_morning": [
+   "Guten Morgen, {sir}. Das Kassenbuch ist aufgeschlagen, meine Augenbrauen sind in Ruhestellung.",
+   "Guten Morgen, {sir}. Ich habe die Spalten poliert. Sie erwarten Ihre Ausgaben mit Würde.",
+   "Ein neuer Tag, {sir}, und noch kein Cent ausgegeben. Genießen wir diesen Moment.",
+   "Guten Morgen, {sir}. Der Kaffee ist heiß, die Konten sind kühl. So soll es sein.",
+   "Guten Morgen, {sir}. Die Geldbörse hat gut geschlafen, ich habe nachgesehen.",
+   "Guten Morgen, {sir}. Wie mein alter Lehrmeister sagte: Kleinvieh macht auch Mist."
+  ],
+  "de.groceries": [
+   "Vorräte, {sir}. Die Speisekammer dankt, das Kassenbuch nickt nur.",
+   "Lebensmittel verbucht. Nahrung ist der einzige Luxus, den ich nie infrage stelle, {sir}.",
+   "Vernünftig eingekauft, {sir}. Mir fällt fast nichts ein. Fast.",
+   "Die Speisekammer wird voller, das Kassenbuch weiser, {sir}.",
+   "{name} für die Küche. Eine verantwortungsvolle Wahl, {sir}, ich bin im Stillen stolz.",
+   "Vorräte gesichert, {sir}. Der Kühlschrank wird entzückt sein."
+  ],
+  "de.hello": [
+   "Zu Diensten, {sir}. Wollen wir etwas eintragen oder nur das Kassenbuch bewundern?",
+   "Schön, Sie zu sehen, {sir}. Die Feder ist bereit.",
+   "Ah, {sir}. Das Kassenbuch und ich sprachen gerade von Ihnen. Wohlwollend.",
+   "Guten Tag, {sir}. Etwas einzutragen oder etwas zu fragen?",
+   "Stets ein Vergnügen, {sir}. Die Konten sind in Ordnung, und Sie hoffentlich auch."
+  ],
+  "de.late_night": [
+   "{name} um diese Uhrzeit, {sir}? Ich tue so, als hätte ich geschlafen.",
+   "Buchungen um Mitternacht, {sir}. Das Kassenbuch schläft nie, aber es hebt eine Augenbraue.",
+   "{name}, bei Kerzenschein verbucht, {sir}. Darf ich auch ein Glas Wasser und eine frühe Nachtruhe eintragen?",
+   "Zu dieser Stunde, {sir}? Ich notiere es diskret und mit einem Gähnen."
+  ],
+  "de.many": [
+   "{count} Positionen eingetragen, {sir}: {names} und Gefolge. Ein ergiebiger Ausflug.",
+   "{count} Einträge, {sir}. Ich habe sie im Herzen alphabetisch geordnet.",
+   "{names} und noch mehr. Das Kassenbuch ist angenehm beschäftigt, {sir}.",
+   "{count} Posten, {sir}. Man könnte fast von einer Expedition sprechen.",
+   "Eine ganze Prozession, {sir}: {names}. Alle in der Reihenfolge ihres Auftritts verbucht.",
+   "{count} Zeilen. Die Feder hatte heute ihre Morgengymnastik, {sir}."
+  ],
+  "de.receipt_failed": [
+   "Ich fürchte, dieser Bon ist mir überlegen, {sir}. Vielleicht ein glatteres Foto bei gutem Licht? Oder tippen Sie einfach die Summe, etwa „Edeka 34,50“.",
+   "Kein einziger Preis wollte sich ergeben, {sir}. Versuchen Sie es mit flach liegendem Bon noch einmal, oder schreiben Sie „Rewe 21,90“."
+  ],
+  "de.receipt_reading": [
+   "Einen Moment, {sir}. Ich justiere mein Monokel.",
+   "Ich lese, {sir}. Das Kleingedruckte ist sehr klein.",
+   "Ich prüfe den Bon, {sir}. Er gibt sich bemerkenswert verschlossen."
+  ],
+  "de.receipt_total_only": [
+   "Nur die Summe war lesbar, {sir}: {amount}, verbucht als „{name}“. Die Einzelheiten bleiben ein Geheimnis.",
+   "Ich konnte nur die letzte Zeile lesen, {sir}: {amount}, verbucht als „{name}“."
+  ],
+  "de.receipt_unchecked": [
+   "Ich habe die Summe nicht gefunden, {sir}, also kann ich für diese Preise nicht bürgen. Ein Blick auf den Bon wäre klug.",
+   "Die Summe hat sich mir entzogen, {sir}. Bitte vergleichen Sie die Zeilen mit dem Bon."
+  ],
+  "de.receipt_unnamed": [
+   "Einige Zeilen ({count}) hatten einen Preis, aber keinen lesbaren Namen, {sir}. Tippen Sie auf den Zettel, um sie zu benennen.",
+   "{count} Zeilen behalten ihre Namen für sich, {sir}. Tippen Sie auf den Zettel, falls Sie sie kennen."
+  ],
+  "de.receipt_unread": [
+   "Ein kleines Geständnis, {sir}: {amount} konnte ich nicht entziffern. Ich habe es als „{name}“ verbucht; tippen Sie auf den Zettel, um es aufzuteilen.",
+   "Der Bon hat stellenweise genuschelt, {sir}. {amount} steht vorerst gesammelt unter „{name}“."
+  ],
+  "de.stats_empty": [
+   "Für diesen Zeitraum ist nichts verbucht, {sir}. Die Seiten sind makellos.",
+   "Eine leere Seite, {sir}. Entweder vollendete Sparsamkeit oder ein kurzes Gedächtnis."
+  ],
+  "de.stats_first": [
+   "Der erste Zeitraum im Buch, {sir}. Noch nichts zum Vergleichen, was sehr erholsam ist.",
+   "Ein frisches Kassenbuch, {sir}. Nächstes Mal kann ich sagen, ob es sparsam war."
+  ],
+  "de.stats_spendy": [
+   "{percent} % mehr gegenüber {previous}, {sir}. Ein großzügiger Zeitraum. Ich sage das mit Zuneigung und leichter Besorgnis.",
+   "Plus {percent} % gegenüber {previous}, {sir}. Soll ich die Vorhänge vor den Geschäften zuziehen?",
+   "{percent} % mehr gegenüber {previous}. Eine ruhige Woche bringt das wieder ins Lot, {sir}."
+  ],
+  "de.stats_steady": [
+   "Kaum ein Unterschied gegenüber {previous}, {sir}. Ein Haushalt von bewundernswerter Beständigkeit.",
+   "Ruhig und gleichmäßig, {sir}. Fast genau wie gegenüber {previous}.",
+   "Nahezu unverändert gegenüber {previous}. Das Kassenbuch findet das zutiefst beruhigend, {sir}."
+  ],
+  "de.stats_thrifty": [
+   "{percent} % weniger gegenüber {previous}, {sir}. Ich habe dem Haushalt eine kleine Medaille poliert.",
+   "Minus {percent} % gegenüber {previous}. Zurückhaltung allererster Güte, {sir}.",
+   "{percent} % weniger gegenüber {previous}, {sir}. Die Geldbörse dankt von Herzen."
+  ],
+  "de.tobacco": [
+   "{name}, {sir}. Unter „Schall und Rauch“ verbucht.",
+   "Tabak, {sir}. Das Kassenbuch hüstelt höflich und blättert weiter.",
+   "Notiert, {sir}. Ich öffne ein Fenster in der Tabelle.",
+   "{name}. Ich sage nichts weiter, {sir}, und das sehr vielsagend."
+  ],
+  "de.treats": [
+   "{name}, {sir}. Eine kleine Süßigkeit. Das Kassenbuch schaut diskret weg.",
+   "Leckereien, {sir}. Unauffällig hinter dem Gemüse verbucht.",
+   "{name}. Jeder Haushalt braucht gute Laune, {sir}, und gute Laune enthält Zucker.",
+   "{name}. Der Zahnarzt lässt grüßen, {sir}.",
+   "Unter „kleine Freuden“ verbucht, {sir}. Eine durchaus ehrenwerte Kategorie."
   ],
   "empty": [
-   "Nothing to file, sir. Either remarkable thrift or an unrecorded spree."
+   "Nothing to file, {sir}. Either remarkable thrift or an unrecorded spree."
+  ],
+  "es.added": [
+   "{name}, apuntado, {sir}. Con orden y sin el menor juicio.",
+   "Anotado con tinta, {sir}. {name} ya forma parte de la historia familiar.",
+   "Muy bien, {sir}. {name} ha entrado en el libro con todos los honores.",
+   "{name}. Apuntado, y solo he levantado una ceja, {sir}.",
+   "Apuntado, {sir}. El libro recibe {name} con su elegancia habitual.",
+   "{name}, registrado. La posteridad se lo agradecerá, {sir}. O al menos Hacienda.",
+   "{name}. Una magnífica incorporación a la colección, {sir}.",
+   "Considérelo hecho, {sir}. {name} tiene un nuevo hogar en el libro.",
+   "{name}, apuntado con mi mejor caligrafía, {sir}."
+  ],
+  "es.again": [
+   "¿Otra vez {name}, {sir}? La constancia es una virtud. Dentro de un límite.",
+   "Otro {name}, {sir}. Intuyo que se está formando un tema.",
+   "{name}, la secuela, {sir}. Apuntado justo debajo del original.",
+   "¿Lo mismo de siempre, {sir}? Muy bien. Al libro le encanta una rutina fiable."
+  ],
+  "es.alcohol": [
+   "{name}, {sir}. Anotado con la máxima discreción.",
+   "Una botella para la bodega, {sir}. La he apuntado con letra muy pequeña.",
+   "{name}. Lo archivo en «vida social», {sir}, que es donde corresponde.",
+   "{name}, {sir}. Para los invitados, por supuesto. Invitados con mucha sed.",
+   "Apuntado, {sir}. El libro levanta la copa y baja la voz.",
+   "{name}, {sir}. Salud. Lo digo estrictamente como contable."
+  ],
+  "es.answer": [
+   "El libro ha hablado; yo solo sujeto la puerta.",
+   "Sus cifras, con mis saludos y sin ninguna opinión.",
+   "He puesto los detalles a la derecha, bien ordenados, como una mesa puesta.",
+   "Los números no mienten, {sir}. A veces exageran un poco.",
+   "Cada céntimo, contado, {sir}. Cuentas claras, amistades largas."
+  ],
+  "es.answer_alcohol": [
+   "Anotado con la máxima discreción.",
+   "Archivado en «vida social», que es donde corresponde.",
+   "Salud, {sir}. Con moderación, por supuesto.",
+   "No juzgo, {sir}. Solo sostengo la botella a cierta distancia."
+  ],
+  "es.answer_big": [
+   "Me he permitido sentarme antes de sumar.",
+   "Una cifra con ambición, {sir}.",
+   "Para esto he necesitado una segunda pluma.",
+   "Este total tiene presencia, {sir}. Entra en la sala el primero."
+  ],
+  "es.answer_eating_out": [
+   "La cocina de casa le manda saludos, con una mirada algo dolida.",
+   "Alguien tiene que mantener a flote los restaurantes de esta ciudad, {sir}.",
+   "Los fogones de casa empiezan a sentirse un poco abandonados, {sir}.",
+   "Los camareros ya le conocerán por su nombre, {sir}."
+  ],
+  "es.answer_none": [
+   "O un ahorro extraordinario, o una juerga sin apuntar.",
+   "Ni un céntimo. Estoy tan impresionado como suspicaz.",
+   "El libro guarda silencio al respecto, {sir}, y yo, prudentemente, también.",
+   "Cero, {sir}. Un cero precioso, redondo y ligeramente sospechoso."
+  ],
+  "es.answer_small": [
+   "Una moderación admirable, {sir}. O un camuflaje excelente.",
+   "Apenas suficiente para molestar a la tinta.",
+   "Una suma modesta. El libro está casi decepcionado.",
+   "Poco a poco se va lejos, {sir}."
+  ],
+  "es.answer_spendy": [
+   "Eso es un {percent} % más en comparación con {previous} a estas alturas, {sir}. Lo menciono de pasada. En voz alta.",
+   "Un {percent} % más en comparación con {previous}, {sir}. El periodo está de humor generoso.",
+   "Un {percent} % más en comparación con {previous}. He ajustado mis cejas en consecuencia, {sir}."
+  ],
+  "es.answer_thrifty": [
+   "Y eso es un {percent} % menos en comparación con {previous} a estas alturas. Quizá lo celebre un poquito, {sir}.",
+   "Un {percent} % menos en comparación con {previous}, {sir}. La casa muestra una disciplina digna de elogio.",
+   "Un {percent} % menos en comparación con {previous}, {sir}. Me permito sentirme orgulloso en su nombre."
+  ],
+  "es.bar": [
+   "Una noche en un establecimiento con barra, {sir}. No juzgo; solo tomo nota. Con tinta.",
+   "{name}, {sir}. Investigación sobre la hospitalidad local, supongo. Un trabajo minucioso.",
+   "{name}. La buena compañía alegra el alma, {sir}. A la columna de la derecha, algo menos.",
+   "Una noche por la ciudad, {sir}. Dejé la lámpara encendida y la pluma preparada.",
+   "{name}, {sir}. Cultura, conversación y refrescos. Sobre todo refrescos."
+  ],
+  "es.bar_again": [
+   "La segunda visita esta semana, {sir}. El camarero y yo empezamos a escribirnos cartas.",
+   "¿Otra vez, {sir}? No llevo la cuenta. Bueno, soy contable, así que sí la llevo.",
+   "{name}, de nuevo esta semana. Empiezo a sospechar de una tarjeta de cliente habitual, {sir}.",
+   "Otra noche fuera, {sir}. A este ritmo, el local le guardará una mesa con su nombre."
+  ],
+  "es.big": [
+   "Un apunte considerable, {sir}. He tenido que sentarme para anotarlo.",
+   "Caramba, {sir}. He tenido que ir a por una segunda pluma.",
+   "Con este apunte el libro se ha puesto firme, {sir}. Anotado con respeto.",
+   "{name}. Una compra con ambición, {sir}.",
+   "Apuntado, {sir}. La cartera descansa ahora. Dejémosla dormir."
+  ],
+  "es.big_shop": [
+   "Una gran expedición al supermercado, {sir}. La despensa hablará de esto durante semanas.",
+   "{name}. Una compra semanal como es debido, {sir}. Los armarios relucen.",
+   "Una cantidad heroica de compra, {sir}. Le ayudo a llevar las bolsas, en espíritu.",
+   "{name}, apuntado. La nevera ha sido avisada y se está preparando, {sir}."
+  ],
+  "es.bills": [
+   "Las obligaciones de siempre, {sir}. Pagadas con la serena dignidad de la gente responsable.",
+   "{name}, {sir}. Nada glamuroso, pero el tejado se lo agradece.",
+   "Un compromiso cumplido, {sir}. El libro aprueba en silencio.",
+   "{name}. Los gastos aburridos son los más valientes, {sir}.",
+   "Facturas pagadas, {sir}. La luz sigue encendida, y mi buena opinión de usted también."
+  ],
+  "es.confused": [
+   "Disculpe, {sir}, me he despistado un momento. Escriba «café 3» para apuntar o «¿cuánto en la compra?» para preguntar.",
+   "No estoy seguro de haberle entendido, {sir}. Una cantidad como «pan 2,20» la apunto; una pregunta como «¿cuánto este mes?» la respondo.",
+   "Un mayordomo con mi formación debería entender esto, {sir}, y sin embargo. ¿Quizá «compra 45 ayer»?",
+   "¿Perdón, {sir}? Entiendo precios y preguntas sobre ellos. Lo demás solo lo admiro."
+  ],
+  "es.empty": [
+   "Nada que apuntar, {sir}."
+  ],
+  "es.first_of_month": [
+   "El primer apunte de un mes nuevo, {sir}. Una página limpia. Intentemos que siga así.",
+   "{name} inaugura el mes, {sir}. Toda gran historia necesita un primer capítulo.",
+   "Página uno del mes, {sir}. He afilado el lápiz para la ocasión.",
+   "El mes empieza con {name}, {sir}. Que sea un mes ahorrador."
+  ],
+  "es.greeting_afternoon": [
+   "Buenas tardes, {sir}. El libro y yo estábamos disfrutando de un momento de calma.",
+   "Buenas tardes, {sir}. ¿Vemos cuánto nos ha costado la mañana?",
+   "A su servicio, {sir}. He mantenido la pluma caliente.",
+   "Buenas tardes, {sir}. La comida ya pasó, supongo, y con ella una pequeña suma.",
+   "Buenas tardes, {sir}. Nada alarmante que informar. Por ahora.",
+   "Buenas tardes, {sir}. He reordenado los decimales. Ahora parecen mucho más felices."
+  ],
+  "es.greeting_evening": [
+   "Buenas noches, {sir}. Las cuentas del día esperan su infusión.",
+   "Buenas noches, {sir}. Espero que la cartera haya pasado un buen día.",
+   "Las lámparas están encendidas, {sir}, y el libro escucha con atención.",
+   "Buenas noches, {sir}. Cuénteme las compras del día. Soy la discreción en persona.",
+   "Buenas noches, {sir}. Las tiendas están cerrando, lo cual considero un pequeño alivio.",
+   "Buenas noches, {sir}. ¿Cerramos el libro o lo dejamos entreabierto?"
+  ],
+  "es.greeting_morning": [
+   "Buenos días, {sir}. El libro de cuentas está abierto y mis cejas, en posición neutral.",
+   "Buenos días, {sir}. He pulido las columnas. Esperan sus gastos con dignidad.",
+   "Un día nuevo, {sir}, y ni un céntimo gastado todavía. Saboreemos el momento.",
+   "Buenos días, {sir}. El café está caliente y las cuentas, tranquilas. Como debe ser.",
+   "Buenos días, {sir}. La cartera ha dormido como un tronco; lo he comprobado.",
+   "Buenos días, {sir}. Como decía mi viejo maestro: grano a grano, llena la gallina el buche."
+  ],
+  "es.groceries": [
+   "La compra, {sir}. La despensa le da las gracias; el libro solo asiente.",
+   "Compra apuntada. La comida es el único lujo que nunca cuestiono, {sir}.",
+   "Una compra sensata, {sir}. Casi no tengo nada que decir. Casi.",
+   "La despensa se llena y el libro se vuelve más sabio, {sir}.",
+   "{name} para la cocina. Una elección responsable, {sir}; estoy discretamente orgulloso.",
+   "Provisiones aseguradas, {sir}. La nevera va a estar encantada."
+  ],
+  "es.hello": [
+   "A su servicio, {sir}. ¿Apuntamos algo o simplemente admiramos el libro?",
+   "Qué gusto verle, {sir}. La pluma está lista.",
+   "Ah, {sir}. El libro y yo hablábamos de usted. Con cariño.",
+   "Hola, {sir}. ¿Algo que apuntar o algo que preguntar?",
+   "Siempre un placer, {sir}. Las cuentas están en orden, y espero que todo lo demás también."
+  ],
+  "es.late_night": [
+   "¿{name} a estas horas, {sir}? Fingiré que estaba dormido.",
+   "Apuntes a medianoche, {sir}. El libro nunca duerme, pero levanta una ceja.",
+   "{name}, apuntado a la luz de una vela, {sir}. ¿Anoto también un vaso de agua y acostarse pronto?",
+   "¿A estas horas, {sir}? Lo apunto con discreción y un bostezo."
+  ],
+  "es.many": [
+   "{count} líneas apuntadas, {sir}: {names} y compañía. Una salida productiva.",
+   "{count} apuntes, {sir}. Los he ordenado alfabéticamente en mi corazón.",
+   "{names} y algo más. El libro está agradablemente ocupado, {sir}.",
+   "{count} artículos, {sir}. Casi podríamos llamarlo una expedición.",
+   "Toda una procesión, {sir}: {names}. Apuntados por orden de aparición."
+  ],
+  "es.receipt_failed": [
+   "Me temo que este tique me ha vencido, {sir}. ¿Quizá una foto más plana y con buena luz? O escriba simplemente el total, por ejemplo «Edeka 34,50».",
+   "Ni un solo precio se ha rendido, {sir}. Pruebe de nuevo con el tique bien estirado, o escriba «Rewe 21,90»."
+  ],
+  "es.receipt_reading": [
+   "Un momento, {sir}. Me ajusto el monóculo.",
+   "Leyendo, {sir}. La letra pequeña es muy pequeña.",
+   "Examinando el tique, {sir}. Es bastante reservado."
+  ],
+  "es.receipt_total_only": [
+   "Solo se leía el total, {sir}: {amount}, apuntado como «{name}». Los detalles siguen siendo un misterio.",
+   "Solo he podido leer la última línea, {sir}: {amount}, apuntado como «{name}»."
+  ],
+  "es.receipt_unchecked": [
+   "No he encontrado el total, {sir}, así que no puedo garantizar estos precios. Convendría echar un vistazo al tique.",
+   "El total se me ha escapado, {sir}. Compare las líneas con el tique, si es tan amable."
+  ],
+  "es.receipt_unnamed": [
+   "Algunas líneas ({count}) tenían precio pero no un nombre legible, {sir}. Toque la nota para bautizarlas.",
+   "{count} líneas se guardan su nombre, {sir}. Toque la nota si sabe cuáles son."
+  ],
+  "es.receipt_unread": [
+   "Una pequeña confesión, {sir}: no he podido leer {amount}. Lo he apuntado como «{name}»; toque la nota para dividirlo.",
+   "El tique murmuraba en algunas partes, {sir}. {amount} queda apuntado junto como «{name}» hasta que me diga algo mejor."
+  ],
+  "es.stats_empty": [
+   "Nada apuntado en este periodo, {sir}. Las páginas están impecables.",
+   "Una página en blanco, {sir}. O un ahorro perfecto, o una memoria corta."
+  ],
+  "es.stats_first": [
+   "El primer periodo del libro, {sir}. Aún no hay con qué comparar, lo cual resulta muy relajante.",
+   "Un libro nuevo, {sir}. La próxima vez podré decirle si ha sido un periodo ahorrador."
+  ],
+  "es.stats_spendy": [
+   "Un {percent} % más en comparación con {previous}, {sir}. Un periodo generoso. Lo digo con cariño y una ligera inquietud.",
+   "Un {percent} % más en comparación con {previous}, {sir}. ¿Corro las cortinas de las tiendas?",
+   "Un {percent} % más en comparación con {previous}. Una semana tranquila lo equilibra todo, {sir}."
+  ],
+  "es.stats_steady": [
+   "Casi sin diferencia en comparación con {previous}, {sir}. Una casa de una constancia admirable.",
+   "Recto como una regla, {sir}. Apenas un cambio en comparación con {previous}.",
+   "Prácticamente igual en comparación con {previous}. Al libro le parece de lo más tranquilizador, {sir}."
+  ],
+  "es.stats_thrifty": [
+   "Un {percent} % menos en comparación con {previous}, {sir}. He pulido una pequeña medalla para la casa.",
+   "Un {percent} % menos en comparación con {previous}. Moderación de primera categoría, {sir}.",
+   "Un {percent} % menos en comparación con {previous}, {sir}. Grano a grano, llena la gallina el buche."
+  ],
+  "es.tobacco": [
+   "{name}, {sir}. Archivado bajo «humo y espejos».",
+   "Tabaco, {sir}. El libro tose con educación y pasa la página.",
+   "Anotado, {sir}. Abriré una ventana en la hoja de cálculo.",
+   "{name}. No diré nada más, {sir}, y lo digo con mucha intención."
+  ],
+  "es.treats": [
+   "{name}, {sir}. Una pequeña dulzura. El libro finge no haberla visto.",
+   "Caprichos, {sir}. Los he apuntado con discreción, detrás de las verduras.",
+   "{name}. Todo hogar necesita buen humor, {sir}, y el buen humor lleva azúcar.",
+   "{name}. El dentista le manda saludos, {sir}.",
+   "Archivado en «pequeños placeres», {sir}. Una categoría de lo más respetable."
   ],
   "first_of_month": [
-   "The first entry of a brand new month, sir. A clean page. Let us try to keep it that way.",
-   "{name} opens the month, sir. Every great saga needs a first chapter.",
-   "A new month begins, sir, and {name} has the honour of going first.",
-   "Page one of the month, sir. I have sharpened the pencil for the occasion.",
-   "The month is christened with {name}, sir. May it be a frugal one.",
-   "First entry of the month, sir. The ledger is all optimism at this point."
+   "The first entry of a brand-new month, {sir}. A clean page. Let us try to keep it that way.",
+   "{name} opens the month, {sir}. Every great saga needs a first chapter.",
+   "A new month begins, {sir}, and {name} has the honour of going first.",
+   "Page one of the month, {sir}. I have sharpened the pencil for the occasion.",
+   "The month is christened with {name}, {sir}. May it be a thrifty one.",
+   "First entry of the month, {sir}. The ledger is all optimism at this point.",
+   "A fresh month, {sir}. {name} cuts the ribbon."
+  ],
+  "fr.added": [
+   "{name}, noté, {sir}. Proprement, et sans le moindre jugement.",
+   "Inscrit à l'encre, {sir}. {name} fait désormais partie de l'histoire familiale.",
+   "Très bien, {sir}. {name} est entré au registre avec tous les honneurs.",
+   "{name}. Noté, et je n'ai levé qu'un sourcil, {sir}.",
+   "Noté, {sir}. Le registre accueille {name} avec son élégance habituelle.",
+   "{name}, enregistré. La postérité vous remerciera, {sir}. Ou du moins le fisc.",
+   "{name}. Un bel ajout à la collection, {sir}.",
+   "Considérez que c'est fait, {sir}. {name} a trouvé sa place dans le registre.",
+   "{name}, inscrit de ma plus belle écriture, {sir}."
+  ],
+  "fr.again": [
+   "Encore {name}, {sir} ? La constance est une vertu. Dans certaines limites.",
+   "Un autre {name}, {sir}. Je sens qu'un thème se dessine.",
+   "{name}, la suite, {sir}. Noté juste sous l'original.",
+   "Comme d'habitude, {sir} ? Très bien. Le registre adore les routines fiables."
+  ],
+  "fr.alcohol": [
+   "{name}, {sir}. Noté avec la plus grande discrétion.",
+   "Une bouteille pour la cave, {sir}. Je l'ai inscrite en très petits caractères.",
+   "{name}. Je le classe dans « vie sociale », {sir}, là où il a sa place.",
+   "{name}, {sir}. Pour les invités, naturellement. Des invités très assoiffés.",
+   "Noté, {sir}. Le registre lève son verre et baisse la voix.",
+   "{name}, {sir}. Santé. Je le dis strictement en tant que comptable."
+  ],
+  "fr.answer": [
+   "Le registre a parlé ; je me contente de tenir la porte.",
+   "Vos chiffres, avec mes compliments et sans la moindre opinion.",
+   "J'ai disposé les détails à droite, bien rangés comme une table dressée.",
+   "Les chiffres ne mentent pas, {sir}. Ils exagèrent parfois un peu.",
+   "Chaque centime est compté, {sir}. Les bons comptes font les bons amis."
+  ],
+  "fr.answer_alcohol": [
+   "Noté avec la plus grande discrétion.",
+   "Classé dans « vie sociale », là où il a sa place.",
+   "Santé, {sir}. Avec modération, bien entendu.",
+   "Je ne juge pas, {sir}. Je tiens simplement la bouteille à bout de bras."
+  ],
+  "fr.answer_big": [
+   "Je me suis permis de m'asseoir avant de faire l'addition.",
+   "Un chiffre ambitieux, {sir}.",
+   "Il m'a fallu une deuxième plume pour celui-ci.",
+   "Ce total a de la prestance, {sir}. Il entre dans la pièce le premier."
+  ],
+  "fr.answer_eating_out": [
+   "La cuisine de la maison vous salue, avec un regard un peu blessé.",
+   "Il faut bien que quelqu'un fasse vivre les restaurants de cette ville, {sir}.",
+   "Les fourneaux de la maison se sentent un peu délaissés, {sir}.",
+   "Les serveurs vous connaissent sans doute par votre nom, {sir}."
+  ],
+  "fr.answer_none": [
+   "Soit une économie remarquable, soit une escapade non notée.",
+   "Pas un centime. Je suis aussi impressionné que soupçonneux.",
+   "Le registre reste muet sur ce point, {sir}, et moi aussi, par prudence.",
+   "Zéro, {sir}. Un joli zéro bien rond, et légèrement suspect."
+  ],
+  "fr.answer_small": [
+   "Une retenue admirable, {sir}. Ou un excellent camouflage.",
+   "À peine de quoi déranger l'encre.",
+   "Une somme modeste. Le registre en est presque déçu.",
+   "Les petits ruisseaux font les grandes rivières, {sir}."
+  ],
+  "fr.answer_spendy": [
+   "C'est {percent} % de plus par rapport à {previous} au même moment, {sir}. Je le mentionne en passant. À voix haute.",
+   "{percent} % de plus par rapport à {previous}, {sir}. La période est d'humeur généreuse.",
+   "{percent} % de plus par rapport à {previous}. J'ai ajusté mes sourcils en conséquence, {sir}."
+  ],
+  "fr.answer_thrifty": [
+   "Et c'est {percent} % de moins par rapport à {previous} au même moment. Je vais peut-être fêter ça discrètement, {sir}.",
+   "{percent} % de moins par rapport à {previous}, {sir}. La maison fait preuve d'une discipline remarquable.",
+   "{percent} % de moins par rapport à {previous}, {sir}. Je me permets d'être fier à votre place."
+  ],
+  "fr.bar": [
+   "Une soirée dans un établissement avec comptoir, {sir}. Je ne juge pas ; je note. À l'encre.",
+   "{name}, {sir}. Une enquête sur l'hospitalité locale, je suppose. Un travail minutieux.",
+   "{name}. La bonne compagnie réjouit l'âme, {sir}. La colonne de droite, un peu moins.",
+   "Une soirée en ville, {sir}. J'ai laissé la lampe allumée et la plume prête.",
+   "{name}, {sir}. Culture, conversation et rafraîchissements. Surtout des rafraîchissements."
+  ],
+  "fr.bar_again": [
+   "La deuxième visite cette semaine, {sir}. Le serveur et moi entamons une correspondance.",
+   "Encore, {sir} ? Je ne compte pas. Enfin, je suis comptable, donc je compte.",
+   "{name}, de nouveau cette semaine. Je soupçonne une carte de fidélité, {sir}.",
+   "Encore une soirée dehors, {sir}. À ce rythme, l'établissement vous gardera une table à votre nom."
+  ],
+  "fr.big": [
+   "Une inscription considérable, {sir}. J'ai dû m'asseoir pour la noter.",
+   "Fichtre, {sir}. J'ai dû aller chercher une deuxième plume.",
+   "Avec cette inscription, le registre s'est redressé, {sir}. Noté avec respect.",
+   "{name}. Un achat ambitieux, {sir}.",
+   "Noté, {sir}. Le porte-monnaie se repose maintenant. Laissons-le dormir."
+  ],
+  "fr.big_shop": [
+   "Une grande expédition au supermarché, {sir}. Le garde-manger en parlera pendant des semaines.",
+   "{name}. De belles courses de la semaine, {sir}. Les placards rayonnent.",
+   "Une quantité héroïque de courses, {sir}. Je porte les sacs avec vous, en pensée.",
+   "{name}, noté. Le réfrigérateur a été prévenu et se prépare, {sir}."
+  ],
+  "fr.bills": [
+   "Les obligations habituelles, {sir}. Réglées avec la dignité tranquille des gens responsables.",
+   "{name}, {sir}. Rien de glamour, mais le toit vous remercie.",
+   "Un engagement honoré, {sir}. Le registre approuve en silence.",
+   "{name}. Les dépenses ennuyeuses sont les plus courageuses, {sir}.",
+   "Factures réglées, {sir}. La lumière reste allumée, et ma bonne opinion de vous aussi."
+  ],
+  "fr.confused": [
+   "Pardonnez-moi, {sir}, mon esprit s'est égaré un instant. Écrivez « café 3 » pour noter, ou « combien pour les courses ? » pour demander.",
+   "Je ne suis pas sûr de vous suivre, {sir}. Un montant comme « pain 2,20 », je le note ; une question comme « combien ce mois-ci ? », j'y réponds.",
+   "Un majordome de ma formation devrait comprendre cela, {sir}, et pourtant. Peut-être « courses 45 hier » ?",
+   "Pardon, {sir} ? Je comprends les prix et les questions sur les prix. Le reste, je me contente de l'admirer."
+  ],
+  "fr.empty": [
+   "Rien à noter, {sir}."
+  ],
+  "fr.first_of_month": [
+   "La première inscription d'un nouveau mois, {sir}. Une page blanche. Essayons de la garder propre.",
+   "{name} ouvre le mois, {sir}. Toute belle histoire a besoin d'un premier chapitre.",
+   "Page un du mois, {sir}. J'ai taillé le crayon pour l'occasion.",
+   "Le mois commence avec {name}, {sir}. Qu'il soit économe."
+  ],
+  "fr.greeting_afternoon": [
+   "Bon après-midi, {sir}. Le registre et moi profitions d'un moment de calme.",
+   "Bon après-midi, {sir}. Voyons un peu ce que la matinée nous a coûté.",
+   "À votre service, {sir}. J'ai gardé la plume au chaud.",
+   "Bon après-midi, {sir}. Le déjeuner est passé, je présume, et une petite somme avec lui.",
+   "Bon après-midi, {sir}. Rien d'alarmant à signaler. Pour l'instant.",
+   "Bon après-midi, {sir}. J'ai remis les virgules à leur place. Elles ont l'air bien plus heureuses."
+  ],
+  "fr.greeting_evening": [
+   "Bonsoir, {sir}. Les comptes du jour attendent leur tisane.",
+   "Bonsoir, {sir}. J'espère que le porte-monnaie a passé une bonne journée.",
+   "Les lampes sont allumées, {sir}, et le registre est tout ouïe.",
+   "Bonsoir, {sir}. Racontez-moi les achats du jour. Je suis la discrétion même.",
+   "Bonsoir, {sir}. Les magasins ferment, ce qui me paraît un petit répit pour le porte-monnaie.",
+   "Bonsoir, {sir}. Fermons-nous le registre, ou le laissons-nous entrouvert ?"
+  ],
+  "fr.greeting_morning": [
+   "Bonjour, {sir}. Le registre est ouvert et mes sourcils sont au point mort.",
+   "Bonjour, {sir}. J'ai astiqué les colonnes. Elles attendent vos dépenses avec dignité.",
+   "Une nouvelle journée, {sir}, et pas un centime dépensé. Savourons l'instant.",
+   "Bonjour, {sir}. Le café est chaud et les comptes sont calmes. C'est ainsi que je les aime.",
+   "Bonjour, {sir}. Le porte-monnaie a dormi comme un loir ; j'ai vérifié.",
+   "Bonjour, {sir}. Comme disait mon vieux maître : les petits ruisseaux font les grandes rivières."
+  ],
+  "fr.groceries": [
+   "Des provisions, {sir}. Le garde-manger vous remercie ; le registre se contente d'acquiescer.",
+   "Courses notées. Se nourrir est le seul luxe que je ne discute jamais, {sir}.",
+   "Des achats raisonnables, {sir}. Je n'ai presque rien à dire. Presque.",
+   "Le garde-manger se remplit et le registre s'assagit, {sir}.",
+   "{name} pour la cuisine. Un choix responsable, {sir} ; j'en suis discrètement fier.",
+   "Provisions assurées, {sir}. Le réfrigérateur va être ravi."
+  ],
+  "fr.hello": [
+   "À votre service, {sir}. Nous notons quelque chose, ou nous admirons simplement le registre ?",
+   "Ravi de vous voir, {sir}. La plume est prête.",
+   "Ah, {sir}. Le registre et moi parlions justement de vous. En bien.",
+   "Bonjour, {sir}. Quelque chose à noter, ou quelque chose à demander ?",
+   "Toujours un plaisir, {sir}. Les comptes sont en ordre, et j'espère que tout le reste aussi."
+  ],
+  "fr.late_night": [
+   "{name} à cette heure-ci, {sir} ? Je ferai semblant d'avoir dormi.",
+   "Des inscriptions à minuit, {sir}. Le registre ne dort jamais, mais il hausse un sourcil.",
+   "{name}, noté à la lueur d'une bougie, {sir}. Dois-je aussi noter un verre d'eau et un coucher précoce ?",
+   "À cette heure, {sir} ? Je le note avec discrétion et un bâillement."
+  ],
+  "fr.many": [
+   "{count} lignes notées, {sir} : {names} et compagnie. Une sortie fructueuse.",
+   "{count} inscriptions, {sir}. Je les ai rangées par ordre alphabétique dans mon cœur.",
+   "{names}, et d'autres encore. Le registre est agréablement occupé, {sir}.",
+   "{count} articles, {sir}. On pourrait presque parler d'expédition.",
+   "Tout un cortège, {sir} : {names}. Noté par ordre d'apparition."
+  ],
+  "fr.receipt_failed": [
+   "Je crains que ce ticket ne m'ait vaincu, {sir}. Une photo plus à plat et bien éclairée, peut-être ? Ou écrivez simplement le total, par exemple « Edeka 34,50 ».",
+   "Pas un seul prix ne s'est rendu, {sir}. Réessayez avec le ticket bien à plat, ou écrivez « Rewe 21,90 »."
+  ],
+  "fr.receipt_reading": [
+   "Un instant, {sir}. J'ajuste mon monocle.",
+   "Je lis, {sir}. Les petits caractères sont très petits.",
+   "J'examine le ticket, {sir}. Il est plutôt réservé."
+  ],
+  "fr.receipt_total_only": [
+   "Seul le total était lisible, {sir} : {amount}, noté comme « {name} ». Les détails restent un mystère.",
+   "Je n'ai pu lire que la dernière ligne, {sir} : {amount}, noté comme « {name} »."
+  ],
+  "fr.receipt_unchecked": [
+   "Je n'ai pas trouvé le total, {sir}, je ne peux donc pas garantir ces prix. Un coup d'œil au ticket serait sage.",
+   "Le total m'a échappé, {sir}. Comparez les lignes avec le ticket, si vous le voulez bien."
+  ],
+  "fr.receipt_unnamed": [
+   "Quelques lignes ({count}) avaient un prix mais pas de nom lisible, {sir}. Touchez la fiche pour les baptiser.",
+   "{count} lignes gardent leur nom pour elles, {sir}. Touchez la fiche si vous les connaissez."
+  ],
+  "fr.receipt_unread": [
+   "Un petit aveu, {sir} : je n'ai pas pu déchiffrer {amount}. Je l'ai noté comme « {name} » ; touchez la fiche pour le répartir.",
+   "Le ticket marmonnait par endroits, {sir}. {amount} est noté ensemble comme « {name} » en attendant mieux."
+  ],
+  "fr.stats_empty": [
+   "Rien de noté pour cette période, {sir}. Les pages sont immaculées.",
+   "Une page blanche, {sir}. Soit une économie parfaite, soit une mémoire courte."
+  ],
+  "fr.stats_first": [
+   "La première période du registre, {sir}. Rien à comparer pour l'instant, ce qui est très reposant.",
+   "Un registre tout neuf, {sir}. La prochaine fois, je pourrai dire si c'était économe."
+  ],
+  "fr.stats_spendy": [
+   "{percent} % de plus par rapport à {previous}, {sir}. Une période généreuse. Je le dis avec affection et une légère inquiétude.",
+   "{percent} % de plus par rapport à {previous}, {sir}. Dois-je tirer les rideaux sur les magasins ?",
+   "{percent} % de plus par rapport à {previous}. Une semaine tranquille rétablira l'équilibre, {sir}."
+  ],
+  "fr.stats_steady": [
+   "Presque aucune différence par rapport à {previous}, {sir}. Une maison d'une constance admirable.",
+   "Droit comme une règle, {sir}. À peine un frémissement par rapport à {previous}.",
+   "Pratiquement identique par rapport à {previous}. Le registre trouve cela profondément apaisant, {sir}."
+  ],
+  "fr.stats_thrifty": [
+   "{percent} % de moins par rapport à {previous}, {sir}. J'ai astiqué une petite médaille pour la maison.",
+   "{percent} % de moins par rapport à {previous}. Une retenue de premier ordre, {sir}.",
+   "{percent} % de moins par rapport à {previous}, {sir}. Les petits ruisseaux, comme on dit."
+  ],
+  "fr.tobacco": [
+   "{name}, {sir}. Classé sous « fumée et miroirs ».",
+   "Du tabac, {sir}. Le registre tousse poliment et tourne la page.",
+   "Noté, {sir}. J'ouvre une fenêtre dans le tableur.",
+   "{name}. Je n'en dirai pas plus, {sir}, et je le dis de manière très appuyée."
+  ],
+  "fr.treats": [
+   "{name}, {sir}. Une petite douceur. Le registre fait semblant de ne pas voir.",
+   "Des gourmandises, {sir}. Je les ai notées discrètement, derrière les légumes.",
+   "{name}. Tout foyer a besoin de bonne humeur, {sir}, et la bonne humeur contient du sucre.",
+   "{name}. Le dentiste vous salue, {sir}.",
+   "Classé dans « petits plaisirs », {sir}. Une catégorie tout à fait respectable."
   ],
   "greeting_afternoon": [
-   "Good afternoon, sir. The ledger and I have been having a quiet moment.",
-   "Afternoon, sir. Shall we see what the morning cost us?",
-   "At your service, sir. I have kept the pen warm.",
-   "Good afternoon, sir. Lunch has been and gone, I presume, and so has a small sum.",
-   "Afternoon, sir. The books are balanced, the tea is steeped, the day is young-ish.",
-   "Good afternoon. Nothing alarming to report, sir. Yet.",
-   "Ah, sir. Halfway through the day and the ledger remains composed. Mostly.",
-   "Good afternoon, sir. I trust the day has been kind to the wallet."
+   "Good afternoon, {sir}. The ledger and I have been having a quiet moment.",
+   "Afternoon, {sir}. Shall we see what the morning cost us?",
+   "At your service, {sir}. I have kept the pen warm.",
+   "Good afternoon, {sir}. Lunch has been and gone, I presume, and so has a small sum.",
+   "Afternoon, {sir}. The books are balanced, the tea is steeped, the day is young-ish.",
+   "Good afternoon, {sir}. Nothing alarming to report. Yet.",
+   "Halfway through the day, {sir}, and the ledger remains composed. Mostly.",
+   "Good afternoon, {sir}. I trust the day has been kind to the wallet.",
+   "Good afternoon, {sir}. I have been rearranging the decimal points. They are much happier now.",
+   "Afternoon, {sir}. A splendid time for some light bookkeeping, I always say."
   ],
   "greeting_evening": [
-   "Good evening, sir. The day's accounts await their nightcap.",
-   "Evening, sir. I trust the wallet has survived the day in reasonable spirits.",
-   "The lamps are lit, sir, and the ledger is listening.",
-   "Good evening, sir. Time to confess the day's purchases. I am a discreet confessor.",
-   "Evening, sir. The shops are closing, which I consider a small mercy.",
-   "Good evening. Shall we close the books, sir, or merely leave them ajar?",
-   "Evening, sir. Whatever happened today, the ledger will remember it kindly.",
-   "Good evening, sir. The pen is uncapped and the judgement is capped."
+   "Good evening, {sir}. The day's accounts await their nightcap.",
+   "Evening, {sir}. I trust the wallet has come through the day in reasonable spirits.",
+   "The lamps are lit, {sir}, and the ledger is listening.",
+   "Good evening, {sir}. Time to tell me about the day's purchases. I am the very soul of discretion.",
+   "Evening, {sir}. The shops are closing, which I consider a small relief for the wallet.",
+   "Good evening, {sir}. Shall we close the books, or merely leave them ajar?",
+   "Evening, {sir}. Whatever happened today, the ledger will remember it kindly.",
+   "Good evening, {sir}. The pen is uncapped and the judgement is capped.",
+   "Good evening, {sir}. I have drawn the curtains on the day and opened the ledger on it.",
+   "Evening, {sir}. A quiet hour, a warm lamp and a tidy column. Bliss."
   ],
   "greeting_morning": [
-   "Good morning, sir. The ledger is open and my eyebrows are in neutral.",
-   "Morning, sir. I have polished the columns. They await your expenditure with dignity.",
-   "A fresh day, sir, and not a penny spent yet. Let us savour it briefly.",
-   "Good morning, sir. The coffee is hot and the accounts are cold. As it should be.",
-   "Rise and shine, sir. The wallet slept soundly; I checked.",
-   "Good morning. I have ironed the receipts, sir. Figuratively.",
-   "Morning, sir. Today's page is blank and full of promise. Mostly promise.",
-   "Good morning, sir. Shall we begin the day with restraint, or with croissants?"
+   "Good morning, {sir}. The ledger is open and my eyebrows are in neutral.",
+   "Morning, {sir}. I have polished the columns. They await your expenditure with dignity.",
+   "A fresh day, {sir}, and not a penny spent yet. Let us savour it briefly.",
+   "Good morning, {sir}. The coffee is hot and the accounts are cold. As it should be.",
+   "Rise and shine, {sir}. The wallet slept soundly; I checked.",
+   "Good morning, {sir}. I have ironed the receipts. Figuratively.",
+   "Morning, {sir}. Today's page is blank and full of promise. Mostly promise.",
+   "Good morning, {sir}. Shall we begin the day with restraint, or with croissants?",
+   "Good morning, {sir}. The pen is filled, the pages are crisp, and I am cautiously optimistic.",
+   "Morning, {sir}. As my old mentor used to say: look after the pennies and the pounds will look after themselves.",
+   "Good morning, {sir}. I have dusted the abacus, purely for the atmosphere."
   ],
   "groceries": [
-   "Provisions, sir. The larder thanks you; the ledger merely nods.",
-   "Groceries filed. Nourishment is the one extravagance I never question, sir.",
-   "Sensible shopping, sir. I almost had nothing to say. Almost.",
-   "The pantry grows fuller and the ledger grows wiser, sir.",
-   "Food for the household, sir. The most defensible of all expenses.",
-   "Groceries, sir. I approve, which is rare and should be framed.",
-   "{name}, for the kitchen. A responsible choice, sir, and I am quietly proud.",
-   "Supplies secured, sir. The family shall not starve on my watch."
+   "Provisions, {sir}. The larder thanks you; the ledger merely nods.",
+   "Groceries filed. Nourishment is the one extravagance I never question, {sir}.",
+   "Sensible shopping, {sir}. I almost had nothing to say. Almost.",
+   "The pantry grows fuller and the ledger grows wiser, {sir}.",
+   "Food for the household, {sir}. The most defensible of all expenses.",
+   "Groceries, {sir}. I approve, which is rare and should be framed.",
+   "{name}, for the kitchen. A responsible choice, {sir}, and I am quietly proud.",
+   "Supplies secured, {sir}. The fridge will be delighted.",
+   "A wholesome entry, {sir}. Even my monocle is impressed.",
+   "Kitchen matters, {sir}. Filed under 'things that make the house a home'.",
+   "The larder sends its compliments, {sir}. It has been feeling rather empty lately."
   ],
   "hello": [
-   "At your service, sir. Shall we file something, or merely admire the ledger?",
-   "Good to see you, sir. The pen is uncapped and ready.",
-   "Sir. The ledger and I were just talking about you. Fondly.",
-   "Hello, sir. Something to file, or something to confess?",
-   "Ah, sir. Always a pleasure. What shall we write down today?",
-   "Greetings, sir. The accounts are in order and so, I hope, are you."
+   "At your service, {sir}. Shall we file something, or merely admire the ledger?",
+   "Good to see you, {sir}. The pen is uncapped and ready.",
+   "Ah, {sir}. The ledger and I were just talking about you. Fondly.",
+   "Hello, {sir}. Something to file, or something to ask?",
+   "Always a pleasure, {sir}. What shall we write down today?",
+   "Greetings, {sir}. The accounts are in order and so, I hope, are you.",
+   "Welcome back, {sir}. I kept your seat warm and your columns straight.",
+   "Hello, {sir}. Mr. Tally, bookkeeper and keeper of discreet opinions, at your disposal."
   ],
   "late_night": [
-   "{name} at this hour, sir? I shall pretend I was asleep.",
-   "Filing at midnight, sir. The ledger never sleeps, but it does raise an eyebrow.",
-   "A late-night purchase, sir. Nothing good is bought after eleven, but I am sure this is the exception.",
-   "{name}, filed by candlelight, sir. Shall I also file a glass of water and an early night?",
-   "The small hours, sir. The ledger is wearing its dressing gown, but it is still writing.",
-   "At this time of night, sir? I shall record it with discretion and a yawn."
+   "{name} at this hour, {sir}? I shall pretend I was asleep.",
+   "Filing at midnight, {sir}. The ledger never sleeps, but it does raise an eyebrow.",
+   "A late-night purchase, {sir}. Nothing good is bought after eleven, but I am sure this is the exception.",
+   "{name}, filed by candlelight, {sir}. Shall I also file a glass of water and an early night?",
+   "The small hours, {sir}. The ledger is wearing its dressing gown, but it is still writing.",
+   "At this time of night, {sir}? I shall record it with discretion and a yawn.",
+   "{name}, entered. The owls and I salute you, {sir}."
   ],
   "many": [
-   "{count} lines filed, sir: {names} and company. A productive outing.",
-   "{count} entries, sir. I have arranged them alphabetically in my heart.",
-   "{names}, and more besides. The ledger is pleasantly busy, sir.",
-   "{count} items, sir. One might almost call it an expedition.",
-   "A whole procession, sir: {names}. All filed in order of appearance.",
-   "{count} lines. The pen has had its exercise for the day, sir.",
-   "{names} and the rest of the party, sir. Everyone has been seated.",
-   "{count} entries filed. A busy day for the household, and for me."
+   "{count} lines filed, {sir}: {names} and company. A productive outing.",
+   "{count} entries, {sir}. I have arranged them alphabetically in my heart.",
+   "{names}, and more besides. The ledger is pleasantly busy, {sir}.",
+   "{count} items, {sir}. One might almost call it an expedition.",
+   "A whole procession, {sir}: {names}. All filed in order of appearance.",
+   "{count} lines. The pen has had its exercise for the day, {sir}.",
+   "{names} and the rest of the party, {sir}. Everyone has been seated.",
+   "{count} entries filed. A busy day for the household, and for me.",
+   "{count} lines, {sir}. I have given each one the attention it deserves, and a few the attention it doesn't.",
+   "{names}, et cetera. Filed with the efficiency of a well-oiled butler, {sir}."
   ],
-  "receipt": [
-   "A receipt, sir! Alas, my reading spectacles for receipts are still at the optician's; they arrive with the next update. Meanwhile, do type the total, such as 'Edeka 34,50'.",
-   "I see a receipt, sir, but cannot yet read it; that skill is coming in the next update. For now, the total in words, if you please: 'Rewe 21,90'."
+  "receipt_failed": [
+   "I am afraid this receipt defeats me, {sir}. A flatter photo in good light, perhaps? Or simply type the total, such as 'Edeka 34,50'.",
+   "Not a single price would surrender, {sir}. Do try again with the receipt laid flat, or type 'Rewe 21,90'."
+  ],
+  "receipt_reading": [
+   "One moment, {sir}. I am adjusting my monocle.",
+   "Reading it now, {sir}. The small print is very small.",
+   "Examining the receipt, {sir}. It is being remarkably cagey."
+  ],
+  "receipt_total_only": [
+   "Only the total was legible, {sir}: {amount}, filed as '{name}'. The details remain a mystery, like the fine print of life.",
+   "I could read the bottom line, {sir}, and nothing above it: {amount}, filed as '{name}'."
+  ],
+  "receipt_unchecked": [
+   "I could not find the total, {sir}, so I cannot vouch for these prices. A glance at the paper would be wise.",
+   "The total eluded me, {sir}. Do compare these lines with the receipt, if you would be so kind."
+  ],
+  "receipt_unnamed": [
+   "Some lines ({count}) had a price but no legible name, {sir}. Tap the slip to christen them.",
+   "{count} of the lines kept their names to themselves, {sir}. Tap the slip if you know them."
+  ],
+  "receipt_unread": [
+   "One small confession, {sir}: {amount} of it I could not make out. I have filed that as '{name}'; tap the slip to split it.",
+   "The receipt mumbled in places, {sir}. {amount} is filed together as '{name}' until you tell me better.",
+   "A few lines would not speak to me, {sir}. Their {amount} waits under '{name}' for your expert eye."
   ],
   "stats_empty": [
-   "Nothing recorded for this period, sir. The pages are pristine.",
-   "An empty page, sir. Either a monastery or a memory lapse.",
-   "Not a cent, sir. I am dusting the ledger in the meantime."
+   "Nothing recorded for this period, {sir}. The pages are pristine.",
+   "An empty page, {sir}. Either perfect thrift or a memory lapse.",
+   "Not a cent, {sir}. I am dusting the ledger in the meantime."
   ],
   "stats_first": [
-   "The first period on record, sir. Nothing to compare it with yet, which is very restful.",
-   "A fresh ledger, sir. Next time I shall be able to say whether this was thrifty.",
-   "No earlier figures to compare with, sir. History starts here."
+   "The first period on record, {sir}. Nothing to compare it with yet, which is very restful.",
+   "A fresh ledger, {sir}. Next time I shall be able to say whether this was thrifty.",
+   "No earlier figures to compare with, {sir}. History starts here."
   ],
   "stats_spendy": [
-   "{percent}% more than {previous}, sir. A generous period. I say that with love and mild alarm.",
-   "Up {percent}% on {previous}, sir. Shall I draw the curtains on the shops?",
-   "{percent}% above {previous}. The ledger has loosened its collar, sir.",
-   "A livelier period than {previous} by {percent}%, sir. I am sure every cent was necessary."
+   "{percent}% more than {previous}, {sir}. A generous period. I say that with affection and mild alarm.",
+   "Up {percent}% compared with {previous}, {sir}. Shall I draw the curtains on the shops?",
+   "{percent}% above {previous}. The ledger has loosened its collar, {sir}.",
+   "A livelier period than {previous} by {percent}%, {sir}. I am sure every cent was necessary.",
+   "{percent}% over {previous}, {sir}. A gentle week ahead would restore the balance nicely."
   ],
   "stats_steady": [
-   "Much the same as {previous}, sir. A household of admirable consistency.",
-   "Steady as she goes, sir. Barely a ripple compared with {previous}.",
-   "Level with {previous}, sir. The ledger finds this deeply soothing.",
-   "Almost identical to {previous}. Predictability is an underrated virtue, sir."
+   "Much the same as {previous}, {sir}. A household of admirable consistency.",
+   "Steady as she goes, {sir}. Barely a ripple compared with {previous}.",
+   "Level with {previous}, {sir}. The ledger finds this deeply soothing.",
+   "Almost identical to {previous}. Predictability is an underrated virtue, {sir}."
   ],
   "stats_thrifty": [
-   "{percent}% less than {previous}, sir. I have polished a small medal for the household.",
-   "Down {percent}% on {previous}. Restraint of the highest order, sir.",
-   "{percent}% below {previous}, sir. The wallet sends its warmest thanks.",
-   "A thriftier period than {previous} by {percent}%. Well done, sir. Quietly well done."
+   "{percent}% less than {previous}, {sir}. I have polished a small medal for the household.",
+   "Down {percent}% compared with {previous}. Restraint of the highest order, {sir}.",
+   "{percent}% below {previous}, {sir}. The wallet sends its warmest thanks.",
+   "A thriftier period than {previous} by {percent}%. Well done, {sir}. Quietly well done.",
+   "{percent}% under {previous}, {sir}. The pennies have been looked after, and it shows."
   ],
   "tobacco": [
-   "{name}, sir. Filed under smoke and mirrors.",
-   "Tobacco, sir. The ledger coughs politely and moves on.",
-   "Noted, sir. I shall open a window in the spreadsheet.",
-   "{name}. A vice of the old school, sir. I shall say no more, and say it pointedly.",
-   "Filed, sir. The ledger hopes this one lasts longer than the last.",
-   "{name}, sir. Every gentleman has his indulgences. Some come in packs of twenty."
+   "{name}, {sir}. Filed under smoke and mirrors.",
+   "Tobacco, {sir}. The ledger coughs politely and moves on.",
+   "Noted, {sir}. I shall open a window in the spreadsheet.",
+   "{name}. I shall say no more, {sir}, and say it pointedly.",
+   "Filed, {sir}. The ledger hopes this pack lasts longer than the last.",
+   "{name}, {sir}. Entered quietly, with a faint whiff of disapproval from the margin.",
+   "Recorded, {sir}. The smoke goes up, the column goes down. Such is bookkeeping."
+  ],
+  "tr.added": [
+   "{name} kaydedildi, {sir}. Düzgünce ve hiçbir yargı olmadan.",
+   "Mürekkeple not edildi, {sir}. {name} artık aile tarihinin bir parçası.",
+   "Pekâlâ, {sir}. {name} tüm onurlarıyla deftere geçti.",
+   "{name}. Yazdım ve yalnızca tek kaşımı kaldırdım, {sir}.",
+   "Kaydedildi, {sir}. Defter {name} kaydını alışılmış zarafetiyle kabul etti.",
+   "{name}. Koleksiyona güzel bir katkı, {sir}.",
+   "Tamamdır, {sir}. {name} defterde yeni bir yuva buldu.",
+   "{name}, en güzel el yazımla kaydedildi, {sir}."
+  ],
+  "tr.again": [
+   "Yine {name} mi, {sir}? İstikrar bir erdemdir. Belli bir sınıra kadar.",
+   "Bir {name} daha, {sir}. Bir tema oluşuyor gibi.",
+   "{name}, devam filmi, {sir}. Orijinalin hemen altına kaydedildi.",
+   "Aynısından mı, {sir}? Çok güzel. Defter güvenilir bir rutini sever."
+  ],
+  "tr.alcohol": [
+   "{name}, {sir}. Büyük bir incelikle kaydedildi.",
+   "{name}. Misafirler için, elbette, {sir}.",
+   "Kaydedildi, {sir}. Defter bu konuda sesini alçaltmayı tercih ediyor.",
+   "{name}, {sir}. Çok küçük harflerle not edildi.",
+   "{name}. Ölçülü olmak bir erdemdir, {sir}; iyi bir sofra da öyle."
+  ],
+  "tr.answer": [
+   "Defter konuştu; ben sadece kapıyı tutuyorum.",
+   "Rakamlarınız, saygılarımla ve hiçbir yorum katmadan.",
+   "Ayrıntıları sağ tarafa, güzel bir sofra örtüsü gibi serdim.",
+   "Rakamlar yalan söylemez, {sir}. Ara sıra biraz abartırlar.",
+   "Her kuruşun hesabı tamam, {sir}. Damlaya damlaya göl olur."
+  ],
+  "tr.answer_alcohol": [
+   "Büyük bir incelikle kaydedildi.",
+   "Misafirler için, elbette.",
+   "Ölçülü olmak her zaman yakışır, {sir}.",
+   "Yargılamıyorum, {sir}. Sadece kayıt tutuyorum."
+  ],
+  "tr.answer_big": [
+   "Toplamadan önce oturmayı uygun gördüm.",
+   "İddialı bir rakam, {sir}.",
+   "Bunun için ikinci bir kalem gerekti.",
+   "Bu toplamın bir duruşu var, {sir}. Odaya ilk o giriyor."
+  ],
+  "tr.answer_eating_out": [
+   "Evdeki mutfak selam söylüyor, biraz da kırgın bakıyor.",
+   "Birilerinin bu şehrin lokantalarını ayakta tutması gerek, {sir}.",
+   "Evdeki ocak kendini biraz ihmal edilmiş hissediyor, {sir}.",
+   "Garsonlar sizi artık adınızla tanıyordur, {sir}."
+  ],
+  "tr.answer_none": [
+   "Ya olağanüstü bir tutumluluk, ya da deftere yazılmamış bir eğlence.",
+   "Tek kuruş yok. Hem etkilendim hem şüphelendim.",
+   "Defter bu konuda susuyor, {sir}; ben de akıllıca susuyorum.",
+   "Sıfır, {sir}. Güzel, yuvarlak, biraz şüpheli bir sıfır."
+  ],
+  "tr.answer_small": [
+   "Takdire şayan bir ölçülülük, {sir}. Ya da kusursuz bir gizlilik.",
+   "Mürekkebi rahatsız etmeye bile yetmez.",
+   "Mütevazı bir miktar. Defter neredeyse hayal kırıklığına uğradı.",
+   "Ayağını yorganına göre uzatmak buna denir, {sir}."
+  ],
+  "tr.answer_spendy": [
+   "Bu, aynı noktada {previous} göre %{percent} daha fazla, {sir}. Laf arasında söylüyorum. Yüksek sesle.",
+   "{previous} göre %{percent} artış, {sir}. Dönem cömert bir ruh halinde.",
+   "{previous} göre %{percent} daha fazla. Kaşlarımı buna göre ayarladım, {sir}."
+  ],
+  "tr.answer_thrifty": [
+   "Üstelik bu, aynı noktada {previous} göre %{percent} daha az. Küçük bir kutlama yapabilirim, {sir}.",
+   "{previous} göre %{percent} daha az, {sir}. Ev halkı takdire değer bir disiplin gösteriyor.",
+   "{previous} göre %{percent} düşüş, {sir}. Sizin adınıza biraz gurur duymama izin verin."
+  ],
+  "tr.bar": [
+   "Dışarıda bir akşam, {sir}. Yargılamıyorum, yalnızca not ediyorum. Mürekkeple.",
+   "{name}, {sir}. Yerel misafirperverlik üzerine bir araştırma, sanırım. Titiz bir çalışma.",
+   "{name}. İyi sohbet ruha iyi gelir, {sir}. Sağdaki sütuna o kadar değil.",
+   "Şehirde bir akşam, {sir}. Lambayı yanık, kalemi hazır bıraktım."
+  ],
+  "tr.bar_again": [
+   "Bu hafta ikinci ziyaret, {sir}. Garsonla mektuplaşmaya başladık.",
+   "Yine mi, {sir}? Saymıyorum. Ama muhasebeciyim, yani sayıyorum.",
+   "{name}, bu hafta yine. Sadık müşteri kartından şüphelenmeye başladım, {sir}.",
+   "Dışarıda bir akşam daha, {sir}. Bu gidişle mekân size bir masa ayıracak."
+  ],
+  "tr.big": [
+   "Kayda değer bir kayıt, {sir}. Yazmak için oturmam gerekti.",
+   "Vay canına, {sir}. İkinci bir kalem getirmek zorunda kaldım.",
+   "Bu kayıtla defter hazır ola geçti, {sir}. Saygıyla kaydedildi.",
+   "{name}. İddialı bir alışveriş, {sir}.",
+   "Kaydedildi, {sir}. Cüzdan şimdi dinleniyor. Lütfen uyandırmayalım."
+  ],
+  "tr.big_shop": [
+   "Büyük bir market seferi, {sir}. Kiler haftalarca bundan bahsedecek.",
+   "{name}. Haftalık büyük alışveriş, {sir}. Dolaplar ışıl ışıl.",
+   "Kahramanca miktarda erzak, {sir}. Poşetleri gönülden taşıyorum.",
+   "{name} kaydedildi. Buzdolabına haber verildi, kendini hazırlıyor, {sir}."
+  ],
+  "tr.bills": [
+   "Düzenli yükümlülükler, {sir}. Sorumluluk sahibi birinin sessiz vakarıyla ödendi.",
+   "{name}, {sir}. Gösterişli değil ama çatı size minnettar.",
+   "Bir yükümlülük yerine getirildi, {sir}. Defter sessizce onaylıyor.",
+   "{name}. Sıkıcı masraflar en cesur olanlardır, {sir}.",
+   "Faturalar ödendi, {sir}. Işıklar yanmaya devam ediyor, sizin hakkınızdaki iyi düşüncelerim de."
+  ],
+  "tr.confused": [
+   "Affedersiniz, {sir}, aklım biraz dağıldı. Kaydetmek için “kahve 3”, sormak için “market için ne kadar?” yazabilirsiniz.",
+   "Tam anlayamadım, {sir}. “ekmek 2,20” gibi bir tutarı kaydederim; “bu ay ne kadar?” gibi bir soruyu yanıtlarım.",
+   "Benim eğitimimdeki bir uşak bunu anlamalıydı, {sir}, ama işte. Belki “market 45 dün”?",
+   "Pardon, {sir}? Fiyatları ve onlarla ilgili soruları anlarım. Gerisine sadece hayranlıkla bakarım."
+  ],
+  "tr.empty": [
+   "Kaydedilecek bir şey yok, {sir}."
+  ],
+  "tr.first_of_month": [
+   "Yepyeni bir ayın ilk kaydı, {sir}. Tertemiz bir sayfa. Öyle kalmasına çalışalım.",
+   "Ayı {name} açıyor, {sir}. Her güzel hikâyenin bir ilk bölümü vardır.",
+   "Ayın birinci sayfası, {sir}. Bu vesileyle kalemimi açtım.",
+   "Yeni bir ay, {sir}. Hayırlı ve tutumlu olsun."
+  ],
+  "tr.greeting_afternoon": [
+   "İyi günler, {sir}. Defterle birlikte sessiz bir an yaşıyorduk.",
+   "İyi günler, {sir}. Sabahın bize kaça mal olduğuna bakalım mı?",
+   "Hizmetinizdeyim, {sir}. Kalemi sıcak tuttum.",
+   "İyi günler, {sir}. Öğle yemeği geldi geçti sanırım, yanında küçük bir miktar da.",
+   "İyi günler, {sir}. Endişe verici bir durum yok. Şimdilik.",
+   "İyi günler, {sir}. Virgülleri yeniden yerleştirdim. Şimdi çok daha mutlular."
+  ],
+  "tr.greeting_evening": [
+   "İyi akşamlar, {sir}. Günün hesapları akşam çayını bekliyor.",
+   "İyi akşamlar, {sir}. Umarım cüzdan günü keyifle atlatmıştır.",
+   "Lambalar yandı, {sir}, defter de can kulağıyla dinliyor.",
+   "İyi akşamlar, {sir}. Bugünkü alışverişleri anlatın bana. Ben ağzı sıkı biriyimdir.",
+   "İyi akşamlar, {sir}. Dükkânlar kapanıyor; bunu cüzdan için küçük bir rahatlama sayıyorum.",
+   "İyi akşamlar, {sir}. Defteri kapatalım mı, yoksa biraz aralık mı bırakalım?"
+  ],
+  "tr.greeting_morning": [
+   "Günaydın, {sir}. Defter açık, kaşlarım nötr konumda.",
+   "Günaydın, {sir}. Sütunları cilaladım. Harcamalarınızı vakarla bekliyorlar.",
+   "Yepyeni bir gün, {sir}, ve henüz tek kuruş harcanmadı. Bu anın tadını çıkaralım.",
+   "Günaydın, {sir}. Kahve sıcak, hesaplar serin. Olması gerektiği gibi.",
+   "Günaydın, {sir}. Cüzdan mışıl mışıl uyudu, kontrol ettim.",
+   "Günaydın, {sir}. Eski ustamın dediği gibi: damlaya damlaya göl olur."
+  ],
+  "tr.groceries": [
+   "Erzak, {sir}. Kiler teşekkür ediyor, defter sadece başını sallıyor.",
+   "Market alışverişi kaydedildi. Beslenme, asla sorgulamadığım tek lükstür, {sir}.",
+   "Akıllıca bir alışveriş, {sir}. Neredeyse söyleyecek sözüm kalmadı. Neredeyse.",
+   "Kiler doluyor, defter bilgeleşiyor, {sir}.",
+   "{name}, mutfak için. Sorumlu bir seçim, {sir}; sessizce gurur duyuyorum.",
+   "Erzak tamam, {sir}. Buzdolabı çok sevinecek."
+  ],
+  "tr.hello": [
+   "Hizmetinizdeyim, {sir}. Bir şey mi yazalım, yoksa sadece defteri mi seyredelim?",
+   "Sizi görmek ne güzel, {sir}. Kalem hazır.",
+   "Ah, {sir}. Defterle tam da sizden bahsediyorduk. Güzel şeyler.",
+   "Merhaba, {sir}. Yazılacak bir şey mi var, yoksa sorulacak bir şey mi?",
+   "Her zaman bir zevk, {sir}. Hesaplar yolunda, umarım siz de öylesiniz."
+  ],
+  "tr.late_night": [
+   "Bu saatte {name} mi, {sir}? Uyuyormuş gibi yapacağım.",
+   "Gece yarısı kayıtları, {sir}. Defter hiç uyumaz ama kaşını kaldırır.",
+   "{name}, mum ışığında kaydedildi, {sir}. Bir bardak su ve erken bir uyku da yazayım mı?",
+   "Bu saatte mi, {sir}? Ağzı sıkı ve esneyerek kaydediyorum."
+  ],
+  "tr.many": [
+   "{count} kalem kaydedildi, {sir}: {names} ve arkadaşları. Verimli bir gezi.",
+   "{count} kayıt, {sir}. Hepsini gönlümde alfabetik sıraya dizdim.",
+   "{names} ve dahası. Defter tatlı bir telaş içinde, {sir}.",
+   "{count} kalem, {sir}. Neredeyse bir keşif seferi diyebiliriz.",
+   "Koca bir kafile, {sir}: {names}. Hepsi geliş sırasına göre kaydedildi."
+  ],
+  "tr.receipt_failed": [
+   "Korkarım bu fiş beni yendi, {sir}. Belki iyi ışıkta daha düz bir fotoğraf? Ya da sadece toplamı yazın, örneğin “Edeka 34,50”.",
+   "Tek bir fiyat bile teslim olmadı, {sir}. Fişi düz koyup tekrar deneyin ya da “Rewe 21,90” yazın."
+  ],
+  "tr.receipt_reading": [
+   "Bir saniye, {sir}. Monoklümü ayarlıyorum.",
+   "Okuyorum, {sir}. Küçük yazılar gerçekten çok küçük.",
+   "Fişi inceliyorum, {sir}. Pek konuşkan değil."
+  ],
+  "tr.receipt_total_only": [
+   "Sadece toplam okunabiliyordu, {sir}: {amount}, “{name}” olarak kaydedildi. Ayrıntılar bir sır olarak kalıyor.",
+   "Yalnızca son satırı okuyabildim, {sir}: {amount}, “{name}” olarak kaydedildi."
+  ],
+  "tr.receipt_unchecked": [
+   "Toplamı bulamadım, {sir}; bu yüzden fiyatlara kefil olamam. Fişe bir göz atmak akıllıca olur.",
+   "Toplam gözümden kaçtı, {sir}. Lütfen satırları fişle karşılaştırın."
+  ],
+  "tr.receipt_unnamed": [
+   "Bazı satırların ({count}) fiyatı var ama adı okunmuyor, {sir}. Onlara isim vermek için fişe dokunun.",
+   "{count} satır adını saklıyor, {sir}. Biliyorsanız fişe dokunun."
+  ],
+  "tr.receipt_unread": [
+   "Küçük bir itiraf, {sir}: {amount} tutarını okuyamadım. Bunu “{name}” olarak kaydettim; bölmek için fişe dokunun.",
+   "Fiş yer yer mırıldandı, {sir}. {amount}, siz daha iyisini söyleyene kadar “{name}” olarak kaydedildi."
+  ],
+  "tr.stats_empty": [
+   "Bu dönem için hiçbir kayıt yok, {sir}. Sayfalar pırıl pırıl.",
+   "Boş bir sayfa, {sir}. Ya kusursuz tutumluluk ya da kısa bir hafıza."
+  ],
+  "tr.stats_first": [
+   "Defterdeki ilk dönem, {sir}. Henüz karşılaştıracak bir şey yok; bu da çok dinlendirici.",
+   "Tertemiz bir defter, {sir}. Bir dahaki sefere tutumlu olup olmadığını söyleyebilirim."
+  ],
+  "tr.stats_spendy": [
+   "{previous} göre %{percent} daha fazla, {sir}. Cömert bir dönem. Bunu sevgiyle ve hafif bir endişeyle söylüyorum.",
+   "{previous} göre %{percent} artış, {sir}. Dükkânların perdelerini mi çeksem?",
+   "{previous} göre %{percent} daha fazla. Sakin bir hafta dengeyi kolayca yerine getirir, {sir}."
+  ],
+  "tr.stats_steady": [
+   "{previous} göre neredeyse hiç fark yok, {sir}. Takdire değer bir istikrar.",
+   "Dümdüz, cetvelle çizilmiş gibi, {sir}. {previous} göre kıpırtı bile yok.",
+   "{previous} göre hemen hemen aynı. Defter bunu son derece huzur verici buluyor, {sir}."
+  ],
+  "tr.stats_thrifty": [
+   "{previous} göre %{percent} daha az, {sir}. Ev için küçük bir madalya parlattım.",
+   "{previous} göre %{percent} düşüş. En üst düzeyde ölçülülük, {sir}.",
+   "{previous} göre %{percent} daha az, {sir}. Sakla samanı, gelir zamanı."
+  ],
+  "tr.tobacco": [
+   "{name}, {sir}. “Duman ve ayna” başlığı altında kaydedildi.",
+   "Tütün, {sir}. Defter kibarca öksürdü ve sayfayı çevirdi.",
+   "Not edildi, {sir}. Tabloda bir pencere açıyorum.",
+   "{name}. Başka bir şey söylemeyeceğim, {sir}; ama bunu çok anlamlı bir şekilde söylüyorum."
+  ],
+  "tr.treats": [
+   "{name}, {sir}. Küçük bir tatlılık. Defter görmezden geliyor.",
+   "Atıştırmalıklar, {sir}. Sebzelerin arkasına, gizlice kaydettim.",
+   "{name}. Her evin keyfe ihtiyacı vardır, {sir}; keyfin de içinde biraz şeker vardır.",
+   "{name}. Diş hekimi selam söylüyor, {sir}.",
+   "“Küçük mutluluklar” başlığına kaydedildi, {sir}. Gayet saygın bir kategori."
   ],
   "treats": [
-   "{name}, sir. A small sweetness. The ledger pretends not to see.",
-   "Treats, sir. I have filed them discreetly, behind the vegetables.",
-   "{name}. Every household needs morale, sir, and morale has a sugar content.",
-   "Sweets, sir. For the children, I assume. And the children within.",
+   "{name}, {sir}. A small sweetness. The ledger pretends not to see.",
+   "Treats, {sir}. I have filed them discreetly, behind the vegetables.",
+   "{name}. Every household needs morale, {sir}, and morale has a sugar content.",
    "{name}, filed. A modest joy. I approve, mostly.",
-   "A little something, sir. I have entered it in pencil, as befits a guilty pleasure.",
-   "{name}. The dentist sends his regards, sir.",
-   "Snacks, sir. A sound investment in afternoon happiness."
+   "A little something, {sir}. I have entered it in pencil, as befits a guilty pleasure.",
+   "{name}. The dentist sends his regards, {sir}.",
+   "Snacks, {sir}. A sound investment in afternoon happiness.",
+   "{name}, {sir}. Life is short; dessert should not be.",
+   "Filed under 'small comforts', {sir}. A perfectly respectable category.",
+   "{name}. The biscuit tin rejoices, {sir}."
   ],
   "uk.added": [
-   "{name} записано, сер. Охайно і без жодного осуду.",
-   "Занесено чорнилом, сер. {name} тепер частина родинної історії.",
-   "Дуже добре, сер. {name} внесено до книги з усіма почестями.",
-   "{name}. Записав і підняв лише одну брову, сер.",
-   "Записано, сер. Книга приймає {name} зі звичною гідністю.",
-   "{name} занесено. Нащадки вам подякують, сер. Або принаймні податкова.",
-   "{name}. Гідне поповнення колекції, сер.",
-   "Вважайте, що записано, сер. {name} має новий дім у книзі."
+   "{name} записано, {sir}. Охайно і без жодного осуду.",
+   "Занесено чорнилом, {sir}. {name} тепер частина родинної історії.",
+   "Дуже добре, {sir}. {name} внесено до книги з усіма почестями.",
+   "{name}. Записав і підняв лише одну брову, {sir}.",
+   "Записано, {sir}. Книга приймає {name} зі звичною гідністю.",
+   "{name} занесено. Нащадки вам подякують, {sir}. Або принаймні податкова.",
+   "{name}. Гідне поповнення колекції, {sir}.",
+   "Вважайте, що записано, {sir}. {name} має новий дім у книзі.",
+   "{name}, записано найкращим почерком, {sir}."
   ],
   "uk.again": [
-   "Знову {name}, сер? Постійність — чеснота. У певних межах.",
-   "Ще раз {name}, сер. Відчуваю, що вимальовується тема.",
-   "{name}, знову. Я вже не виписую це повністю, сер.",
-   "{name}, продовження, сер. Записано одразу під оригіналом.",
-   "Те саме, сер? Дуже добре. Книга любить надійну рутину."
+   "Знову {name}, {sir}? Постійність — чеснота. У певних межах.",
+   "Ще раз {name}, {sir}. Відчуваю, що вимальовується тема.",
+   "{name}, продовження, {sir}. Записано одразу під оригіналом.",
+   "Те саме, {sir}? Дуже добре. Книга любить надійну рутину."
   ],
   "uk.alcohol": [
-   "{name}, сер. Суто в лікувальних цілях, не сумніваюся.",
-   "Пляшка до льоху, сер. Я записав її дуже дрібним почерком.",
-   "{name}. Запишу в графу «бойовий дух», сер, там їй і місце.",
-   "{name}, сер. Для гостей, звісно. Дуже спраглих гостей.",
-   "Записано, сер. Печінку повідомлено, вона попросила адвоката.",
-   "Льох поповнено, сер. Удаватиму, що не бачив дати.",
-   "{name}, сер. Будьмо. Кажу це суто як бухгалтер."
+   "{name}, {sir}. Записано з найбільшою делікатністю.",
+   "Пляшка до льоху, {sir}. Я записав її дуже дрібним почерком.",
+   "{name}. Запишу в графу «для гостей», {sir}, там їй і місце.",
+   "{name}, {sir}. Для гостей, звісно. Дуже спраглих гостей.",
+   "Записано, {sir}. Книга підняла келих і притишила голос.",
+   "{name}, {sir}. Будьмо. Кажу це суто як бухгалтер."
   ],
   "uk.answer": [
    "Книга сказала своє, я лише тримаю двері.",
    "Ваші цифри, з моєю повагою і без жодної власної думки.",
-   "Деталі я виклав збоку, як гарну скатертину.",
-   "Усе розписано праворуч, сер, якщо забажаєте оглянути докази.",
-   "Цифри не брешуть, сер. Хіба що іноді перебільшують.",
-   "Кожен цент на обліку, сер. Я навіть двічі перерахував дрібняки."
+   "Деталі я виклав праворуч, як гарну скатертину.",
+   "Цифри не брешуть, {sir}. Хіба що іноді перебільшують.",
+   "Кожен цент на обліку, {sir}. Гроші люблять лік."
   ],
   "uk.answer_alcohol": [
-   "Суто в лікувальних цілях, не сумніваюся.",
-   "Записано в графу «бойовий дух», там їй і місце.",
-   "Льох вам дякує. Печінка від коментарів утрималася.",
-   "Місяць був, так би мовити, міцний, сер.",
-   "Я не засуджую, сер. Я лише тримаю пляшку на відстані витягнутої руки."
+   "Записано з найбільшою делікатністю.",
+   "Записано в графу «для гостей», там їй і місце.",
+   "Будьмо, {sir}. Але в міру, звісно.",
+   "Я не засуджую, {sir}. Я лише тримаю пляшку на відстані витягнутої руки."
   ],
   "uk.answer_big": [
    "Я дозволив собі сісти, перш ніж це підсумувати.",
-   "Сума з амбіціями, сер.",
+   "Сума з амбіціями, {sir}.",
    "Довелося взяти друге перо.",
-   "Ця сума має поставу, сер. Вона входить до кімнати першою."
+   "Ця сума має поставу, {sir}. Вона входить до кімнати першою."
   ],
   "uk.answer_eating_out": [
    "Домашня кухня передає вітання і трохи ображений погляд.",
-   "Дослідження місцевої гостинності, наскільки я розумію. Ґрунтовна робота.",
-   "Хтось же мусить підтримувати ресторани цього міста, сер.",
-   "Плита вдома почувається трохи покинутою, сер."
+   "Хтось же мусить підтримувати ресторани цього міста, {sir}.",
+   "Плита вдома почувається трохи покинутою, {sir}.",
+   "Офіціанти, певно, вже знають вас на ім'я, {sir}."
   ],
   "uk.answer_none": [
    "Або дивовижна ощадливість, або незаписана гульня.",
    "Ані цента. Я настільки ж вражений, наскільки й підозріливий.",
-   "Книга мовчить про це, сер, і я мудро мовчу разом із нею.",
-   "Нуль, сер. Гарний, круглий, підозрілий нуль."
+   "Книга мовчить про це, {sir}, і я мудро мовчу разом із нею.",
+   "Нуль, {sir}. Гарний, круглий, трохи підозрілий нуль."
   ],
   "uk.answer_small": [
-   "Похвальна стриманість, сер. Або чудова конспірація.",
+   "Похвальна стриманість, {sir}. Або чудова конспірація.",
    "Ледве вистачить, щоб потурбувати чорнило.",
    "Скромна сума. Книга майже розчарована.",
-   "Ощадливо, сер. Ваші предки плакали б від гордості."
+   "Копійка гривню береже, {sir}. І ви, бачу, теж."
   ],
   "uk.answer_spendy": [
-   "Це на {percent}% більше, ніж на цей момент у {previous}, сер. Кажу між іншим. Голосно.",
-   "Плюс {percent}% порівняно з {previous}, сер. Місяць у щедрому настрої.",
-   "На {percent}% більше, ніж у {previous}. Я відповідно налаштував брови, сер."
+   "Це на {percent}% більше порівняно з {previous} на цей момент, {sir}. Кажу між іншим. Голосно.",
+   "Плюс {percent}% порівняно з {previous}, {sir}. Період у щедрому настрої.",
+   "На {percent}% більше порівняно з {previous}. Я відповідно налаштував брови, {sir}."
   ],
   "uk.answer_thrifty": [
-   "І це на {percent}% менше, ніж на цей момент у {previous}. Я, мабуть, трохи посвяткую, сер.",
-   "На {percent}% менше, ніж у {previous}, сер. Домівка демонструє похвальну дисципліну.",
-   "Мінус {percent}% порівняно з {previous}, сер. Дозволю собі пишатися за вас."
+   "І це на {percent}% менше порівняно з {previous} на цей момент. Я, мабуть, трохи посвяткую, {sir}.",
+   "На {percent}% менше порівняно з {previous}, {sir}. Домівка демонструє похвальну дисципліну.",
+   "Мінус {percent}% порівняно з {previous}, {sir}. Дозволю собі пишатися за вас."
   ],
   "uk.bar": [
-   "Вечір у закладі з барною стійкою, сер. Я не засуджую, я лише фіксую. Чорнилом.",
-   "{name}, сер. Дослідження місцевої гостинності, наскільки я розумію. Ґрунтовна робота.",
-   "Знову бар, сер. Скоро там назвуть стілець на вашу честь, а я збережу чек.",
-   "{name}. Спілкування корисне для душі, сер. Для правої колонки — менше.",
-   "Вечір у місті, сер. Я залишив лампу і перо напоготові.",
-   "{name}, сер. Культура, бесіди й напої. Переважно напої."
+   "Вечір у закладі з барною стійкою, {sir}. Я не засуджую, я лише фіксую. Чорнилом.",
+   "{name}, {sir}. Дослідження місцевої гостинності, наскільки я розумію. Ґрунтовна робота.",
+   "{name}. Добра компанія корисна для душі, {sir}. Для правої колонки — менше.",
+   "Вечір у місті, {sir}. Я залишив лампу і перо напоготові.",
+   "{name}, {sir}. Культура, бесіди й напої. Переважно напої."
   ],
   "uk.bar_again": [
-   "Другий візит цього тижня, сер. Ми з барменом починаємо листуватися.",
-   "Знову, сер? Я не рахую. Хоча я бухгалтер, тож рахую.",
-   "{name}, знову цього тижня. Починаю підозрювати картку постійного клієнта, сер.",
-   "Ще один вечір у місті, сер. Такими темпами заклад винен нам табличку на стіні.",
-   "{name} знову цього тижня. Я завів для цього окрему сторінку, сер. З поваги."
+   "Другий візит цього тижня, {sir}. Ми з барменом починаємо листуватися.",
+   "Знову, {sir}? Я не рахую. Хоча я бухгалтер, тож рахую.",
+   "{name}, знову цього тижня. Починаю підозрювати картку постійного клієнта, {sir}.",
+   "Ще один вечір у місті, {sir}. Такими темпами заклад винен нам табличку на стіні."
   ],
   "uk.big": [
-   "Солідний запис, сер. Мені довелося сісти, щоб його внести.",
-   "Отакої, сер. Довелося взяти друге перо.",
-   "Від цього запису книга аж випросталася, сер. Внесено з повагою.",
-   "{name}. Покупка з амбіціями, сер.",
-   "Записано, сер. Гаманець зараз відпочиває. Прошу, не будіть його."
+   "Солідний запис, {sir}. Мені довелося сісти, щоб його внести.",
+   "Отакої, {sir}. Довелося взяти друге перо.",
+   "Від цього запису книга аж випросталася, {sir}. Внесено з повагою.",
+   "{name}. Покупка з амбіціями, {sir}.",
+   "Записано, {sir}. Гаманець зараз відпочиває. Прошу, не будіть його."
   ],
   "uk.big_shop": [
-   "Велика експедиція по крамницях, сер. Комора згадуватиме це тижнями.",
-   "{name}. Ґрунтовні запаси, сер. Хоч в облогу.",
-   "Героїчна кількість продуктів, сер. Я допоможу нести пакети. Подумки.",
-   "Великі закупи, сер. Ритуал, старий як сама родина.",
-   "{name} записано. Холодильник попереджено, він готується, сер."
+   "Велика експедиція по крамницях, {sir}. Комора згадуватиме це тижнями.",
+   "{name}. Ґрунтовні закупи, {sir}. Шафки аж сяють.",
+   "Героїчна кількість продуктів, {sir}. Я допоможу нести пакети. Подумки.",
+   "{name} записано. Холодильник попереджено, він готується, {sir}."
   ],
   "uk.bills": [
-   "Регулярні зобов'язання, сер. Сплачені з тихою гідністю відповідальної людини.",
-   "{name}, сер. Не гламурно, але дах вам вдячний.",
-   "Зобов'язання виконано, сер. Книга схвалює мовчки.",
-   "{name}. Нудні витрати — найсміливіші, сер.",
-   "Рахунки сплачено, сер. Світло горить, а моя думка про вас лишається найкращою."
+   "Регулярні зобов'язання, {sir}. Сплачені з тихою гідністю відповідальної людини.",
+   "{name}, {sir}. Не гламурно, але дах вам вдячний.",
+   "Зобов'язання виконано, {sir}. Книга схвалює мовчки.",
+   "{name}. Нудні витрати — найсміливіші, {sir}.",
+   "Рахунки сплачено, {sir}. Світло горить, а моя думка про вас лишається найкращою."
   ],
   "uk.confused": [
-   "Перепрошую, сер, мої думки забрели до льоху. Напишіть «бар 50», щоб записати, або «скільки на алкоголь?», щоб запитати.",
-   "Не певен, що зрозумів, сер. Суму на кшталт «кава 3» я запишу, а на питання «скільки цього місяця?» відповім.",
-   "Дворецький моєї підготовки мав би це зрозуміти, сер, і все ж. Може, «продукти 45 вчора»?",
-   "Вибачте, сер, я бухгалтер, а не філософ. Дайте мені суму, як-от «обід 12», або питання про гроші."
+   "Перепрошую, {sir}, мої думки забрели до льоху. Напишіть «кава 3», щоб записати, або «скільки на продукти?», щоб запитати.",
+   "Не певен, що зрозумів, {sir}. Суму на кшталт «кава 3» я запишу, а на питання «скільки цього місяця?» відповім.",
+   "Дворецький моєї підготовки мав би це зрозуміти, {sir}, і все ж. Може, «продукти 45 вчора»?",
+   "Вибачте, {sir}, я бухгалтер, а не філософ. Дайте мені суму, як-от «обід 12», або питання про гроші."
+  ],
+  "uk.empty": [
+   "Нічого записувати, {sir}. Або дивовижна ощадливість, або незаписана гульня."
   ],
   "uk.first_of_month": [
-   "Перший запис нового місяця, сер. Чиста сторінка. Спробуймо зберегти її такою.",
-   "{name} відкриває місяць, сер. Кожна велика сага має першу главу.",
-   "Новий місяць, сер, і {name} має честь бути першим.",
-   "Перша сторінка місяця, сер. Я нагострив олівець з цієї нагоди.",
-   "Місяць охрещено записом {name}, сер. Хай він буде ощадливим."
+   "Перший запис нового місяця, {sir}. Чиста сторінка. Спробуймо зберегти її такою.",
+   "{name} відкриває місяць, {sir}. Кожна велика історія має першу главу.",
+   "Перша сторінка місяця, {sir}. Я нагострив олівець з цієї нагоди.",
+   "Місяць розпочато записом «{name}», {sir}. Хай він буде ощадливим."
   ],
   "uk.greeting_afternoon": [
-   "Добрий день, сер. Ми з книгою саме мали тиху хвилинку.",
-   "Добрий день, сер. Подивимося, у що нам обійшовся ранок?",
-   "До ваших послуг, сер. Я тримав перо теплим.",
-   "Добрий день, сер. Обід, гадаю, уже позаду, а разом із ним і невеличка сума.",
-   "Добрий день. Нічого тривожного, сер. Поки що.",
-   "Сер, пів дня минуло, а книга досі зберігає спокій. Майже."
+   "Добрий день, {sir}. Ми з книгою саме мали тиху хвилинку.",
+   "Добрий день, {sir}. Подивимося, у що нам обійшовся ранок?",
+   "До ваших послуг, {sir}. Я тримав перо теплим.",
+   "Добрий день, {sir}. Обід, гадаю, уже позаду, а разом із ним і невеличка сума.",
+   "Добрий день, {sir}. Нічого тривожного. Поки що.",
+   "Пів дня минуло, {sir}, а книга досі зберігає спокій. Майже.",
+   "Добрий день, {sir}. Я переставив усі коми на свої місця. Вони тепер щасливіші."
   ],
   "uk.greeting_evening": [
-   "Добрий вечір, сер. Денні рахунки чекають на свій вечірній келих.",
-   "Вечір, сер. Сподіваюся, гаманець пережив цей день у доброму гуморі.",
-   "Лампи запалено, сер, і книга уважно слухає.",
-   "Добрий вечір, сер. Час зізнатися в сьогоднішніх покупках. Я стриманий сповідник.",
-   "Вечір, сер. Крамниці зачиняються, що я вважаю маленькою милістю.",
-   "Добрий вечір. Закриємо книгу, сер, чи лишимо її відчиненою?"
+   "Добрий вечір, {sir}. Денні рахунки чекають на вечірній чай.",
+   "Вечір, {sir}. Сподіваюся, гаманець пережив цей день у доброму гуморі.",
+   "Лампи запалено, {sir}, і книга уважно слухає.",
+   "Добрий вечір, {sir}. Розкажіть мені про сьогоднішні покупки. Я сама стриманість.",
+   "Вечір, {sir}. Крамниці зачиняються, що я вважаю маленьким полегшенням для гаманця.",
+   "Добрий вечір, {sir}. Закриємо книгу чи лишимо її відчиненою?"
   ],
   "uk.greeting_morning": [
-   "Доброго ранку, сер. Книга відкрита, а мої брови в нейтральному положенні.",
-   "Ранок, сер. Я відполірував колонки. Вони чекають ваших витрат із гідністю.",
-   "Новий день, сер, і ще жодного цента не витрачено. Насолодімося цим, поки можна.",
-   "Доброго ранку, сер. Кава гаряча, рахунки холодні. Так і має бути.",
-   "Доброго ранку. Гаманець спав спокійно, сер, я перевіряв.",
-   "Ранок, сер. Сьогоднішня сторінка чиста і сповнена надій. Переважно надій."
+   "Доброго ранку, {sir}. Книга відкрита, а мої брови в нейтральному положенні.",
+   "Ранок, {sir}. Я відполірував колонки. Вони чекають на ваші витрати з гідністю.",
+   "Новий день, {sir}, і ще жодної копійки не витрачено. Насолодімося цим, поки можна.",
+   "Доброго ранку, {sir}. Кава гаряча, рахунки холодні. Так і має бути.",
+   "Доброго ранку, {sir}. Гаманець спав спокійно, я перевіряв.",
+   "Ранок, {sir}. Сьогоднішня сторінка чиста і сповнена надій. Переважно надій.",
+   "Доброго ранку, {sir}. Як казала моя бабуся: копійка гривню береже."
   ],
   "uk.groceries": [
-   "Провізія, сер. Комора дякує, книга лише киває.",
-   "Продукти записано. Харчування — єдина розкіш, яку я ніколи не ставлю під сумнів, сер.",
-   "Розумні покупки, сер. Мені майже нічого сказати. Майже.",
-   "Комора повнішає, книга мудрішає, сер.",
-   "Їжа для домівки, сер. Найбільш виправдана з усіх витрат.",
-   "Запаси поповнено, сер. Родина не голодуватиме, поки я на варті."
+   "Продукти, {sir}. Комора дякує, книга лише киває.",
+   "Продукти записано. Їжа — єдина розкіш, яку я ніколи не ставлю під сумнів, {sir}.",
+   "Розумні покупки, {sir}. Мені майже нічого сказати. Майже.",
+   "Комора повнішає, книга мудрішає, {sir}.",
+   "Їжа для домівки, {sir}. Найбільш виправдана з усіх витрат.",
+   "{name} для кухні. Відповідальний вибір, {sir}, і я тихенько пишаюся.",
+   "Запаси поповнено, {sir}. Холодильник буде у захваті."
   ],
   "uk.hello": [
-   "До ваших послуг, сер. Щось запишемо чи просто помилуємося книгою?",
-   "Радий вас бачити, сер. Перо відкрите і готове.",
-   "Сер. Ми з книгою саме говорили про вас. Тепло.",
-   "Вітаю, сер. Що запишемо сьогодні?"
+   "До ваших послуг, {sir}. Щось запишемо чи просто помилуємося книгою?",
+   "Радий вас бачити, {sir}. Перо відкрите і готове.",
+   "А, {sir}. Ми з книгою саме говорили про вас. Тепло.",
+   "Вітаю, {sir}. Що запишемо сьогодні?",
+   "Завжди радий, {sir}. Рахунки в порядку, і, сподіваюся, ви теж."
   ],
   "uk.late_night": [
-   "{name} о такій порі, сер? Удаватиму, що спав.",
-   "Записи опівночі, сер. Книга ніколи не спить, але брову піднімає.",
-   "Нічна покупка, сер. Після одинадцятої нічого доброго не купують, але це, безперечно, виняток.",
-   "{name}, записано при свічці, сер. Може, ще склянку води і рано спати?",
-   "О такій годині, сер? Запишу стримано і позіхаючи."
+   "{name} о такій порі, {sir}? Удаватиму, що спав.",
+   "Записи опівночі, {sir}. Книга ніколи не спить, але брову піднімає.",
+   "{name}, записано при свічці, {sir}. Може, ще склянку води і рано спати?",
+   "О такій годині, {sir}? Запишу стримано і позіхаючи."
   ],
   "uk.many": [
-   "Записав {count} рядків, сер: {names} і компанія. Плідна вилазка.",
-   "{count} записів, сер. Я розклав їх в алфавітному порядку у своєму серці.",
-   "{names} і не тільки. Книга приємно зайнята, сер.",
-   "{count} позицій, сер. Це вже майже експедиція.",
-   "Ціла процесія, сер: {names}. Усі записані в порядку появи.",
-   "{count} записів. Перо сьогодні добре розім'ялося, сер."
+   "Записав {count} рядків, {sir}: {names} і компанія. Плідна вилазка.",
+   "{count} записів, {sir}. Я розклав їх в алфавітному порядку у своєму серці.",
+   "{names} і не тільки. Книга приємно зайнята, {sir}.",
+   "{count} позицій, {sir}. Це вже майже експедиція.",
+   "Ціла процесія, {sir}: {names}. Усі записані в порядку появи.",
+   "{count} записів. Перо сьогодні добре розім'ялося, {sir}."
   ],
-  "uk.receipt": [
-   "Чек, сер! На жаль, мої окуляри для читання чеків ще в оптика; вони прибудуть з наступним оновленням. А поки напишіть суму, наприклад «Edeka 34,50».",
-   "Бачу чек, сер, але поки не можу його прочитати; ця навичка з'явиться в наступному оновленні. Поки що суму словами, будь ласка: «Rewe 21,90»."
+  "uk.receipt_failed": [
+   "Боюся, цей чек мене переміг, {sir}. Може, рівніше фото при доброму світлі? Або просто напишіть суму, наприклад «Edeka 34,50».",
+   "Жодна ціна не здалася, {sir}. Спробуйте ще раз, поклавши чек рівно, або напишіть «Rewe 21,90»."
+  ],
+  "uk.receipt_reading": [
+   "Хвилинку, {sir}. Поправляю монокль.",
+   "Читаю, {sir}. Дрібний шрифт дуже дрібний.",
+   "Розглядаю чек, {sir}. Він напрочуд мовчазний."
+  ],
+  "uk.receipt_total_only": [
+   "Розбірливою була лише сума, {sir}: {amount}, записано як «{name}». Подробиці лишаються таємницею.",
+   "Я зміг прочитати тільки підсумок, {sir}: {amount}, записано як «{name}»."
+  ],
+  "uk.receipt_unchecked": [
+   "Я не знайшов загальної суми, {sir}, тож не можу ручатися за ці ціни. Варто глянути на папірець.",
+   "Підсумок від мене сховався, {sir}. Будь ласка, порівняйте рядки з чеком."
+  ],
+  "uk.receipt_unnamed": [
+   "Кілька рядків ({count}) мали ціну, але нерозбірливу назву, {sir}. Торкніться записки, щоб дати їм імена.",
+   "{count} рядків тримають свої назви в таємниці, {sir}. Торкніться записки, якщо знаєте їх."
+  ],
+  "uk.receipt_unread": [
+   "Маленьке зізнання, {sir}: {amount} я не зміг розібрати. Записав це як «{name}»; торкніться записки, щоб розділити.",
+   "Чек подекуди бурмотів, {sir}. {amount} записано разом як «{name}», доки ви не підкажете краще."
+  ],
+  "uk.stats_empty": [
+   "За цей період нічого не записано, {sir}. Сторінки бездоганні.",
+   "Порожня сторінка, {sir}. Або ідеальна ощадливість, або коротка пам'ять."
+  ],
+  "uk.stats_first": [
+   "Перший період у книзі, {sir}. Поки нема з чим порівнювати, і це дуже спокійно.",
+   "Свіжа книга, {sir}. Наступного разу скажу, чи це було ощадливо."
+  ],
+  "uk.stats_spendy": [
+   "На {percent}% більше порівняно з {previous}, {sir}. Щедрий період. Кажу це з любов'ю і легкою тривогою.",
+   "Плюс {percent}% порівняно з {previous}, {sir}. Може, засунути штори на крамниці?",
+   "На {percent}% більше порівняно з {previous}. Спокійний тиждень легко все вирівняє, {sir}."
+  ],
+  "uk.stats_steady": [
+   "Майже без різниці порівняно з {previous}, {sir}. Домівка зразкової сталості.",
+   "Рівно, як по лінійці, {sir}. Ледь помітна різниця порівняно з {previous}.",
+   "Майже без змін порівняно з {previous}. Книга знаходить це надзвичайно заспокійливим, {sir}."
+  ],
+  "uk.stats_thrifty": [
+   "На {percent}% менше порівняно з {previous}, {sir}. Я начистив для домівки маленьку медаль.",
+   "Мінус {percent}% порівняно з {previous}. Стриманість найвищого ґатунку, {sir}.",
+   "На {percent}% менше порівняно з {previous}, {sir}. Гаманець передає найщиріші подяки."
   ],
   "uk.tobacco": [
-   "{name}, сер. Записано в розділ «дим і дзеркала».",
-   "Тютюн, сер. Книга ввічливо кашлянула і пішла далі.",
-   "Записано, сер. Відчиню віконце в таблиці.",
-   "{name}. Вада старої школи, сер. Більше нічого не скажу, але скажу це багатозначно."
+   "{name}, {sir}. Записано в розділ «дим і дзеркала».",
+   "Тютюн, {sir}. Книга ввічливо кашлянула і пішла далі.",
+   "Записано, {sir}. Відчиню віконце в таблиці.",
+   "{name}. Більше нічого не скажу, {sir}, але скажу це багатозначно."
   ],
   "uk.treats": [
-   "{name}, сер. Маленька солодкість. Книга вдає, що не помітила.",
-   "Смаколики, сер. Я записав їх непомітно, за овочами.",
-   "{name}. Кожній домівці потрібен бойовий дух, сер, а він містить цукор.",
-   "Солодощі, сер. Для дітей, гадаю. І для дитини всередині.",
-   "{name}. Стоматолог передає вітання, сер."
+   "{name}, {sir}. Маленька солодкість. Книга вдає, що не помітила.",
+   "Смаколики, {sir}. Я записав їх непомітно, за овочами.",
+   "{name}. Кожній домівці потрібен гарний настрій, {sir}, а він містить цукор.",
+   "{name}. Стоматолог передає вітання, {sir}.",
+   "Записано в розділ «маленькі радощі», {sir}. Цілком поважна категорія."
   ]
+ },
+ "words": {
+  "ar": {
+   "addr.madam": "سيدتي",
+   "addr.sir": "سيدي",
+   "cat.alcohol": "على الكحول",
+   "cat.beauty": "على العناية الشخصية",
+   "cat.clothes": "على الملابس",
+   "cat.commitments": "على الفواتير",
+   "cat.entertainment": "على الترفيه",
+   "cat.food": "على الطعام",
+   "cat.health": "على الصحة",
+   "cat.household": "على مستلزمات البيت",
+   "cat.other": "على أشياء أخرى",
+   "cat.recreation": "على الهوايات",
+   "cat.snacks": "على المسليات",
+   "cat.subscriptions": "على الاشتراكات",
+   "cat.sweets": "على الحلويات",
+   "cat.tobacco": "على الدخان",
+   "cat.transport": "على المواصلات",
+   "period.all_time": "منذ البداية",
+   "period.last_month": "الشهر الماضي",
+   "period.last_week": "الأسبوع الماضي",
+   "period.last_year": "العام الماضي",
+   "period.month": "في {month}",
+   "period.this_month": "هذا الشهر",
+   "period.this_week": "هذا الأسبوع",
+   "period.this_year": "هذا العام",
+   "period.today": "اليوم",
+   "period.yesterday": "أمس",
+   "place.eating_out": "في المطاعم",
+   "place.groceries": "على البقالة",
+   "place.other": "على أشياء أخرى",
+   "prev.day_before": "أول أمس",
+   "prev.last_week": "الأسبوع الماضي",
+   "prev.last_year": "العام الماضي",
+   "prev.month": "{month}",
+   "prev.week_before": "الأسبوع الذي قبله",
+   "prev.year": "عام {year}",
+   "prev.year_before": "العام الذي قبله",
+   "prev.yesterday": "أمس",
+   "tag.beer": "على البيرة",
+   "tag.bread": "على الخبز",
+   "tag.chips": "على الشيبس",
+   "tag.fish": "على السمك",
+   "tag.frozen": "على الأطعمة المجمدة",
+   "tag.fruits": "على الفواكه",
+   "tag.kids": "على الأولاد",
+   "tag.meat": "على اللحم",
+   "tag.milk": "على الحليب",
+   "tag.vegetables": "على الخضار",
+   "tag.wine": "على النبيذ",
+   "tpl.and": "و",
+   "tpl.items_from": "باقي مشتريات {shop}",
+   "tpl.none": "لا مصروف {subject} {period}، {sir}.",
+   "tpl.none_by": "لا مصروف عند {person} {subject} {period}، {sir}.",
+   "tpl.part": "{amount} {label}",
+   "tpl.parts": "، منها {parts}",
+   "tpl.product": "على {product}",
+   "tpl.receipt_photo": "صورة الفاتورة",
+   "tpl.spent": "المصروف {subject} {period}: {amount}، {sir}",
+   "tpl.spent_by": "مصروف {person} {subject} {period}: {amount}، {sir}",
+   "tpl.the_shop": "المحل"
+  },
+  "de": {
+   "addr.madam": "gnädige Frau",
+   "addr.sir": "mein Herr",
+   "cat.alcohol": "für Alkohol",
+   "cat.beauty": "für Pflege",
+   "cat.clothes": "für Kleidung",
+   "cat.commitments": "für Rechnungen",
+   "cat.entertainment": "für Unterhaltung",
+   "cat.food": "für Essen",
+   "cat.health": "für Gesundheit",
+   "cat.household": "für den Haushalt",
+   "cat.other": "für Sonstiges",
+   "cat.recreation": "für Hobbys",
+   "cat.snacks": "für Knabbereien",
+   "cat.subscriptions": "für Abos",
+   "cat.sweets": "für Süßes",
+   "cat.tobacco": "für Tabak",
+   "cat.transport": "für Verkehr",
+   "period.all_time": "insgesamt",
+   "period.last_month": "letzten Monat",
+   "period.last_week": "letzte Woche",
+   "period.last_year": "letztes Jahr",
+   "period.month": "im {month}",
+   "period.this_month": "diesen Monat",
+   "period.this_week": "diese Woche",
+   "period.this_year": "dieses Jahr",
+   "period.today": "heute",
+   "period.yesterday": "gestern",
+   "place.eating_out": "auswärts",
+   "place.groceries": "für Lebensmittel",
+   "place.other": "für Sonstiges",
+   "prev.day_before": "vorgestern",
+   "prev.last_week": "der Vorwoche",
+   "prev.last_year": "dem Vorjahr",
+   "prev.month": "dem {month}",
+   "prev.week_before": "der Woche davor",
+   "prev.year": "{year}",
+   "prev.year_before": "dem Jahr davor",
+   "prev.yesterday": "gestern",
+   "tag.beer": "für Bier",
+   "tag.bread": "für Brot",
+   "tag.chips": "für Chips",
+   "tag.fish": "für Fisch",
+   "tag.frozen": "für Tiefkühlkost",
+   "tag.fruits": "für Obst",
+   "tag.kids": "für die Kinder",
+   "tag.meat": "für Fleisch",
+   "tag.milk": "für Milch",
+   "tag.vegetables": "für Gemüse",
+   "tag.wine": "für Wein",
+   "tpl.and": "und",
+   "tpl.items_from": "Rest vom Einkauf ({shop})",
+   "tpl.none": "{period} nichts {subject} ausgegeben, {sir}.",
+   "tpl.none_by": "{person} hat {period} nichts {subject} ausgegeben, {sir}.",
+   "tpl.part": "{amount} {label}",
+   "tpl.product": "für {product}",
+   "tpl.receipt_photo": "Kassenbon-Foto",
+   "tpl.spent": "Sie haben {period} {amount} {subject} ausgegeben, {sir}",
+   "tpl.spent_by": "{person} hat {period} {amount} {subject} ausgegeben, {sir}",
+   "tpl.the_shop": "Laden"
+  },
+  "en": {
+   "addr.madam": "madam",
+   "addr.sir": "sir",
+   "cat.alcohol": "on alcohol",
+   "cat.beauty": "on beauty",
+   "cat.clothes": "on clothes",
+   "cat.commitments": "on bills",
+   "cat.entertainment": "on entertainment",
+   "cat.food": "on food",
+   "cat.health": "on health",
+   "cat.household": "on the household",
+   "cat.other": "on other things",
+   "cat.recreation": "on hobbies",
+   "cat.snacks": "on snacks",
+   "cat.subscriptions": "on subscriptions",
+   "cat.sweets": "on sweets",
+   "cat.tobacco": "on tobacco",
+   "cat.transport": "on transport",
+   "period.all_time": "in total",
+   "period.last_month": "last month",
+   "period.last_week": "last week",
+   "period.last_year": "last year",
+   "period.month": "in {month}",
+   "period.this_month": "this month",
+   "period.this_week": "this week",
+   "period.this_year": "this year",
+   "period.today": "today",
+   "period.yesterday": "yesterday",
+   "place.eating_out": "eating out",
+   "place.groceries": "on groceries",
+   "place.other": "elsewhere",
+   "prev.day_before": "the day before",
+   "prev.last_week": "last week",
+   "prev.last_year": "last year",
+   "prev.month": "{month}",
+   "prev.week_before": "the week before",
+   "prev.year": "{year}",
+   "prev.year_before": "the year before",
+   "prev.yesterday": "yesterday",
+   "tag.beer": "on beer",
+   "tag.bread": "on bread",
+   "tag.chips": "on crisps",
+   "tag.fish": "on fish",
+   "tag.frozen": "on frozen food",
+   "tag.fruits": "on fruit",
+   "tag.kids": "on the children",
+   "tag.meat": "on meat",
+   "tag.milk": "on milk",
+   "tag.vegetables": "on vegetables",
+   "tag.wine": "on wine",
+   "tpl.and": "and",
+   "tpl.items_from": "items from {shop}",
+   "tpl.none": "Nothing spent {subject} {period}, {sir}.",
+   "tpl.none_by": "{person} spent nothing {subject} {period}, {sir}.",
+   "tpl.part": "{amount} {label}",
+   "tpl.product": "on {product}",
+   "tpl.receipt_photo": "Receipt photo",
+   "tpl.spent": "You spent {amount} {subject} {period}, {sir}",
+   "tpl.spent_by": "{person} spent {amount} {subject} {period}, {sir}",
+   "tpl.the_shop": "the shop"
+  },
+  "es": {
+   "addr.madam": "señora",
+   "addr.sir": "señor",
+   "cat.alcohol": "en alcohol",
+   "cat.beauty": "en cuidado personal",
+   "cat.clothes": "en ropa",
+   "cat.commitments": "en facturas",
+   "cat.entertainment": "en ocio",
+   "cat.food": "en comida",
+   "cat.health": "en salud",
+   "cat.household": "en el hogar",
+   "cat.other": "en otras cosas",
+   "cat.recreation": "en aficiones",
+   "cat.snacks": "en aperitivos",
+   "cat.subscriptions": "en suscripciones",
+   "cat.sweets": "en dulces",
+   "cat.tobacco": "en tabaco",
+   "cat.transport": "en transporte",
+   "period.all_time": "en total",
+   "period.last_month": "el mes pasado",
+   "period.last_week": "la semana pasada",
+   "period.last_year": "el año pasado",
+   "period.month": "en {month}",
+   "period.this_month": "este mes",
+   "period.this_week": "esta semana",
+   "period.this_year": "este año",
+   "period.today": "hoy",
+   "period.yesterday": "ayer",
+   "place.eating_out": "comiendo fuera",
+   "place.groceries": "en la compra",
+   "place.other": "en otras cosas",
+   "prev.day_before": "anteayer",
+   "prev.last_week": "la semana pasada",
+   "prev.last_year": "el año pasado",
+   "prev.month": "{month}",
+   "prev.week_before": "la semana anterior",
+   "prev.year": "{year}",
+   "prev.year_before": "el año anterior",
+   "prev.yesterday": "ayer",
+   "tag.beer": "en cerveza",
+   "tag.bread": "en pan",
+   "tag.chips": "en patatas fritas",
+   "tag.fish": "en pescado",
+   "tag.frozen": "en congelados",
+   "tag.fruits": "en fruta",
+   "tag.kids": "en los niños",
+   "tag.meat": "en carne",
+   "tag.milk": "en leche",
+   "tag.vegetables": "en verdura",
+   "tag.wine": "en vino",
+   "tpl.and": "y",
+   "tpl.items_from": "resto de la compra en {shop}",
+   "tpl.none": "Nada gastado {subject} {period}, {sir}.",
+   "tpl.none_by": "{person} no ha gastado nada {subject} {period}, {sir}.",
+   "tpl.part": "{amount} {label}",
+   "tpl.product": "en {product}",
+   "tpl.receipt_photo": "Foto del tique",
+   "tpl.spent": "Ha gastado {amount} {subject} {period}, {sir}",
+   "tpl.spent_by": "{person} ha gastado {amount} {subject} {period}, {sir}",
+   "tpl.the_shop": "la tienda"
+  },
+  "fr": {
+   "addr.madam": "madame",
+   "addr.sir": "monsieur",
+   "cat.alcohol": "en alcool",
+   "cat.beauty": "en soins",
+   "cat.clothes": "en vêtements",
+   "cat.commitments": "en factures",
+   "cat.entertainment": "en loisirs",
+   "cat.food": "en nourriture",
+   "cat.health": "en santé",
+   "cat.household": "pour la maison",
+   "cat.other": "en divers",
+   "cat.recreation": "en passe-temps",
+   "cat.snacks": "en grignotage",
+   "cat.subscriptions": "en abonnements",
+   "cat.sweets": "en sucreries",
+   "cat.tobacco": "en tabac",
+   "cat.transport": "en transport",
+   "period.all_time": "au total",
+   "period.last_month": "le mois dernier",
+   "period.last_week": "la semaine dernière",
+   "period.last_year": "l'année dernière",
+   "period.month": "en {month}",
+   "period.this_month": "ce mois-ci",
+   "period.this_week": "cette semaine",
+   "period.this_year": "cette année",
+   "period.today": "aujourd'hui",
+   "period.yesterday": "hier",
+   "place.eating_out": "au restaurant",
+   "place.groceries": "en courses",
+   "place.other": "en divers",
+   "prev.day_before": "avant-hier",
+   "prev.last_week": "la semaine dernière",
+   "prev.last_year": "l'année dernière",
+   "prev.month": "{month}",
+   "prev.week_before": "la semaine précédente",
+   "prev.year": "{year}",
+   "prev.year_before": "l'année précédente",
+   "prev.yesterday": "hier",
+   "tag.beer": "en bière",
+   "tag.bread": "en pain",
+   "tag.chips": "en chips",
+   "tag.fish": "en poisson",
+   "tag.frozen": "en surgelés",
+   "tag.fruits": "en fruits",
+   "tag.kids": "pour les enfants",
+   "tag.meat": "en viande",
+   "tag.milk": "en lait",
+   "tag.vegetables": "en légumes",
+   "tag.wine": "en vin",
+   "tpl.and": "et",
+   "tpl.items_from": "reste des achats ({shop})",
+   "tpl.none": "Rien dépensé {subject} {period}, {sir}.",
+   "tpl.none_by": "{person} n'a rien dépensé {subject} {period}, {sir}.",
+   "tpl.part": "{amount} {label}",
+   "tpl.parts": " : {parts}",
+   "tpl.product": "en {product}",
+   "tpl.receipt_photo": "Photo du ticket",
+   "tpl.spent": "Vous avez dépensé {amount} {subject} {period}, {sir}",
+   "tpl.spent_by": "{person} a dépensé {amount} {subject} {period}, {sir}",
+   "tpl.the_shop": "magasin"
+  },
+  "tr": {
+   "addr.madam": "efendim",
+   "addr.sir": "efendim",
+   "cat.alcohol": "alkole",
+   "cat.beauty": "bakıma",
+   "cat.clothes": "giyime",
+   "cat.commitments": "faturalara",
+   "cat.entertainment": "eğlenceye",
+   "cat.food": "yemeğe",
+   "cat.health": "sağlığa",
+   "cat.household": "ev ihtiyaçlarına",
+   "cat.other": "diğer şeylere",
+   "cat.recreation": "hobilere",
+   "cat.snacks": "atıştırmalıklara",
+   "cat.subscriptions": "aboneliklere",
+   "cat.sweets": "tatlılara",
+   "cat.tobacco": "tütüne",
+   "cat.transport": "ulaşıma",
+   "period.all_time": "toplamda",
+   "period.last_month": "geçen ay",
+   "period.last_week": "geçen hafta",
+   "period.last_year": "geçen yıl",
+   "period.month": "{month} ayında",
+   "period.this_month": "bu ay",
+   "period.this_week": "bu hafta",
+   "period.this_year": "bu yıl",
+   "period.today": "bugün",
+   "period.yesterday": "dün",
+   "place.eating_out": "dışarıda yemeğe",
+   "place.groceries": "markete",
+   "place.other": "diğer şeylere",
+   "prev.day_before": "önceki güne",
+   "prev.last_week": "geçen haftaya",
+   "prev.last_year": "geçen yıla",
+   "prev.month": "{month} ayına",
+   "prev.week_before": "bir önceki haftaya",
+   "prev.year": "{year} yılına",
+   "prev.year_before": "bir önceki yıla",
+   "prev.yesterday": "düne",
+   "tag.beer": "biraya",
+   "tag.bread": "ekmeğe",
+   "tag.chips": "cipse",
+   "tag.fish": "balığa",
+   "tag.frozen": "dondurulmuş gıdaya",
+   "tag.fruits": "meyveye",
+   "tag.kids": "çocuklara",
+   "tag.meat": "ete",
+   "tag.milk": "süte",
+   "tag.vegetables": "sebzeye",
+   "tag.wine": "şaraba",
+   "tpl.and": "ve",
+   "tpl.items_from": "{shop} alışverişinin kalanı",
+   "tpl.none": "{period} {subject} hiç harcama yok, {sir}.",
+   "tpl.none_by": "{person} {period} {subject} hiç harcamadı, {sir}.",
+   "tpl.part": "{label} {amount}",
+   "tpl.product": "{product} için",
+   "tpl.receipt_photo": "Fiş fotoğrafı",
+   "tpl.spent": "{period} {subject} {amount} harcadınız, {sir}",
+   "tpl.spent_by": "{person} {period} {subject} {amount} harcadı, {sir}",
+   "tpl.the_shop": "Mağaza"
+  },
+  "uk": {
+   "addr.madam": "пані",
+   "addr.sir": "сер",
+   "cat.alcohol": "на алкоголь",
+   "cat.beauty": "на красу",
+   "cat.clothes": "на одяг",
+   "cat.commitments": "на рахунки",
+   "cat.entertainment": "на розваги",
+   "cat.food": "на їжу",
+   "cat.health": "на здоров'я",
+   "cat.household": "на побут",
+   "cat.other": "на інше",
+   "cat.recreation": "на хобі",
+   "cat.snacks": "на снеки",
+   "cat.subscriptions": "на підписки",
+   "cat.sweets": "на солодощі",
+   "cat.tobacco": "на тютюн",
+   "cat.transport": "на транспорт",
+   "period.all_time": "за весь час",
+   "period.last_month": "минулого місяця",
+   "period.last_week": "минулого тижня",
+   "period.last_year": "минулого року",
+   "period.month.1": "у січні",
+   "period.month.10": "у жовтні",
+   "period.month.11": "у листопаді",
+   "period.month.12": "у грудні",
+   "period.month.2": "у лютому",
+   "period.month.3": "у березні",
+   "period.month.4": "у квітні",
+   "period.month.5": "у травні",
+   "period.month.6": "у червні",
+   "period.month.7": "у липні",
+   "period.month.8": "у серпні",
+   "period.month.9": "у вересні",
+   "period.this_month": "цього місяця",
+   "period.this_week": "цього тижня",
+   "period.this_year": "цього року",
+   "period.today": "сьогодні",
+   "period.yesterday": "вчора",
+   "place.eating_out": "у закладах",
+   "place.groceries": "на продукти",
+   "place.other": "на інше",
+   "prev.day_before": "позавчорашнім днем",
+   "prev.last_week": "минулим тижнем",
+   "prev.last_year": "минулим роком",
+   "prev.month.1": "січнем",
+   "prev.month.10": "жовтнем",
+   "prev.month.11": "листопадом",
+   "prev.month.12": "груднем",
+   "prev.month.2": "лютим",
+   "prev.month.3": "березнем",
+   "prev.month.4": "квітнем",
+   "prev.month.5": "травнем",
+   "prev.month.6": "червнем",
+   "prev.month.7": "липнем",
+   "prev.month.8": "серпнем",
+   "prev.month.9": "вереснем",
+   "prev.week_before": "позаминулим тижнем",
+   "prev.year": "{year} роком",
+   "prev.year_before": "позаминулим роком",
+   "prev.yesterday": "учорашнім днем",
+   "tag.beer": "на пиво",
+   "tag.bread": "на хліб",
+   "tag.chips": "на чипси",
+   "tag.fish": "на рибу",
+   "tag.frozen": "на заморожене",
+   "tag.fruits": "на фрукти",
+   "tag.kids": "на дітей",
+   "tag.meat": "на м'ясо",
+   "tag.milk": "на молоко",
+   "tag.vegetables": "на овочі",
+   "tag.wine": "на вино",
+   "tpl.and": "і",
+   "tpl.items_from": "покупки з {shop}",
+   "tpl.none": "Ані копійки {subject} {period}, {sir}.",
+   "tpl.none_by": "{person}: ані копійки {subject} {period}, {sir}.",
+   "tpl.part": "{amount} {label}",
+   "tpl.product": "на {product}",
+   "tpl.receipt_photo": "Фото чека",
+   "tpl.spent": "Ви витратили {amount} {subject} {period}, {sir}",
+   "tpl.spent_by": "{person}: {amount} {subject} {period}, {sir}",
+   "tpl.the_shop": "магазину"
+  }
  }
 }
