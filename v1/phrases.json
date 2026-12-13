@@ -2050,8 +2050,8 @@
    "tpl.the_shop": "magasin"
   },
   "tr": {
-   "addr.madam": "efendim",
-   "addr.sir": "efendim",
+   "addr.madam": "hanımefendi",
+   "addr.sir": "beyefendi",
    "cat.alcohol": "alkole",
    "cat.beauty": "bakıma",
    "cat.clothes": "giyime",

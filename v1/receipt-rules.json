@@ -6,6 +6,7 @@
   "gutschein",
   "aktion"
  ],
+ "howStoreTypesWork": "storeTypes: words looked for as whole words in the top lines of a receipt (the shop's name and header). The first type that matches gives items Mr. Tally could not recognise a category (and a place). Known products always keep their own.",
  "howWordsWork": "Words are found as whole words, in any letter case; a space matches any spaces. A * at the end means 'and anything after it' (preis* also finds Preisvorteil). totalWords may be anywhere in a line; subtotalWords and discountWords anywhere, even inside a longer word; paymentWords and notProductWords must START the line, unless they begin with a * (then anywhere). skipLines of a store are lines that are never products.",
  "notProductWords": [
   "tel",
@@ -33,7 +34,51 @@
   "brutto",
   "netto",
   "stück",
-  "nr"
+  "nr",
+  "штрих-код",
+  "штрих код",
+  "шк",
+  "каса",
+  "касир",
+  "чек",
+  "тов",
+  "фоп",
+  "фн",
+  "зн",
+  "пн",
+  "ід",
+  "ідентифіковано",
+  "баланс",
+  "нараховано",
+  "телефон",
+  "тел",
+  "запрошуємо",
+  "акції",
+  "власний рахунок",
+  "балобонуси",
+  "*зі знижкою",
+  "уцінка",
+  "без пдв",
+  "# в т.ч.",
+  "art/",
+  "*/ ea",
+  "factura",
+  "n.fact",
+  "n.caja",
+  "descripcion",
+  "descripción",
+  "cantidad",
+  "can.",
+  "cajero",
+  "fecha",
+  "hora",
+  "cif",
+  "nif",
+  "desgloses",
+  "tipo iva",
+  "qr tributario",
+  "total articulos",
+  "total artículos"
  ],
  "paymentWords": [
   "mastercard",
@@ -140,7 +185,120 @@
   "оплата карткою",
   "بطاقة ائتمان",
   "بطاقة مصرفية",
-  "الدفع بالبطاقة"
+  "الدفع بالبطاقة",
+  "готівкою",
+  "готівки",
+  "заокруглення",
+  "оплата",
+  "картка",
+  "безготівкова",
+  "сума без пдв",
+  "сума комісії",
+  "tarjet*",
+  "importe"
+ ],
+ "storeTypes": [
+  {
+   "category": "food",
+   "place": "eating_out",
+   "words": [
+    "restaurante",
+    "restaurant",
+    "ресторан",
+    "кафе",
+    "cafe",
+    "café",
+    "cafetería",
+    "кав'ярня",
+    "lokanta",
+    "restoran",
+    "مطعم",
+    "مقهى",
+    "brasserie",
+    "bistro",
+    "pizzeria"
+   ]
+  },
+  {
+   "category": "health",
+   "words": [
+    "аптека",
+    "аптечна",
+    "apotheke",
+    "farmacia",
+    "pharmacie",
+    "pharmacy",
+    "eczane",
+    "صيدلية"
+   ]
+  },
+  {
+   "category": "household",
+   "words": [
+    "ikea",
+    "obi",
+    "bauhaus",
+    "hornbach",
+    "leroy merlin",
+    "bricomart",
+    "епіцентр",
+    "jysk",
+    "koçtaş"
+   ]
+  },
+  {
+   "category": "beauty",
+   "words": [
+    "dm-drogerie",
+    "rossmann",
+    "douglas",
+    "sephora",
+    "watsons",
+    "eva",
+    "простор"
+   ]
+  },
+  {
+   "category": "food",
+   "place": "groceries",
+   "words": [
+    "атб",
+    "atb",
+    "сільпо",
+    "silpo",
+    "фора",
+    "novus",
+    "варус",
+    "ашан",
+    "auchan",
+    "dia",
+    "mercadona",
+    "carrefour",
+    "lidl",
+    "aldi",
+    "alcampo",
+    "eroski",
+    "consum",
+    "bim",
+    "a101",
+    "şok",
+    "migros",
+    "monoprix",
+    "franprix",
+    "intermarché",
+    "leclerc",
+    "edeka",
+    "rewe",
+    "netto",
+    "penny",
+    "kaufland",
+    "spar",
+    "супермаркет",
+    "supermercado",
+    "supermarché",
+    "supermarkt"
+   ]
+  }
  ],
  "stores": [
   {
@@ -269,6 +427,8 @@
   "net à payer",
   "net a payer",
   "à payer",
-  "a payer"
+  "a payer",
+  "підсумок",
+  "total compra"
  ]
 }
