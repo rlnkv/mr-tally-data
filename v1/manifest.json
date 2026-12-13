@@ -11,9 +11,9 @@
    "version": 5
   },
   "receipt-rules.json": {
-   "bytes": 3116,
-   "sha256": "ac0afc9a65c08472e7e6cc2e0fc6aef5a7d43888279121b8e69578b3791e89a6",
-   "version": 4
+   "bytes": 4648,
+   "sha256": "5cdd0d4a6bf0b05205884818200b0c76b83decab01e784ddc237377c2d411c30",
+   "version": 5
   }
  },
  "schema": 1
