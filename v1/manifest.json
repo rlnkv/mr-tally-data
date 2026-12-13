@@ -6,9 +6,9 @@
    "version": 7
   },
   "phrases.json": {
-   "bytes": 161848,
-   "sha256": "d3c95755114f2fe72981d10c4ff92fb0a09f913da60ff53b6dc8d76c05c1faf8",
-   "version": 13
+   "bytes": 180880,
+   "sha256": "2f19ad2164a3bcb3b587abd6859ffdf425867f8e69cceabbfe51b7cd96e476a7",
+   "version": 15
   },
   "receipt-rules.json": {
    "bytes": 12780,
