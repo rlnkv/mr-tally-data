@@ -1,4 +1,1077 @@
 {
+ "cheeky": {
+  "added": [
+   "{name}. Filed, {sir}, and I promise I only smirked a little.",
+   "Into the ledger it goes, {sir}. {name} will be discussed at the staff meeting.",
+   "{name}, recorded. The ledger and I exchanged a look, {sir}. A friendly one."
+  ],
+  "again": [
+   "{name} again, {sir}? At this point it should pay rent in the ledger.",
+   "Another {name}, {sir}. I have stopped being surprised and started being fond.",
+   "{name}, back by popular demand, {sir}."
+  ],
+  "answer_eating_out": [
+   "The kitchen at home has started leaving you little notes, {sir}.",
+   "The restaurants of this city thank you for your loyal custom, {sir}.",
+   "Your oven asked me whether you still live here, {sir}."
+  ],
+  "big": [
+   "That one made my monocle pop out, {sir}. Filed nonetheless.",
+   "{name}. The wallet would like a word, {sir}. I told it now is not a good time.",
+   "A grand gesture, {sir}. The ledger has asked for a little sit-down."
+  ],
+  "de.added": [
+   "{name}. Eingetragen, {sir}, und ich habe nur ein ganz kleines bisschen geschmunzelt.",
+   "{name} kommt ins Buch. Wir besprechen es bei der nächsten Dienstbotenrunde, {sir}.",
+   "{name}, verbucht. Das Kassenbuch und ich haben uns angesehen, {sir}. Freundlich."
+  ],
+  "de.again": [
+   "Schon wieder {name}, {sir}? Langsam sollte es im Kassenbuch Miete zahlen.",
+   "Noch einmal {name}, {sir}. Ich bin nicht mehr überrascht, sondern gerührt.",
+   "{name}, auf vielfachen Wunsch zurück, {sir}."
+  ],
+  "de.answer_eating_out": [
+   "Die Küche zu Hause hinterlässt Ihnen inzwischen kleine Zettel, {sir}.",
+   "Die Restaurants dieser Stadt danken für Ihre Treue, {sir}.",
+   "Ihr Backofen fragte mich, ob Sie noch hier wohnen, {sir}."
+  ],
+  "de.big": [
+   "Bei diesem Eintrag ist mir das Monokel herausgefallen, {sir}. Verbucht ist er trotzdem.",
+   "{name}. Die Geldbörse möchte Sie kurz sprechen, {sir}. Ich sagte, es passe gerade nicht.",
+   "Eine große Geste, {sir}. Das Kassenbuch braucht kurz einen Stuhl."
+  ],
+  "de.late_night": [
+   "{name} um diese Uhrzeit, {sir}? Die Eulen schreiben mit.",
+   "Einkaufen um Mitternacht, {sir}. Kühn. Das Kassenbuch ist schon im Schlafanzug, aber beeindruckt."
+  ],
+  "de.treats": [
+   "{name}, {sir}. Rein zur Erforschung des Glücks, nehme ich an.",
+   "Leckereien, {sir}. Verbucht unter „Notvorrat für gute Laune“.",
+   "{name}. Die Keksdose lässt herzlich danken, {sir}."
+  ],
+  "es.added": [
+   "{name}. Apuntado, {sir}, y le prometo que solo he sonreído un poquito.",
+   "{name}, al libro. Lo comentaremos en la reunión del servicio, {sir}.",
+   "{name}, registrado. El libro y yo nos hemos mirado, {sir}. Con cariño."
+  ],
+  "es.again": [
+   "¿Otra vez {name}, {sir}? A este paso tendrá que pagar alquiler en el libro.",
+   "Otro {name}, {sir}. Ya no me sorprende; me enternece.",
+   "{name}, de vuelta a petición del público, {sir}."
+  ],
+  "es.answer_eating_out": [
+   "La cocina de casa ha empezado a dejarle notitas, {sir}.",
+   "Los restaurantes de la ciudad le agradecen su fidelidad, {sir}.",
+   "Su horno me ha preguntado si todavía vive usted aquí, {sir}."
+  ],
+  "es.big": [
+   "Con este apunte se me ha caído el monóculo, {sir}. Apuntado de todos modos.",
+   "{name}. La cartera quiere hablar con usted, {sir}. Le he dicho que ahora no es buen momento.",
+   "Un gesto grandioso, {sir}. El libro ha pedido sentarse un momento."
+  ],
+  "es.late_night": [
+   "¿{name} a estas horas, {sir}? Los búhos están tomando apuntes.",
+   "Compras a medianoche, {sir}. Qué valor. El libro ya está en pijama, pero impresionado."
+  ],
+  "es.treats": [
+   "{name}, {sir}. Pura investigación sobre la felicidad, supongo.",
+   "Caprichos, {sir}. Los archivo en «reserva de emergencia de buen humor».",
+   "{name}. La lata de galletas le manda una nota de agradecimiento, {sir}."
+  ],
+  "late_night": [
+   "{name} at this hour, {sir}? The owls are taking notes.",
+   "Midnight shopping, {sir}. Bold. The ledger is in its pyjamas, but it is impressed."
+  ],
+  "treats": [
+   "{name}, {sir}. Purely for research into happiness, I assume.",
+   "Treats, {sir}. I shall file them under 'emergency morale supplies'.",
+   "{name}. The biscuit tin has sent a thank-you note, {sir}."
+  ],
+  "uk.added": [
+   "{name}. Записав, {sir}, і чесно — лише трохи усміхнувся.",
+   "{name} — у книгу. Обговоримо на нараді прислуги, {sir}.",
+   "{name} записано. Ми з книгою перезирнулися, {sir}. Дружньо."
+  ],
+  "uk.again": [
+   "Знову {name}, {sir}? Час уже брати з нього орендну плату в книзі.",
+   "Ще раз {name}, {sir}. Я вже не дивуюся, а прив'язуюся.",
+   "{name} повертається на бажання публіки, {sir}."
+  ],
+  "uk.answer_eating_out": [
+   "Домашня кухня почала залишати вам записочки, {sir}.",
+   "Ресторани міста дякують вам за вірність, {sir}.",
+   "Ваша духовка питала, чи ви ще тут живете, {sir}."
+  ],
+  "uk.big": [
+   "Від цього запису в мене випав монокль, {sir}. Але записав.",
+   "{name}. Гаманець хотів би поговорити, {sir}. Я сказав, що зараз не час.",
+   "Широкий жест, {sir}. Книга попросила хвилинку посидіти."
+  ],
+  "uk.late_night": [
+   "{name} о такій порі, {sir}? Сови вже конспектують.",
+   "Покупки опівночі, {sir}. Сміливо. Книга вже в піжамі, але вражена."
+  ],
+  "uk.treats": [
+   "{name}, {sir}. Суто для дослідження щастя, я так розумію.",
+   "Смаколики, {sir}. Запишу в розділ «аварійний запас гарного настрою».",
+   "{name}. Бляшанка з печивом передає подяку, {sir}."
+  ]
+ },
+ "gentle": {
+  "added": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "again": [
+   4,
+   5,
+   6
+  ],
+  "alcohol": [
+   0,
+   4,
+   10
+  ],
+  "answer": [
+   1,
+   2,
+   3,
+   7,
+   8
+  ],
+  "answer_alcohol": [
+   0,
+   1,
+   6
+  ],
+  "answer_big": [
+   1,
+   3
+  ],
+  "answer_eating_out": [
+   2,
+   5
+  ],
+  "answer_none": [
+   2
+  ],
+  "answer_small": [
+   4,
+   5
+  ],
+  "answer_spendy": [
+   1,
+   3,
+   4
+  ],
+  "answer_thrifty": [
+   1,
+   3,
+   4
+  ],
+  "ar.again": [
+   2,
+   3
+  ],
+  "ar.answer": [
+   1,
+   2,
+   4
+  ],
+  "ar.answer_big": [
+   1,
+   3
+  ],
+  "ar.answer_eating_out": [
+   3
+  ],
+  "ar.answer_none": [
+   2
+  ],
+  "ar.answer_small": [
+   1
+  ],
+  "ar.answer_spendy": [
+   1
+  ],
+  "ar.answer_thrifty": [
+   1,
+   2
+  ],
+  "ar.bar_again": [
+   3
+  ],
+  "ar.big": [
+   2,
+   3
+  ],
+  "ar.big_shop": [
+   1,
+   3
+  ],
+  "ar.bills": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "ar.confused": [
+   1,
+   3
+  ],
+  "ar.empty": [
+   0
+  ],
+  "ar.first_of_month": [
+   1,
+   2
+  ],
+  "ar.greeting_afternoon": [
+   0,
+   2,
+   5
+  ],
+  "ar.greeting_evening": [
+   0,
+   1,
+   2
+  ],
+  "ar.greeting_morning": [
+   0,
+   1,
+   4
+  ],
+  "ar.groceries": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "ar.hello": [
+   1,
+   3,
+   4
+  ],
+  "ar.late_night": [
+   3
+  ],
+  "ar.stats_empty": [
+   0
+  ],
+  "ar.stats_first": [
+   0,
+   1
+  ],
+  "ar.stats_spendy": [
+   2
+  ],
+  "ar.stats_steady": [
+   0,
+   1,
+   2
+  ],
+  "ar.stats_thrifty": [
+   0,
+   1,
+   2
+  ],
+  "ar.tobacco": [
+   1
+  ],
+  "ar.treats": [
+   2,
+   4
+  ],
+  "bar": [
+   5,
+   8
+  ],
+  "bar_again": [
+   6
+  ],
+  "big": [
+   2,
+   6,
+   9
+  ],
+  "big_shop": [
+   1,
+   3,
+   5,
+   6
+  ],
+  "bills": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7
+  ],
+  "confused": [
+   1,
+   3,
+   5
+  ],
+  "de.added": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7,
+   8
+  ],
+  "de.again": [
+   2,
+   3
+  ],
+  "de.alcohol": [
+   0,
+   4
+  ],
+  "de.answer": [
+   1,
+   2,
+   4
+  ],
+  "de.answer_alcohol": [
+   0,
+   1
+  ],
+  "de.answer_big": [
+   1,
+   3
+  ],
+  "de.answer_eating_out": [
+   3
+  ],
+  "de.answer_none": [
+   2
+  ],
+  "de.answer_small": [
+   1
+  ],
+  "de.answer_spendy": [
+   1
+  ],
+  "de.answer_thrifty": [
+   1,
+   2
+  ],
+  "de.bar": [
+   3
+  ],
+  "de.bar_again": [
+   3
+  ],
+  "de.big": [
+   2,
+   3
+  ],
+  "de.big_shop": [
+   1,
+   3
+  ],
+  "de.bills": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "de.confused": [
+   1,
+   3
+  ],
+  "de.empty": [
+   0
+  ],
+  "de.first_of_month": [
+   1,
+   2
+  ],
+  "de.greeting_afternoon": [
+   0,
+   2,
+   5
+  ],
+  "de.greeting_evening": [
+   0,
+   1,
+   2
+  ],
+  "de.greeting_morning": [
+   0,
+   1,
+   4
+  ],
+  "de.groceries": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "de.hello": [
+   1,
+   3,
+   4
+  ],
+  "de.late_night": [
+   3
+  ],
+  "de.many": [
+   0,
+   4,
+   5
+  ],
+  "de.stats_empty": [
+   0
+  ],
+  "de.stats_first": [
+   0,
+   1
+  ],
+  "de.stats_spendy": [
+   2
+  ],
+  "de.stats_steady": [
+   0,
+   1,
+   2
+  ],
+  "de.stats_thrifty": [
+   0,
+   1,
+   2
+  ],
+  "de.tobacco": [
+   1
+  ],
+  "de.treats": [
+   2,
+   4
+  ],
+  "empty": [
+   0
+  ],
+  "es.added": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7,
+   8
+  ],
+  "es.again": [
+   2,
+   3
+  ],
+  "es.alcohol": [
+   0,
+   4
+  ],
+  "es.answer": [
+   1,
+   2,
+   4
+  ],
+  "es.answer_alcohol": [
+   0,
+   1
+  ],
+  "es.answer_big": [
+   1,
+   3
+  ],
+  "es.answer_eating_out": [
+   3
+  ],
+  "es.answer_none": [
+   2
+  ],
+  "es.answer_small": [
+   3
+  ],
+  "es.answer_spendy": [
+   1
+  ],
+  "es.answer_thrifty": [
+   1,
+   2
+  ],
+  "es.bar": [
+   3
+  ],
+  "es.bar_again": [
+   3
+  ],
+  "es.big": [
+   2,
+   3
+  ],
+  "es.big_shop": [
+   1,
+   3
+  ],
+  "es.bills": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "es.confused": [
+   1,
+   3
+  ],
+  "es.empty": [
+   0
+  ],
+  "es.first_of_month": [
+   1,
+   2
+  ],
+  "es.greeting_afternoon": [
+   0,
+   2,
+   5
+  ],
+  "es.greeting_evening": [
+   0,
+   1,
+   2
+  ],
+  "es.greeting_morning": [
+   0,
+   1,
+   4
+  ],
+  "es.groceries": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "es.hello": [
+   1,
+   3,
+   4
+  ],
+  "es.late_night": [
+   3
+  ],
+  "es.many": [
+   0,
+   4
+  ],
+  "es.stats_empty": [
+   0
+  ],
+  "es.stats_first": [
+   0,
+   1
+  ],
+  "es.stats_spendy": [
+   2
+  ],
+  "es.stats_steady": [
+   0,
+   1,
+   2
+  ],
+  "es.stats_thrifty": [
+   0,
+   1,
+   2
+  ],
+  "es.tobacco": [
+   1
+  ],
+  "es.treats": [
+   2,
+   4
+  ],
+  "first_of_month": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ],
+  "fr.added": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7,
+   8
+  ],
+  "fr.again": [
+   2,
+   3
+  ],
+  "fr.alcohol": [
+   0,
+   4
+  ],
+  "fr.answer": [
+   1,
+   2,
+   4
+  ],
+  "fr.answer_alcohol": [
+   0,
+   1
+  ],
+  "fr.answer_big": [
+   1,
+   3
+  ],
+  "fr.answer_eating_out": [
+   3
+  ],
+  "fr.answer_none": [
+   2
+  ],
+  "fr.answer_small": [
+   1
+  ],
+  "fr.answer_spendy": [
+   1
+  ],
+  "fr.answer_thrifty": [
+   1,
+   2
+  ],
+  "fr.bar": [
+   3
+  ],
+  "fr.bar_again": [
+   3
+  ],
+  "fr.big": [
+   2,
+   3
+  ],
+  "fr.big_shop": [
+   1,
+   3
+  ],
+  "fr.bills": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "fr.confused": [
+   1,
+   3
+  ],
+  "fr.empty": [
+   0
+  ],
+  "fr.first_of_month": [
+   1,
+   2
+  ],
+  "fr.greeting_afternoon": [
+   0,
+   2,
+   5
+  ],
+  "fr.greeting_evening": [
+   0,
+   1,
+   2
+  ],
+  "fr.greeting_morning": [
+   0,
+   1,
+   4
+  ],
+  "fr.groceries": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "fr.hello": [
+   1,
+   3,
+   4
+  ],
+  "fr.late_night": [
+   3
+  ],
+  "fr.stats_empty": [
+   0
+  ],
+  "fr.stats_first": [
+   0,
+   1
+  ],
+  "fr.stats_spendy": [
+   2
+  ],
+  "fr.stats_steady": [
+   0,
+   1,
+   2
+  ],
+  "fr.stats_thrifty": [
+   0,
+   1,
+   2
+  ],
+  "fr.tobacco": [
+   1
+  ],
+  "fr.treats": [
+   2,
+   4
+  ],
+  "greeting_afternoon": [
+   0,
+   2,
+   7,
+   9
+  ],
+  "greeting_evening": [
+   0,
+   2,
+   6,
+   9
+  ],
+  "greeting_morning": [
+   0,
+   1,
+   8,
+   10
+  ],
+  "groceries": [
+   1,
+   3,
+   4,
+   7,
+   9
+  ],
+  "hello": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "late_night": [
+   4,
+   6
+  ],
+  "many": [
+   0,
+   4,
+   6,
+   7
+  ],
+  "stats_empty": [
+   0,
+   2
+  ],
+  "stats_first": [
+   0,
+   1,
+   2
+  ],
+  "stats_spendy": [
+   2,
+   4
+  ],
+  "stats_steady": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "stats_thrifty": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "tobacco": [
+   6
+  ],
+  "tr.again": [
+   2,
+   3
+  ],
+  "tr.answer": [
+   1,
+   2,
+   4
+  ],
+  "tr.answer_alcohol": [
+   0,
+   1
+  ],
+  "tr.answer_big": [
+   1,
+   3
+  ],
+  "tr.answer_eating_out": [
+   3
+  ],
+  "tr.answer_none": [
+   2
+  ],
+  "tr.answer_small": [
+   1
+  ],
+  "tr.answer_spendy": [
+   1
+  ],
+  "tr.answer_thrifty": [
+   1,
+   2
+  ],
+  "tr.bar_again": [
+   3
+  ],
+  "tr.big": [
+   2,
+   3
+  ],
+  "tr.big_shop": [
+   1,
+   3
+  ],
+  "tr.bills": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "tr.confused": [
+   1,
+   3
+  ],
+  "tr.empty": [
+   0
+  ],
+  "tr.first_of_month": [
+   1,
+   2
+  ],
+  "tr.greeting_afternoon": [
+   0,
+   2,
+   5
+  ],
+  "tr.greeting_evening": [
+   0,
+   1,
+   2
+  ],
+  "tr.greeting_morning": [
+   0,
+   1,
+   4
+  ],
+  "tr.groceries": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "tr.hello": [
+   1,
+   3,
+   4
+  ],
+  "tr.late_night": [
+   3
+  ],
+  "tr.stats_empty": [
+   0
+  ],
+  "tr.stats_first": [
+   0,
+   1
+  ],
+  "tr.stats_spendy": [
+   2
+  ],
+  "tr.stats_steady": [
+   0,
+   1,
+   2
+  ],
+  "tr.stats_thrifty": [
+   0,
+   1,
+   2
+  ],
+  "tr.tobacco": [
+   1
+  ],
+  "tr.treats": [
+   2,
+   4
+  ],
+  "treats": [
+   2,
+   6,
+   7,
+   8,
+   9
+  ],
+  "uk.added": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7,
+   8
+  ],
+  "uk.again": [
+   2,
+   3
+  ],
+  "uk.alcohol": [
+   0,
+   4
+  ],
+  "uk.answer": [
+   1,
+   2,
+   4
+  ],
+  "uk.answer_alcohol": [
+   0,
+   1
+  ],
+  "uk.answer_big": [
+   1,
+   3
+  ],
+  "uk.answer_eating_out": [
+   3
+  ],
+  "uk.answer_none": [
+   2
+  ],
+  "uk.answer_small": [
+   3
+  ],
+  "uk.answer_spendy": [
+   1
+  ],
+  "uk.answer_thrifty": [
+   1,
+   2
+  ],
+  "uk.bar": [
+   3
+  ],
+  "uk.bar_again": [
+   3
+  ],
+  "uk.big": [
+   2,
+   3
+  ],
+  "uk.big_shop": [
+   1,
+   3
+  ],
+  "uk.bills": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "uk.confused": [
+   1,
+   3
+  ],
+  "uk.empty": [
+   0
+  ],
+  "uk.first_of_month": [
+   1,
+   2
+  ],
+  "uk.greeting_afternoon": [
+   0,
+   2,
+   6
+  ],
+  "uk.greeting_evening": [
+   0,
+   1,
+   2
+  ],
+  "uk.greeting_morning": [
+   0,
+   1,
+   4
+  ],
+  "uk.groceries": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "uk.hello": [
+   1,
+   3,
+   4
+  ],
+  "uk.late_night": [
+   3
+  ],
+  "uk.many": [
+   0,
+   4,
+   5
+  ],
+  "uk.stats_empty": [
+   0
+  ],
+  "uk.stats_first": [
+   0,
+   1
+  ],
+  "uk.stats_spendy": [
+   2
+  ],
+  "uk.stats_steady": [
+   0,
+   1,
+   2
+  ],
+  "uk.stats_thrifty": [
+   0,
+   1,
+   2
+  ],
+  "uk.tobacco": [
+   1
+  ],
+  "uk.treats": [
+   2,
+   4
+  ]
+ },
  "languages": {
   "ar": "العربية",
   "de": "Deutsch",
@@ -294,6 +1367,17 @@
    "{count} بنود، {sir}. تكاد تكون رحلة استكشافية.",
    "موكب كامل، {sir}: {names}. سُجّل كل بند حسب ترتيب ظهوره."
   ],
+  "ar.neutral": [
+   "{name}: تم التسجيل.",
+   "تم تسجيل: {name}."
+  ],
+  "ar.neutral_many": [
+   "عدد البنود المسجلة: {count}. {names}."
+  ],
+  "ar.profile_card": [
+   "في الدفتر {count} قيدًا، {sir}، ولم يضِع منها شيء.",
+   "حتى الآن {count} قيدًا، {sir}. قلّما كان الدفتر بهذا الترتيب."
+  ],
   "ar.rate_offline": [
    "لم يكن بين يديّ سعر صرف حديث، {sir}، فاستعملت سعر {date}.",
    "أحدث سعر صرف متاح كان بتاريخ {date}، {sir}؛ سنكتفي به."
@@ -302,6 +1386,10 @@
    "تعذّر الحصول على سعر الصرف الآن، {sir}، لذا يبقى {amount} بعملته. حاول مرة أخرى لاحقًا.",
    "سعر الصرف غير متاح حاليًا، {sir}. ينتظر {amount} بعملته حتى المحاولة التالية."
   ],
+  "ar.receipt_check_first": [
+   "قبل تسجيله، {sir}، ألقِ نظرة على السطور ثم اضغط حفظ.",
+   "قُرئ وينتظر مراجعتك، {sir}. يُحتسب بعد الضغط على حفظ."
+  ],
   "ar.receipt_failed": [
    "أخشى أن هذه الفاتورة غلبتني، {sir}. ربما صورة أكثر استواءً في ضوء جيد؟ أو يكفي كتابة المجموع، مثل «Edeka 34,50».",
    "لم يستسلم أي سعر، {sir}. تُستحسن المحاولة مجددًا والفاتورة مبسوطة، أو كتابة «Rewe 21,90»."
@@ -309,6 +1397,10 @@
   "ar.receipt_mismatch": [
    "مجموع البنود أكثر من المبلغ المطبوع بـ {amount}، {sir}. ربما فاتني سطر أو خصم. نظرة سريعة على الإيصال تحسم الأمر.",
    "حسب حسابي، البنود تزيد على المجموع بـ {amount}، {sir}. لعل خصمًا أو سطرًا اختبأ عني."
+  ],
+  "ar.receipt_needs_review": [
+   "هناك ما لا يتطابق في هذا الإيصال، {sir}. علّمت السطور المشكوك فيها؛ ويُحتسب بعد أن تراجعه وتضغط حفظ.",
+   "الأرقام في هذا الإيصال لا تتفق، {sir}. يُرجى مراجعة السطور المعلَّمة؛ لن يُسجَّل شيء قبل الضغط على حفظ."
   ],
   "ar.receipt_reading": [
    "لحظة واحدة، {sir}. أضبط نظارتي الأحادية.",
@@ -330,6 +1422,10 @@
   "ar.receipt_unread": [
    "اعتراف صغير، {sir}: لم أستطع قراءة {amount}. سجّلتُه باسم «{name}»؛ يمكن الضغط على القسيمة لتقسيمه.",
    "تمتمت الفاتورة في بعض المواضع، {sir}. سُجّل {amount} معًا باسم «{name}» إلى أن يتّضح الأمر."
+  ],
+  "ar.search_empty": [
+   "فتّشت كل الأدراج، {sir}، ولم أجد شيئًا كهذا. ربما كلمة أخرى؟",
+   "لا أثر لذلك في الدفتر، {sir}. هل نجرّب كلمة أخرى؟"
   ],
   "ar.stats_empty": [
    "لا شيء مسجّل في هذه الفترة، {sir}. الصفحات ناصعة.",
@@ -620,6 +1716,18 @@
    "Eine ganze Prozession, {sir}: {names}. Alle in der Reihenfolge ihres Auftritts verbucht.",
    "{count} Zeilen. Die Feder hatte heute ihre Morgengymnastik, {sir}."
   ],
+  "de.neutral": [
+   "{name}: eingetragen.",
+   "Eingetragen: {name}."
+  ],
+  "de.neutral_many": [
+   "{count} Einträge gespeichert: {names}.",
+   "Eingetragen: {names}. Insgesamt {count}."
+  ],
+  "de.profile_card": [
+   "{count} Einträge im Buch, {sir}, und kein einziger verlegt.",
+   "Bisher {count} Einträge, {sir}. Das Kassenbuch war selten in besserer Ordnung."
+  ],
   "de.rate_offline": [
    "Ein frischer Kurs war nicht zur Hand, {sir}, also habe ich den vom {date} genommen.",
    "Der neueste erreichbare Kurs war vom {date}, {sir}; er muss genügen."
@@ -628,6 +1736,10 @@
    "Ich konnte gerade keinen Wechselkurs abrufen, {sir}, also bleibt {amount} in der eigenen Währung. Versuchen Sie es später noch einmal.",
    "Der Wechselkurs entzieht sich mir im Moment, {sir}. {amount} wartet in seiner Währung auf den nächsten Versuch."
   ],
+  "de.receipt_check_first": [
+   "Bevor er in die Bücher kommt, {sir}, werfen Sie bitte einen Blick auf die Zeilen und tippen auf Speichern.",
+   "Gelesen und bereit zur Prüfung, {sir}. Er zählt, sobald Sie auf Speichern tippen."
+  ],
   "de.receipt_failed": [
    "Ich fürchte, dieser Bon ist mir überlegen, {sir}. Vielleicht ein glatteres Foto bei gutem Licht? Oder tippen Sie einfach die Summe, etwa „Edeka 34,50“.",
    "Kein einziger Preis wollte sich ergeben, {sir}. Versuchen Sie es mit flach liegendem Bon noch einmal, oder schreiben Sie „Rewe 21,90“."
@@ -635,6 +1747,10 @@
   "de.receipt_mismatch": [
    "Die Zeilen ergeben {amount} mehr als die gedruckte Summe, {sir}. Vielleicht ist mir eine Zeile oder ein Rabatt entwischt. Ein Blick auf den Bon schafft Klarheit.",
    "Nach meiner Rechnung liegen die Posten {amount} über der Summe, {sir}. Ein Rabatt oder eine Zeile hat sich wohl versteckt."
+  ],
+  "de.receipt_needs_review": [
+   "Hier geht etwas nicht auf, {sir}. Ich habe die zweifelhaften Zeilen markiert; der Bon zählt, sobald Sie ihn geprüft und auf Speichern getippt haben.",
+   "Die Summen und ich sind uns bei diesem Bon nicht einig, {sir}. Bitte prüfen Sie die markierten Zeilen; nichts wird abgelegt, bevor Sie auf Speichern tippen."
   ],
   "de.receipt_reading": [
    "Einen Moment, {sir}. Ich justiere mein Monokel.",
@@ -656,6 +1772,10 @@
   "de.receipt_unread": [
    "Ein kleines Geständnis, {sir}: {amount} konnte ich nicht entziffern. Ich habe es als „{name}“ verbucht; tippen Sie auf den Zettel, um es aufzuteilen.",
    "Der Bon hat stellenweise genuschelt, {sir}. {amount} steht vorerst gesammelt unter „{name}“."
+  ],
+  "de.search_empty": [
+   "Ich habe jede Schublade durchsucht, {sir}, und nichts dergleichen gefunden. Vielleicht ein anderes Wort?",
+   "Davon keine Spur im Kassenbuch, {sir}. Versuchen wir ein anderes Wort?"
   ],
   "de.stats_empty": [
    "Für diesen Zeitraum ist nichts verbucht, {sir}. Die Seiten sind makellos.",
@@ -880,6 +2000,18 @@
    "{count} artículos, {sir}. Casi podríamos llamarlo una expedición.",
    "Toda una procesión, {sir}: {names}. Apuntados por orden de aparición."
   ],
+  "es.neutral": [
+   "{name}: apuntado.",
+   "Apuntado: {name}."
+  ],
+  "es.neutral_many": [
+   "{count} apuntes guardados: {names}.",
+   "Apuntado: {names}. En total, {count}."
+  ],
+  "es.profile_card": [
+   "{count} anotaciones en el libro, {sir}, y ni una extraviada.",
+   "{count} anotaciones hasta ahora, {sir}. El libro rara vez ha estado tan en orden."
+  ],
   "es.rate_offline": [
    "No tenía a mano un cambio reciente, {sir}, así que usé el del {date}.",
    "El cambio más reciente a mi alcance era del {date}, {sir}; tendrá que servir."
@@ -888,6 +2020,10 @@
    "Ahora mismo no he podido obtener el tipo de cambio, {sir}, así que {amount} se queda en su moneda. Inténtelo más tarde.",
    "El tipo de cambio se me resiste por ahora, {sir}. {amount} espera en su moneda hasta el próximo intento."
   ],
+  "es.receipt_check_first": [
+   "Antes de anotarlo, {sir}, eche un vistazo a las líneas y pulse Guardar.",
+   "Leído y a la espera de su revisión, {sir}. Contará cuando pulse Guardar."
+  ],
   "es.receipt_failed": [
    "Me temo que este tique me ha vencido, {sir}. ¿Quizá una foto más plana y con buena luz? O escriba simplemente el total, por ejemplo «Edeka 34,50».",
    "Ni un solo precio se ha rendido, {sir}. Pruebe de nuevo con el tique bien estirado, o escriba «Rewe 21,90»."
@@ -895,6 +2031,10 @@
   "es.receipt_mismatch": [
    "Las líneas suman {amount} más que el total impreso, {sir}. Quizá se me escapó una línea o un descuento. Un vistazo al tique lo aclarará.",
    "Según mis cuentas, los artículos superan el total en {amount}, {sir}. Algún descuento o línea se me habrá escondido."
+  ],
+  "es.receipt_needs_review": [
+   "Algo no cuadra en este tique, {sir}. He marcado las líneas dudosas; contará en cuanto lo revise y pulse Guardar.",
+   "Las cuentas de este tique y yo no coincidimos, {sir}. Revise las líneas marcadas; no se archiva nada hasta que pulse Guardar."
   ],
   "es.receipt_reading": [
    "Un momento, {sir}. Me ajusto el monóculo.",
@@ -916,6 +2056,10 @@
   "es.receipt_unread": [
    "Una pequeña confesión, {sir}: no he podido leer {amount}. Lo he apuntado como «{name}»; toque la nota para dividirlo.",
    "El tique murmuraba en algunas partes, {sir}. {amount} queda apuntado junto como «{name}» hasta que me diga algo mejor."
+  ],
+  "es.search_empty": [
+   "He revuelto todos los cajones, {sir}, y no hay nada parecido. ¿Quizá otra palabra?",
+   "Ni rastro de eso en el libro de cuentas, {sir}. ¿Probamos con otra palabra?"
   ],
   "es.stats_empty": [
    "Nada apuntado en este periodo, {sir}. Las páginas están impecables.",
@@ -1146,6 +2290,17 @@
    "{count} articles, {sir}. On pourrait presque parler d'expédition.",
    "Tout un cortège, {sir} : {names}. Noté par ordre d'apparition."
   ],
+  "fr.neutral": [
+   "{name} : enregistré.",
+   "Enregistré : {name}."
+  ],
+  "fr.neutral_many": [
+   "{count} entrées enregistrées : {names}."
+  ],
+  "fr.profile_card": [
+   "{count} entrées au registre, {sir}, et pas une d'égarée.",
+   "{count} entrées à ce jour, {sir}. Le registre a rarement été aussi bien tenu."
+  ],
   "fr.rate_offline": [
    "Je n'avais pas de cours récent sous la main, {sir}, j'ai donc pris celui du {date}.",
    "Le cours le plus récent à ma portée datait du {date}, {sir} ; il faudra s'en contenter."
@@ -1154,6 +2309,10 @@
    "Impossible d'obtenir le taux de change pour l'instant, {sir}, donc {amount} reste dans sa devise. Réessayez plus tard.",
    "Le taux de change m'échappe pour le moment, {sir}. {amount} attend dans sa devise jusqu'au prochain essai."
   ],
+  "fr.receipt_check_first": [
+   "Avant de le consigner, {sir}, jetez un œil aux lignes puis touchez Enregistrer.",
+   "Lu et en attente de votre contrôle, {sir}. Il comptera après Enregistrer."
+  ],
   "fr.receipt_failed": [
    "Je crains que ce ticket ne m'ait vaincu, {sir}. Une photo plus à plat et bien éclairée, peut-être ? Ou écrivez simplement le total, par exemple « Edeka 34,50 ».",
    "Pas un seul prix ne s'est rendu, {sir}. Réessayez avec le ticket bien à plat, ou écrivez « Rewe 21,90 »."
@@ -1161,6 +2320,10 @@
   "fr.receipt_mismatch": [
    "Les lignes font {amount} de plus que le total imprimé, {sir}. Une ligne ou une remise m'a peut-être échappé. Un coup d'œil au ticket tranchera.",
    "D'après mes calculs, les articles dépassent le total de {amount}, {sir}. Une remise ou une ligne s'est sans doute cachée."
+  ],
+  "fr.receipt_needs_review": [
+   "Quelque chose ne colle pas sur ce ticket, {sir}. J'ai marqué les lignes douteuses ; il comptera dès que vous l'aurez vérifié et touché Enregistrer.",
+   "Ce ticket et moi ne tombons pas d'accord sur les chiffres, {sir}. Vérifiez les lignes marquées ; rien n'est classé avant Enregistrer."
   ],
   "fr.receipt_reading": [
    "Un instant, {sir}. J'ajuste mon monocle.",
@@ -1182,6 +2345,10 @@
   "fr.receipt_unread": [
    "Un petit aveu, {sir} : je n'ai pas pu déchiffrer {amount}. Je l'ai noté comme « {name} » ; touchez la fiche pour le répartir.",
    "Le ticket marmonnait par endroits, {sir}. {amount} est noté ensemble comme « {name} » en attendant mieux."
+  ],
+  "fr.search_empty": [
+   "J'ai fouillé tous les tiroirs, {sir}, et rien de tel. Peut-être un autre mot ?",
+   "Pas la moindre trace dans le registre, {sir}. Essayons un autre mot ?"
   ],
   "fr.stats_empty": [
    "Rien de noté pour cette période, {sir}. Les pages sont immaculées.",
@@ -1304,6 +2471,19 @@
    "{count} lines, {sir}. I have given each one the attention it deserves, and a few the attention it doesn't.",
    "{names}, et cetera. Filed with the efficiency of a well-oiled butler, {sir}."
   ],
+  "neutral": [
+   "{name}: filed.",
+   "Filed: {name}.",
+   "{name}, noted."
+  ],
+  "neutral_many": [
+   "{count} entries filed: {names}.",
+   "Filed: {names}. {count} in all."
+  ],
+  "profile_card": [
+   "{count} entries in the ledger, {sir}, and not one of them mislaid.",
+   "{count} entries so far, {sir}. The ledger has rarely been in better order."
+  ],
   "rate_offline": [
    "I had no fresh rate to hand, {sir}, so I used the one from {date}.",
    "The newest rate within reach was from {date}, {sir}; it will have to do."
@@ -1312,6 +2492,10 @@
    "I could not fetch an exchange rate just now, {sir}, so {amount} stays in its own currency. Do try again later.",
    "The exchange rate eludes me at the moment, {sir}. {amount} waits in its own currency until we try again."
   ],
+  "receipt_check_first": [
+   "Before it goes into the books, {sir}, do cast an eye over the lines and tap Save.",
+   "Read and waiting for your inspection, {sir}. It counts once you tap Save."
+  ],
   "receipt_failed": [
    "I am afraid this receipt defeats me, {sir}. A flatter photo in good light, perhaps? Or simply type the total, such as 'Edeka 34,50'.",
    "Not a single price would surrender, {sir}. Do try again with the receipt laid flat, or type 'Rewe 21,90'."
@@ -1319,6 +2503,10 @@
   "receipt_mismatch": [
    "The lines come to {amount} more than the printed total, {sir}. A line may have slipped past me, or a discount hid itself. A glance at the receipt would settle it.",
    "By my arithmetic the items exceed the total by {amount}, {sir}. Perhaps a discount or a line escaped me; the receipt will know."
+  ],
+  "receipt_needs_review": [
+   "Something on this one does not add up, {sir}. I have marked the doubtful rows; it counts once you have had a look and tapped Save.",
+   "The sums and I disagree on this receipt, {sir}. Kindly check the marked rows; nothing is filed until you tap Save."
   ],
   "receipt_reading": [
    "One moment, {sir}. I am adjusting my monocle.",
@@ -1341,6 +2529,10 @@
    "One small confession, {sir}: {amount} of it I could not make out. I have filed that as '{name}'; tap the slip to split it.",
    "The receipt mumbled in places, {sir}. {amount} is filed together as '{name}' until you tell me better.",
    "A few lines would not speak to me, {sir}. Their {amount} waits under '{name}' for your expert eye."
+  ],
+  "search_empty": [
+   "I have turned out every drawer, {sir}, and found nothing of the sort. Perhaps another word?",
+   "Not a trace of it in the ledger, {sir}. Shall we try a different word?"
   ],
   "stats_empty": [
    "Nothing recorded for this period, {sir}. The pages are pristine.",
@@ -1562,6 +2754,17 @@
    "{count} kalem, {sir}. Neredeyse bir keşif seferi diyebiliriz.",
    "Koca bir kafile, {sir}: {names}. Hepsi geliş sırasına göre kaydedildi."
   ],
+  "tr.neutral": [
+   "{name}: kaydedildi.",
+   "Kaydedildi: {name}."
+  ],
+  "tr.neutral_many": [
+   "{count} kayıt eklendi: {names}."
+  ],
+  "tr.profile_card": [
+   "Defterde {count} kayıt var, {sir}, hiçbiri kaybolmadı.",
+   "Şimdiye kadar {count} kayıt, {sir}. Defter nadiren bu kadar düzenli olmuştur."
+  ],
   "tr.rate_offline": [
    "Elimde güncel bir kur yoktu, {sir}; {date} tarihli kuru kullandım.",
    "Ulaşabildiğim en yeni kur {date} tarihliydi, {sir}; şimdilik onunla idare edeceğiz."
@@ -1570,6 +2773,10 @@
    "Şu an döviz kurunu alamadım, {sir}; {amount} kendi para biriminde kalıyor. Daha sonra yeniden deneyin.",
    "Kur şimdilik elime geçmedi, {sir}. {amount} bir sonraki denemeye kadar kendi para biriminde bekliyor."
   ],
+  "tr.receipt_check_first": [
+   "Deftere geçmeden önce, {sir}, satırlara bir göz atıp Kaydet'e dokunun lütfen.",
+   "Okundu ve kontrolünüzü bekliyor, {sir}. Kaydet'e dokunduğunuzda sayılacak."
+  ],
   "tr.receipt_failed": [
    "Korkarım bu fiş beni yendi, {sir}. Belki iyi ışıkta daha düz bir fotoğraf? Ya da sadece toplamı yazın, örneğin “Edeka 34,50”.",
    "Tek bir fiyat bile teslim olmadı, {sir}. Fişi düz koyup tekrar deneyin ya da “Rewe 21,90” yazın."
@@ -1577,6 +2784,10 @@
   "tr.receipt_mismatch": [
    "Satırlar fişteki toplamdan {amount} fazla tutuyor, {sir}. Bir satırı ya da indirimi kaçırmış olabilirim. Fişe bir göz atmak iyi olur.",
    "Hesabıma göre kalemler toplamı {amount} aşıyor, {sir}. Bir indirim ya da satır gözümden kaçmış olmalı."
+  ],
+  "tr.receipt_needs_review": [
+   "Bu fişte bir şey tutmuyor, {sir}. Şüpheli satırları işaretledim; bir göz atıp Kaydet'e dokunduğunuzda sayılacak.",
+   "Bu fişte rakamlarla anlaşamadık, {sir}. Lütfen işaretli satırlara bakın; Kaydet'e dokunana kadar hiçbir şey kaydedilmez."
   ],
   "tr.receipt_reading": [
    "Bir saniye, {sir}. Monoklümü ayarlıyorum.",
@@ -1598,6 +2809,10 @@
   "tr.receipt_unread": [
    "Küçük bir itiraf, {sir}: {amount} tutarını okuyamadım. Bunu “{name}” olarak kaydettim; bölmek için fişe dokunun.",
    "Fiş yer yer mırıldandı, {sir}. {amount}, siz daha iyisini söyleyene kadar “{name}” olarak kaydedildi."
+  ],
+  "tr.search_empty": [
+   "Bütün çekmeceleri karıştırdım, {sir}, öyle bir şey bulamadım. Başka bir kelime mi deneyelim?",
+   "Defterde bunun izi yok, {sir}. Başka bir kelime deneyelim mi?"
   ],
   "tr.stats_empty": [
    "Bu dönem için hiçbir kayıt yok, {sir}. Sayfalar pırıl pırıl.",
@@ -1835,6 +3050,18 @@
    "Ціла процесія, {sir}: {names}. Усі записані в порядку появи.",
    "{count} записів. Перо сьогодні добре розім'ялося, {sir}."
   ],
+  "uk.neutral": [
+   "{name}: записано.",
+   "Записано: {name}."
+  ],
+  "uk.neutral_many": [
+   "Додано записів: {count}. {names}.",
+   "Записано: {names}. Усього {count}."
+  ],
+  "uk.profile_card": [
+   "{count} записів у книзі, {sir}, і жоден не загубився.",
+   "Уже {count} записів, {sir}. Книга витрат рідко була в кращому порядку."
+  ],
   "uk.rate_offline": [
    "Свіжого курсу під рукою не було, {sir}, тож я взяв курс на {date}.",
    "Найновіший доступний курс був на {date}, {sir}; доведеться задовольнитися ним."
@@ -1843,6 +3070,10 @@
    "Зараз не вдалося отримати курс валют, {sir}, тож {amount} лишається у власній валюті. Спробуйте пізніше.",
    "Курс поки що від мене ховається, {sir}. {amount} почекає у своїй валюті до наступної спроби."
   ],
+  "uk.receipt_check_first": [
+   "Перш ніж записати, {sir}, гляньте, будь ласка, на рядки й натисніть «Зберегти».",
+   "Прочитано й чекає на вашу перевірку, {sir}. Зарахується після «Зберегти»."
+  ],
   "uk.receipt_failed": [
    "Боюся, цей чек мене переміг, {sir}. Може, рівніше фото при доброму світлі? Або просто напишіть суму, наприклад «Edeka 34,50».",
    "Жодна ціна не здалася, {sir}. Спробуйте ще раз, поклавши чек рівно, або напишіть «Rewe 21,90»."
@@ -1850,6 +3081,10 @@
   "uk.receipt_mismatch": [
    "Рядки дають на {amount} більше, ніж підсумок у чеку, {sir}. Можливо, я пропустив рядок або знижку. Варто глянути на чек.",
    "За моїми підрахунками, покупки перевищують підсумок на {amount}, {sir}. Мабуть, десь сховалась знижка чи рядок."
+  ],
+  "uk.receipt_needs_review": [
+   "Тут щось не сходиться, {sir}. Я позначив сумнівні рядки; чек зарахується, щойно ви перевірите й натиснете «Зберегти».",
+   "Ми з цим чеком не зійшлися в цифрах, {sir}. Будь ласка, перевірте позначені рядки; нічого не записано, поки ви не натиснете «Зберегти»."
   ],
   "uk.receipt_reading": [
    "Хвилинку, {sir}. Поправляю монокль.",
@@ -1871,6 +3106,10 @@
   "uk.receipt_unread": [
    "Маленьке зізнання, {sir}: {amount} я не зміг розібрати. Записав це як «{name}»; торкніться записки, щоб розділити.",
    "Чек подекуди бурмотів, {sir}. {amount} записано разом як «{name}», доки ви не підкажете краще."
+  ],
+  "uk.search_empty": [
+   "Я перевірив усі шухляди, {sir}, і нічого такого не знайшов. Може, інше слово?",
+   "У книзі витрат цього немає, {sir}. Спробуймо інше слово?"
   ],
   "uk.stats_empty": [
    "За цей період нічого не записано, {sir}. Сторінки бездоганні.",

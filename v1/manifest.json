@@ -6,14 +6,14 @@
    "version": 7
   },
   "phrases.json": {
-   "bytes": 139120,
-   "sha256": "c3e1f4b4215ccc42f3af563835da31519c8a3741f09512efdc6abe46bc22a068",
-   "version": 9
+   "bytes": 161848,
+   "sha256": "d3c95755114f2fe72981d10c4ff92fb0a09f913da60ff53b6dc8d76c05c1faf8",
+   "version": 13
   },
   "receipt-rules.json": {
-   "bytes": 11920,
-   "sha256": "c85e02c08e677505073099572f756d2d02e17ef84c078a40ccefabbf07948b75",
-   "version": 9
+   "bytes": 12780,
+   "sha256": "9071eaac389d3959fe22bf8dbfd8f6b86fe2c1252f3f45f0af32ad5e5b93939f",
+   "version": 10
   }
  },
  "schema": 1
