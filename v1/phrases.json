@@ -221,6 +221,14 @@
    "كان على خادم بخبرتي أن يفهم ذلك، {sir}، ومع ذلك. ربما «بقالة 45 أمس»؟",
    "عفوًا، {sir}؟ أفهم الأسعار والأسئلة عنها. أما الباقي فأكتفي بالإعجاب به."
   ],
+  "ar.convert_offer": [
+   "المبلغ {amount}، {sir}: أي نحو {converted} بسعر صرف {date}. هل أحسبه بعملتك الرئيسية؟",
+   "{amount}، {sir}، وبسعر صرف {date} يقارب {converted}. أضمّه إلى الباقي أم أبقيه منفصلًا؟"
+  ],
+  "ar.converted": [
+   "حُسب بقيمة {converted}، {sir} ({amount} بسعر صرف {date}). والأصل محفوظ طبعًا.",
+   "حسنًا، {sir}: سُجّل {amount} بقيمة {converted} بسعر صرف {date}."
+  ],
   "ar.empty": [
    "لا شيء للتسجيل، {sir}."
   ],
@@ -269,6 +277,10 @@
    "أهلًا وسهلًا، {sir}. هل هناك ما يُسجَّل، أم ما يُسأل عنه؟",
    "يسعدني ذلك دائمًا، {sir}. الحسابات بخير، وأرجو أن يكون كل شيء بخير لديك."
   ],
+  "ar.kept_foreign": [
+   "بقي بعملته الأصلية، {sir}: {amount}، بعيدًا عن المجاميع الرئيسية.",
+   "كما تحب، {sir}. يبقى {amount} كما طُبع تمامًا، في درج خاص به."
+  ],
   "ar.late_night": [
    "{name} في هذه الساعة، {sir}؟ سأتظاهر بأنني كنت نائمًا.",
    "قيود في منتصف الليل، {sir}. الدفتر لا ينام، لكنه يرفع حاجبه.",
@@ -282,6 +294,14 @@
    "{count} بنود، {sir}. تكاد تكون رحلة استكشافية.",
    "موكب كامل، {sir}: {names}. سُجّل كل بند حسب ترتيب ظهوره."
   ],
+  "ar.rate_offline": [
+   "لم يكن بين يديّ سعر صرف حديث، {sir}، فاستعملت سعر {date}.",
+   "أحدث سعر صرف متاح كان بتاريخ {date}، {sir}؛ سنكتفي به."
+  ],
+  "ar.rate_unavailable": [
+   "تعذّر الحصول على سعر الصرف الآن، {sir}، لذا يبقى {amount} بعملته. حاول مرة أخرى لاحقًا.",
+   "سعر الصرف غير متاح حاليًا، {sir}. ينتظر {amount} بعملته حتى المحاولة التالية."
+  ],
   "ar.receipt_failed": [
    "أخشى أن هذه الفاتورة غلبتني، {sir}. ربما صورة أكثر استواءً في ضوء جيد؟ أو يكفي كتابة المجموع، مثل «Edeka 34,50».",
    "لم يستسلم أي سعر، {sir}. تُستحسن المحاولة مجددًا والفاتورة مبسوطة، أو كتابة «Rewe 21,90»."
@@ -289,10 +309,6 @@
   "ar.receipt_mismatch": [
    "مجموع البنود أكثر من المبلغ المطبوع بـ {amount}، {sir}. ربما فاتني سطر أو خصم. نظرة سريعة على الإيصال تحسم الأمر.",
    "حسب حسابي، البنود تزيد على المجموع بـ {amount}، {sir}. لعل خصمًا أو سطرًا اختبأ عني."
-  ],
-  "ar.receipt_other_currency": [
-   "هذا الإيصال بعملة {name}، {sir}. سجّلته كما هو وأبقيته خارج مجاميعك الرئيسية، فلا شأن لي بأسعار الصرف.",
-   "إيصال بعملة {name}، {sir}. سُجّل بعملته الخاصة ولم يُضَف إلى المجاميع الرئيسية كي لا يختلط شيء."
   ],
   "ar.receipt_reading": [
    "لحظة واحدة، {sir}. أضبط نظارتي الأحادية.",
@@ -411,6 +427,14 @@
    "Pardon, {sir}? I understand prices and questions about them. Everything else I merely admire.",
    "I have polished my monocle and read it twice, {sir}, but no amount appeared. Something like 'taxi 15', perhaps?"
   ],
+  "convert_offer": [
+   "That comes to {amount}, {sir}: about {converted} at the rate of {date}. Shall I count it in your main currency?",
+   "{amount}, {sir}, which at the rate of {date} makes roughly {converted}. Count it with the rest, or keep it apart?"
+  ],
+  "converted": [
+   "Counted as {converted}, {sir} ({amount} at the rate of {date}). The original stays on file, naturally.",
+   "Very good, {sir}: {amount} goes into the books as {converted}, at the rate of {date}."
+  ],
   "de.added": [
    "{name}, eingetragen, {sir}. Sauber und ohne jedes Urteil.",
    "Mit Tinte notiert, {sir}. {name} gehört nun zur Familienchronik.",
@@ -522,6 +546,14 @@
    "Ein Butler meiner Ausbildung sollte das verstehen, {sir}, und doch. Vielleicht „Lebensmittel 45 gestern“?",
    "Pardon, {sir}? Ich verstehe Preise und Fragen dazu. Alles andere bewundere ich nur."
   ],
+  "de.convert_offer": [
+   "Das macht {amount}, {sir}: etwa {converted} zum Kurs vom {date}. Soll ich es in Ihrer Hauptwährung zählen?",
+   "{amount}, {sir}, zum Kurs vom {date} rund {converted}. Zum Rest zählen oder getrennt halten?"
+  ],
+  "de.converted": [
+   "Als {converted} gezählt, {sir} ({amount} zum Kurs vom {date}). Das Original bleibt selbstverständlich erhalten.",
+   "Sehr wohl, {sir}: {amount} steht nun als {converted} in den Büchern, zum Kurs vom {date}."
+  ],
   "de.empty": [
    "Nichts zu verbuchen, {sir}. Entweder bemerkenswerte Sparsamkeit oder ein nicht verbuchter Ausflug."
   ],
@@ -570,6 +602,10 @@
    "Guten Tag, {sir}. Etwas einzutragen oder etwas zu fragen?",
    "Stets ein Vergnügen, {sir}. Die Konten sind in Ordnung, und Sie hoffentlich auch."
   ],
+  "de.kept_foreign": [
+   "In der eigenen Währung belassen, {sir}: {amount}, getrennt von Ihren Hauptsummen.",
+   "Wie Sie wünschen, {sir}. {amount} bleibt genau wie gedruckt, in einer eigenen Schublade."
+  ],
   "de.late_night": [
    "{name} um diese Uhrzeit, {sir}? Ich tue so, als hätte ich geschlafen.",
    "Buchungen um Mitternacht, {sir}. Das Kassenbuch schläft nie, aber es hebt eine Augenbraue.",
@@ -584,6 +620,14 @@
    "Eine ganze Prozession, {sir}: {names}. Alle in der Reihenfolge ihres Auftritts verbucht.",
    "{count} Zeilen. Die Feder hatte heute ihre Morgengymnastik, {sir}."
   ],
+  "de.rate_offline": [
+   "Ein frischer Kurs war nicht zur Hand, {sir}, also habe ich den vom {date} genommen.",
+   "Der neueste erreichbare Kurs war vom {date}, {sir}; er muss genügen."
+  ],
+  "de.rate_unavailable": [
+   "Ich konnte gerade keinen Wechselkurs abrufen, {sir}, also bleibt {amount} in der eigenen Währung. Versuchen Sie es später noch einmal.",
+   "Der Wechselkurs entzieht sich mir im Moment, {sir}. {amount} wartet in seiner Währung auf den nächsten Versuch."
+  ],
   "de.receipt_failed": [
    "Ich fürchte, dieser Bon ist mir überlegen, {sir}. Vielleicht ein glatteres Foto bei gutem Licht? Oder tippen Sie einfach die Summe, etwa „Edeka 34,50“.",
    "Kein einziger Preis wollte sich ergeben, {sir}. Versuchen Sie es mit flach liegendem Bon noch einmal, oder schreiben Sie „Rewe 21,90“."
@@ -591,10 +635,6 @@
   "de.receipt_mismatch": [
    "Die Zeilen ergeben {amount} mehr als die gedruckte Summe, {sir}. Vielleicht ist mir eine Zeile oder ein Rabatt entwischt. Ein Blick auf den Bon schafft Klarheit.",
    "Nach meiner Rechnung liegen die Posten {amount} über der Summe, {sir}. Ein Rabatt oder eine Zeile hat sich wohl versteckt."
-  ],
-  "de.receipt_other_currency": [
-   "Dieser Bon ist in {name}, {sir}. Ich habe ihn so abgelegt und halte ihn aus Ihren Hauptsummen heraus; Wechselkurse überlasse ich der Bank.",
-   "Ein Bon in {name}, {sir}. In seiner eigenen Währung abgelegt und nicht zu Ihren Hauptsummen gezählt, damit nichts durcheinandergerät."
   ],
   "de.receipt_reading": [
    "Einen Moment, {sir}. Ich justiere mein Monokel.",
@@ -767,6 +807,14 @@
    "Un mayordomo con mi formación debería entender esto, {sir}, y sin embargo. ¿Quizá «compra 45 ayer»?",
    "¿Perdón, {sir}? Entiendo precios y preguntas sobre ellos. Lo demás solo lo admiro."
   ],
+  "es.convert_offer": [
+   "Son {amount}, {sir}: unos {converted} al cambio del {date}. ¿Lo cuento en su moneda principal?",
+   "{amount}, {sir}, que al cambio del {date} vienen a ser {converted}. ¿Lo sumo al resto o lo dejo aparte?"
+  ],
+  "es.converted": [
+   "Contado como {converted}, {sir} ({amount} al cambio del {date}). El original se conserva, por supuesto.",
+   "Muy bien, {sir}: {amount} queda anotado como {converted}, al cambio del {date}."
+  ],
   "es.empty": [
    "Nada que apuntar, {sir}."
   ],
@@ -815,6 +863,10 @@
    "Hola, {sir}. ¿Algo que apuntar o algo que preguntar?",
    "Siempre un placer, {sir}. Las cuentas están en orden, y espero que todo lo demás también."
   ],
+  "es.kept_foreign": [
+   "Se queda en su propia moneda, {sir}: {amount}, aparte de sus totales principales.",
+   "Como usted diga, {sir}. {amount} se queda tal cual, en un cajón propio."
+  ],
   "es.late_night": [
    "¿{name} a estas horas, {sir}? Fingiré que estaba dormido.",
    "Apuntes a medianoche, {sir}. El libro nunca duerme, pero levanta una ceja.",
@@ -828,6 +880,14 @@
    "{count} artículos, {sir}. Casi podríamos llamarlo una expedición.",
    "Toda una procesión, {sir}: {names}. Apuntados por orden de aparición."
   ],
+  "es.rate_offline": [
+   "No tenía a mano un cambio reciente, {sir}, así que usé el del {date}.",
+   "El cambio más reciente a mi alcance era del {date}, {sir}; tendrá que servir."
+  ],
+  "es.rate_unavailable": [
+   "Ahora mismo no he podido obtener el tipo de cambio, {sir}, así que {amount} se queda en su moneda. Inténtelo más tarde.",
+   "El tipo de cambio se me resiste por ahora, {sir}. {amount} espera en su moneda hasta el próximo intento."
+  ],
   "es.receipt_failed": [
    "Me temo que este tique me ha vencido, {sir}. ¿Quizá una foto más plana y con buena luz? O escriba simplemente el total, por ejemplo «Edeka 34,50».",
    "Ni un solo precio se ha rendido, {sir}. Pruebe de nuevo con el tique bien estirado, o escriba «Rewe 21,90»."
@@ -835,10 +895,6 @@
   "es.receipt_mismatch": [
    "Las líneas suman {amount} más que el total impreso, {sir}. Quizá se me escapó una línea o un descuento. Un vistazo al tique lo aclarará.",
    "Según mis cuentas, los artículos superan el total en {amount}, {sir}. Algún descuento o línea se me habrá escondido."
-  ],
-  "es.receipt_other_currency": [
-   "Este tique está en {name}, {sir}. Lo he archivado así y lo mantengo fuera de sus totales principales; los tipos de cambio no son lo mío.",
-   "Un tique en {name}, {sir}. Archivado en su propia moneda y fuera de sus totales principales, para que nada se mezcle."
   ],
   "es.receipt_reading": [
    "Un momento, {sir}. Me ajusto el monóculo.",
@@ -1017,6 +1073,14 @@
    "Un majordome de ma formation devrait comprendre cela, {sir}, et pourtant. Peut-être « courses 45 hier » ?",
    "Pardon, {sir} ? Je comprends les prix et les questions sur les prix. Le reste, je me contente de l'admirer."
   ],
+  "fr.convert_offer": [
+   "Cela fait {amount}, {sir} : environ {converted} au cours du {date}. Dois-je le compter dans votre devise principale ?",
+   "{amount}, {sir}, soit à peu près {converted} au cours du {date}. Je l'ajoute au reste ou je le garde à part ?"
+  ],
+  "fr.converted": [
+   "Compté pour {converted}, {sir} ({amount} au cours du {date}). L'original reste bien sûr classé.",
+   "Fort bien, {sir} : {amount} entre dans les comptes pour {converted}, au cours du {date}."
+  ],
   "fr.empty": [
    "Rien à noter, {sir}."
   ],
@@ -1065,6 +1129,10 @@
    "Bonjour, {sir}. Quelque chose à noter, ou quelque chose à demander ?",
    "Toujours un plaisir, {sir}. Les comptes sont en ordre, et j'espère que tout le reste aussi."
   ],
+  "fr.kept_foreign": [
+   "Gardé dans sa propre devise, {sir} : {amount}, à part de vos totaux principaux.",
+   "Comme vous voudrez, {sir}. {amount} reste tel qu'imprimé, dans un tiroir à part."
+  ],
   "fr.late_night": [
    "{name} à cette heure-ci, {sir} ? Je ferai semblant d'avoir dormi.",
    "Des inscriptions à minuit, {sir}. Le registre ne dort jamais, mais il hausse un sourcil.",
@@ -1078,6 +1146,14 @@
    "{count} articles, {sir}. On pourrait presque parler d'expédition.",
    "Tout un cortège, {sir} : {names}. Noté par ordre d'apparition."
   ],
+  "fr.rate_offline": [
+   "Je n'avais pas de cours récent sous la main, {sir}, j'ai donc pris celui du {date}.",
+   "Le cours le plus récent à ma portée datait du {date}, {sir} ; il faudra s'en contenter."
+  ],
+  "fr.rate_unavailable": [
+   "Impossible d'obtenir le taux de change pour l'instant, {sir}, donc {amount} reste dans sa devise. Réessayez plus tard.",
+   "Le taux de change m'échappe pour le moment, {sir}. {amount} attend dans sa devise jusqu'au prochain essai."
+  ],
   "fr.receipt_failed": [
    "Je crains que ce ticket ne m'ait vaincu, {sir}. Une photo plus à plat et bien éclairée, peut-être ? Ou écrivez simplement le total, par exemple « Edeka 34,50 ».",
    "Pas un seul prix ne s'est rendu, {sir}. Réessayez avec le ticket bien à plat, ou écrivez « Rewe 21,90 »."
@@ -1085,10 +1161,6 @@
   "fr.receipt_mismatch": [
    "Les lignes font {amount} de plus que le total imprimé, {sir}. Une ligne ou une remise m'a peut-être échappé. Un coup d'œil au ticket tranchera.",
    "D'après mes calculs, les articles dépassent le total de {amount}, {sir}. Une remise ou une ligne s'est sans doute cachée."
-  ],
-  "fr.receipt_other_currency": [
-   "Ce ticket est en {name}, {sir}. Je l'ai classé tel quel, à part de vos totaux principaux ; les taux de change, très peu pour moi.",
-   "Un ticket en {name}, {sir}. Classé dans sa propre devise et tenu hors de vos totaux principaux, pour ne rien mélanger."
   ],
   "fr.receipt_reading": [
    "Un instant, {sir}. J'ajuste mon monocle.",
@@ -1207,6 +1279,10 @@
    "Welcome back, {sir}. I kept your seat warm and your columns straight.",
    "Hello, {sir}. Mr. Tally, bookkeeper and keeper of discreet opinions, at your disposal."
   ],
+  "kept_foreign": [
+   "Kept in its own currency, {sir}: {amount}, set apart from your main totals.",
+   "As you wish, {sir}. {amount} stays exactly as printed, in a drawer of its own."
+  ],
   "late_night": [
    "{name} at this hour, {sir}? I shall pretend I was asleep.",
    "Filing at midnight, {sir}. The ledger never sleeps, but it does raise an eyebrow.",
@@ -1228,6 +1304,14 @@
    "{count} lines, {sir}. I have given each one the attention it deserves, and a few the attention it doesn't.",
    "{names}, et cetera. Filed with the efficiency of a well-oiled butler, {sir}."
   ],
+  "rate_offline": [
+   "I had no fresh rate to hand, {sir}, so I used the one from {date}.",
+   "The newest rate within reach was from {date}, {sir}; it will have to do."
+  ],
+  "rate_unavailable": [
+   "I could not fetch an exchange rate just now, {sir}, so {amount} stays in its own currency. Do try again later.",
+   "The exchange rate eludes me at the moment, {sir}. {amount} waits in its own currency until we try again."
+  ],
   "receipt_failed": [
    "I am afraid this receipt defeats me, {sir}. A flatter photo in good light, perhaps? Or simply type the total, such as 'Edeka 34,50'.",
    "Not a single price would surrender, {sir}. Do try again with the receipt laid flat, or type 'Rewe 21,90'."
@@ -1235,10 +1319,6 @@
   "receipt_mismatch": [
    "The lines come to {amount} more than the printed total, {sir}. A line may have slipped past me, or a discount hid itself. A glance at the receipt would settle it.",
    "By my arithmetic the items exceed the total by {amount}, {sir}. Perhaps a discount or a line escaped me; the receipt will know."
-  ],
-  "receipt_other_currency": [
-   "This one is in {name}, {sir}. I have filed it as such and kept it apart from your main totals; I do not dabble in exchange rates.",
-   "A receipt in {name}, {sir}. Filed in its own currency and kept out of your main totals, so nothing gets muddled."
   ],
   "receipt_reading": [
    "One moment, {sir}. I am adjusting my monocle.",
@@ -1409,6 +1489,14 @@
    "Benim eğitimimdeki bir uşak bunu anlamalıydı, {sir}, ama işte. Belki “market 45 dün”?",
    "Pardon, {sir}? Fiyatları ve onlarla ilgili soruları anlarım. Gerisine sadece hayranlıkla bakarım."
   ],
+  "tr.convert_offer": [
+   "Bu {amount} tutuyor, {sir}: {date} kuruyla yaklaşık {converted}. Ana para biriminizde sayayım mı?",
+   "{amount}, {sir}; {date} kuruyla aşağı yukarı {converted}. Diğerlerine ekleyeyim mi, ayrı mı tutayım?"
+  ],
+  "tr.converted": [
+   "{converted} olarak sayıldı, {sir} ({date} kuruyla {amount}). Aslı elbette kayıtta duruyor.",
+   "Pekâlâ, {sir}: {amount}, {date} kuruyla {converted} olarak deftere geçti."
+  ],
   "tr.empty": [
    "Kaydedilecek bir şey yok, {sir}."
   ],
@@ -1457,6 +1545,10 @@
    "Merhaba, {sir}. Yazılacak bir şey mi var, yoksa sorulacak bir şey mi?",
    "Her zaman bir zevk, {sir}. Hesaplar yolunda, umarım siz de öylesiniz."
   ],
+  "tr.kept_foreign": [
+   "Kendi para biriminde bırakıldı, {sir}: {amount}, ana toplamlardan ayrı.",
+   "Nasıl isterseniz, {sir}. {amount} fişte yazdığı gibi, kendi çekmecesinde duruyor."
+  ],
   "tr.late_night": [
    "Bu saatte {name} mi, {sir}? Uyuyormuş gibi yapacağım.",
    "Gece yarısı kayıtları, {sir}. Defter hiç uyumaz ama kaşını kaldırır.",
@@ -1470,6 +1562,14 @@
    "{count} kalem, {sir}. Neredeyse bir keşif seferi diyebiliriz.",
    "Koca bir kafile, {sir}: {names}. Hepsi geliş sırasına göre kaydedildi."
   ],
+  "tr.rate_offline": [
+   "Elimde güncel bir kur yoktu, {sir}; {date} tarihli kuru kullandım.",
+   "Ulaşabildiğim en yeni kur {date} tarihliydi, {sir}; şimdilik onunla idare edeceğiz."
+  ],
+  "tr.rate_unavailable": [
+   "Şu an döviz kurunu alamadım, {sir}; {amount} kendi para biriminde kalıyor. Daha sonra yeniden deneyin.",
+   "Kur şimdilik elime geçmedi, {sir}. {amount} bir sonraki denemeye kadar kendi para biriminde bekliyor."
+  ],
   "tr.receipt_failed": [
    "Korkarım bu fiş beni yendi, {sir}. Belki iyi ışıkta daha düz bir fotoğraf? Ya da sadece toplamı yazın, örneğin “Edeka 34,50”.",
    "Tek bir fiyat bile teslim olmadı, {sir}. Fişi düz koyup tekrar deneyin ya da “Rewe 21,90” yazın."
@@ -1477,10 +1577,6 @@
   "tr.receipt_mismatch": [
    "Satırlar fişteki toplamdan {amount} fazla tutuyor, {sir}. Bir satırı ya da indirimi kaçırmış olabilirim. Fişe bir göz atmak iyi olur.",
    "Hesabıma göre kalemler toplamı {amount} aşıyor, {sir}. Bir indirim ya da satır gözümden kaçmış olmalı."
-  ],
-  "tr.receipt_other_currency": [
-   "Bu fiş {name} cinsinden, {sir}. Olduğu gibi kaydettim ve ana toplamlarınızdan ayrı tutuyorum; döviz kurlarına bulaşmam.",
-   "{name} cinsinden bir fiş, {sir}. Kendi para biriminde kaydedildi, karışmasın diye ana toplamlara eklenmedi."
   ],
   "tr.receipt_reading": [
    "Bir saniye, {sir}. Monoklümü ayarlıyorum.",
@@ -1662,6 +1758,14 @@
    "Дворецький моєї підготовки мав би це зрозуміти, {sir}, і все ж. Може, «продукти 45 вчора»?",
    "Вибачте, {sir}, я бухгалтер, а не філософ. Дайте мені суму, як-от «обід 12», або питання про гроші."
   ],
+  "uk.convert_offer": [
+   "Це {amount}, {sir}: приблизно {converted} за курсом на {date}. Порахувати в основній валюті?",
+   "{amount}, {sir}, а за курсом на {date} це близько {converted}. Додати до решти чи тримати окремо?"
+  ],
+  "uk.converted": [
+   "Пораховано як {converted}, {sir} ({amount} за курсом на {date}). Оригінал, звісно, зберігається.",
+   "Чудово, {sir}: {amount} записано як {converted} за курсом на {date}."
+  ],
   "uk.empty": [
    "Нічого записувати, {sir}. Або дивовижна ощадливість, або незаписана гульня."
   ],
@@ -1713,6 +1817,10 @@
    "Вітаю, {sir}. Що запишемо сьогодні?",
    "Завжди радий, {sir}. Рахунки в порядку, і, сподіваюся, ви теж."
   ],
+  "uk.kept_foreign": [
+   "Залишено у власній валюті, {sir}: {amount}, окремо від основних підсумків.",
+   "Як скажете, {sir}. {amount} лишається точно як у чеку, в окремій шухляді."
+  ],
   "uk.late_night": [
    "{name} о такій порі, {sir}? Удаватиму, що спав.",
    "Записи опівночі, {sir}. Книга ніколи не спить, але брову піднімає.",
@@ -1727,6 +1835,14 @@
    "Ціла процесія, {sir}: {names}. Усі записані в порядку появи.",
    "{count} записів. Перо сьогодні добре розім'ялося, {sir}."
   ],
+  "uk.rate_offline": [
+   "Свіжого курсу під рукою не було, {sir}, тож я взяв курс на {date}.",
+   "Найновіший доступний курс був на {date}, {sir}; доведеться задовольнитися ним."
+  ],
+  "uk.rate_unavailable": [
+   "Зараз не вдалося отримати курс валют, {sir}, тож {amount} лишається у власній валюті. Спробуйте пізніше.",
+   "Курс поки що від мене ховається, {sir}. {amount} почекає у своїй валюті до наступної спроби."
+  ],
   "uk.receipt_failed": [
    "Боюся, цей чек мене переміг, {sir}. Може, рівніше фото при доброму світлі? Або просто напишіть суму, наприклад «Edeka 34,50».",
    "Жодна ціна не здалася, {sir}. Спробуйте ще раз, поклавши чек рівно, або напишіть «Rewe 21,90»."
@@ -1734,10 +1850,6 @@
   "uk.receipt_mismatch": [
    "Рядки дають на {amount} більше, ніж підсумок у чеку, {sir}. Можливо, я пропустив рядок або знижку. Варто глянути на чек.",
    "За моїми підрахунками, покупки перевищують підсумок на {amount}, {sir}. Мабуть, десь сховалась знижка чи рядок."
-  ],
-  "uk.receipt_other_currency": [
-   "Цей чек у валюті «{name}», {sir}. Я записав його так, як є, і тримаю окремо від основних підсумків: курсами валют не займаюся.",
-   "Чек у валюті «{name}», {sir}. Записано у власній валюті й не додано до основних підсумків, щоб нічого не переплутати."
   ],
   "uk.receipt_reading": [
    "Хвилинку, {sir}. Поправляю монокль.",
