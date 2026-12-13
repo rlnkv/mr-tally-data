@@ -286,6 +286,14 @@
    "أخشى أن هذه الفاتورة غلبتني، {sir}. ربما صورة أكثر استواءً في ضوء جيد؟ أو يكفي كتابة المجموع، مثل «Edeka 34,50».",
    "لم يستسلم أي سعر، {sir}. تُستحسن المحاولة مجددًا والفاتورة مبسوطة، أو كتابة «Rewe 21,90»."
   ],
+  "ar.receipt_mismatch": [
+   "مجموع البنود أكثر من المبلغ المطبوع بـ {amount}، {sir}. ربما فاتني سطر أو خصم. نظرة سريعة على الإيصال تحسم الأمر.",
+   "حسب حسابي، البنود تزيد على المجموع بـ {amount}، {sir}. لعل خصمًا أو سطرًا اختبأ عني."
+  ],
+  "ar.receipt_other_currency": [
+   "هذا الإيصال بعملة {name}، {sir}. سجّلته كما هو وأبقيته خارج مجاميعك الرئيسية، فلا شأن لي بأسعار الصرف.",
+   "إيصال بعملة {name}، {sir}. سُجّل بعملته الخاصة ولم يُضَف إلى المجاميع الرئيسية كي لا يختلط شيء."
+  ],
   "ar.receipt_reading": [
    "لحظة واحدة، {sir}. أضبط نظارتي الأحادية.",
    "أقرأ الآن، {sir}. الخط الصغير صغير جدًا.",
@@ -580,6 +588,14 @@
    "Ich fürchte, dieser Bon ist mir überlegen, {sir}. Vielleicht ein glatteres Foto bei gutem Licht? Oder tippen Sie einfach die Summe, etwa „Edeka 34,50“.",
    "Kein einziger Preis wollte sich ergeben, {sir}. Versuchen Sie es mit flach liegendem Bon noch einmal, oder schreiben Sie „Rewe 21,90“."
   ],
+  "de.receipt_mismatch": [
+   "Die Zeilen ergeben {amount} mehr als die gedruckte Summe, {sir}. Vielleicht ist mir eine Zeile oder ein Rabatt entwischt. Ein Blick auf den Bon schafft Klarheit.",
+   "Nach meiner Rechnung liegen die Posten {amount} über der Summe, {sir}. Ein Rabatt oder eine Zeile hat sich wohl versteckt."
+  ],
+  "de.receipt_other_currency": [
+   "Dieser Bon ist in {name}, {sir}. Ich habe ihn so abgelegt und halte ihn aus Ihren Hauptsummen heraus; Wechselkurse überlasse ich der Bank.",
+   "Ein Bon in {name}, {sir}. In seiner eigenen Währung abgelegt und nicht zu Ihren Hauptsummen gezählt, damit nichts durcheinandergerät."
+  ],
   "de.receipt_reading": [
    "Einen Moment, {sir}. Ich justiere mein Monokel.",
    "Ich lese, {sir}. Das Kleingedruckte ist sehr klein.",
@@ -815,6 +831,14 @@
   "es.receipt_failed": [
    "Me temo que este tique me ha vencido, {sir}. ¿Quizá una foto más plana y con buena luz? O escriba simplemente el total, por ejemplo «Edeka 34,50».",
    "Ni un solo precio se ha rendido, {sir}. Pruebe de nuevo con el tique bien estirado, o escriba «Rewe 21,90»."
+  ],
+  "es.receipt_mismatch": [
+   "Las líneas suman {amount} más que el total impreso, {sir}. Quizá se me escapó una línea o un descuento. Un vistazo al tique lo aclarará.",
+   "Según mis cuentas, los artículos superan el total en {amount}, {sir}. Algún descuento o línea se me habrá escondido."
+  ],
+  "es.receipt_other_currency": [
+   "Este tique está en {name}, {sir}. Lo he archivado así y lo mantengo fuera de sus totales principales; los tipos de cambio no son lo mío.",
+   "Un tique en {name}, {sir}. Archivado en su propia moneda y fuera de sus totales principales, para que nada se mezcle."
   ],
   "es.receipt_reading": [
    "Un momento, {sir}. Me ajusto el monóculo.",
@@ -1058,6 +1082,14 @@
    "Je crains que ce ticket ne m'ait vaincu, {sir}. Une photo plus à plat et bien éclairée, peut-être ? Ou écrivez simplement le total, par exemple « Edeka 34,50 ».",
    "Pas un seul prix ne s'est rendu, {sir}. Réessayez avec le ticket bien à plat, ou écrivez « Rewe 21,90 »."
   ],
+  "fr.receipt_mismatch": [
+   "Les lignes font {amount} de plus que le total imprimé, {sir}. Une ligne ou une remise m'a peut-être échappé. Un coup d'œil au ticket tranchera.",
+   "D'après mes calculs, les articles dépassent le total de {amount}, {sir}. Une remise ou une ligne s'est sans doute cachée."
+  ],
+  "fr.receipt_other_currency": [
+   "Ce ticket est en {name}, {sir}. Je l'ai classé tel quel, à part de vos totaux principaux ; les taux de change, très peu pour moi.",
+   "Un ticket en {name}, {sir}. Classé dans sa propre devise et tenu hors de vos totaux principaux, pour ne rien mélanger."
+  ],
   "fr.receipt_reading": [
    "Un instant, {sir}. J'ajuste mon monocle.",
    "Je lis, {sir}. Les petits caractères sont très petits.",
@@ -1199,6 +1231,14 @@
   "receipt_failed": [
    "I am afraid this receipt defeats me, {sir}. A flatter photo in good light, perhaps? Or simply type the total, such as 'Edeka 34,50'.",
    "Not a single price would surrender, {sir}. Do try again with the receipt laid flat, or type 'Rewe 21,90'."
+  ],
+  "receipt_mismatch": [
+   "The lines come to {amount} more than the printed total, {sir}. A line may have slipped past me, or a discount hid itself. A glance at the receipt would settle it.",
+   "By my arithmetic the items exceed the total by {amount}, {sir}. Perhaps a discount or a line escaped me; the receipt will know."
+  ],
+  "receipt_other_currency": [
+   "This one is in {name}, {sir}. I have filed it as such and kept it apart from your main totals; I do not dabble in exchange rates.",
+   "A receipt in {name}, {sir}. Filed in its own currency and kept out of your main totals, so nothing gets muddled."
   ],
   "receipt_reading": [
    "One moment, {sir}. I am adjusting my monocle.",
@@ -1433,6 +1473,14 @@
   "tr.receipt_failed": [
    "Korkarım bu fiş beni yendi, {sir}. Belki iyi ışıkta daha düz bir fotoğraf? Ya da sadece toplamı yazın, örneğin “Edeka 34,50”.",
    "Tek bir fiyat bile teslim olmadı, {sir}. Fişi düz koyup tekrar deneyin ya da “Rewe 21,90” yazın."
+  ],
+  "tr.receipt_mismatch": [
+   "Satırlar fişteki toplamdan {amount} fazla tutuyor, {sir}. Bir satırı ya da indirimi kaçırmış olabilirim. Fişe bir göz atmak iyi olur.",
+   "Hesabıma göre kalemler toplamı {amount} aşıyor, {sir}. Bir indirim ya da satır gözümden kaçmış olmalı."
+  ],
+  "tr.receipt_other_currency": [
+   "Bu fiş {name} cinsinden, {sir}. Olduğu gibi kaydettim ve ana toplamlarınızdan ayrı tutuyorum; döviz kurlarına bulaşmam.",
+   "{name} cinsinden bir fiş, {sir}. Kendi para biriminde kaydedildi, karışmasın diye ana toplamlara eklenmedi."
   ],
   "tr.receipt_reading": [
    "Bir saniye, {sir}. Monoklümü ayarlıyorum.",
@@ -1682,6 +1730,14 @@
   "uk.receipt_failed": [
    "Боюся, цей чек мене переміг, {sir}. Може, рівніше фото при доброму світлі? Або просто напишіть суму, наприклад «Edeka 34,50».",
    "Жодна ціна не здалася, {sir}. Спробуйте ще раз, поклавши чек рівно, або напишіть «Rewe 21,90»."
+  ],
+  "uk.receipt_mismatch": [
+   "Рядки дають на {amount} більше, ніж підсумок у чеку, {sir}. Можливо, я пропустив рядок або знижку. Варто глянути на чек.",
+   "За моїми підрахунками, покупки перевищують підсумок на {amount}, {sir}. Мабуть, десь сховалась знижка чи рядок."
+  ],
+  "uk.receipt_other_currency": [
+   "Цей чек у валюті «{name}», {sir}. Я записав його так, як є, і тримаю окремо від основних підсумків: курсами валют не займаюся.",
+   "Чек у валюті «{name}», {sir}. Записано у власній валюті й не додано до основних підсумків, щоб нічого не переплутати."
   ],
   "uk.receipt_reading": [
    "Хвилинку, {sir}. Поправляю монокль.",

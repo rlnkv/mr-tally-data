@@ -1,19 +1,19 @@
 {
  "files": {
   "dictionary.json": {
-   "bytes": 37387,
-   "sha256": "e911e4c5338036641284181a24e415f1ce05b184d2b9d655f4a24dc188e888f0",
-   "version": 6
+   "bytes": 37746,
+   "sha256": "fdd41d1b73e87e3ce0e507ad5022f8e7d2169c1bdaddd1632516566e6dfcccf8",
+   "version": 7
   },
   "phrases.json": {
-   "bytes": 128161,
-   "sha256": "7b8983a6fac7cecc56c6e88eb4746ca37a97b49c3e30d3ca1947a4151b865a4e",
-   "version": 6
+   "bytes": 132928,
+   "sha256": "721e7974dfdb7f291986a9c1a3039363905654c3843b929145b97815b2283448",
+   "version": 8
   },
   "receipt-rules.json": {
-   "bytes": 7396,
-   "sha256": "e8a75a79952e78f80c904fbb0400b73e64bcfa22b28329cbabfb21d939bf65b7",
-   "version": 7
+   "bytes": 11920,
+   "sha256": "c85e02c08e677505073099572f756d2d02e17ef84c078a40ccefabbf07948b75",
+   "version": 9
   }
  },
  "schema": 1

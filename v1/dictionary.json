@@ -635,7 +635,9 @@
    "champignon",
    "céréales",
    "lentilles",
-   "thon"
+   "thon",
+   "яйце",
+   "гарбуз"
   ],
   "health": [
    "pharmacy",
@@ -753,7 +755,8 @@
    "بطاريات",
    "شمعة",
    "لمبة",
-   "مصباح"
+   "مصباح",
+   "папір туалетний"
   ],
   "other": [
    "скарбничк",
@@ -882,7 +885,8 @@
    "بوظة",
    "كنافة",
    "معمول",
-   "بقلاوة"
+   "بقلاوة",
+   "roshen"
   ],
   "tobacco": [
    "terea",
@@ -941,7 +945,24 @@
    "تاكسي",
    "بنزين",
    "مازوت",
-   "باص"
+   "باص",
+   "billete",
+   "metrobús",
+   "metrobus",
+   "viajes",
+   "abono",
+   "=bono",
+   "=metro",
+   "=emt",
+   "cercanías",
+   "cercanias",
+   "consorcio regional de transportes",
+   "=bvg",
+   "deutsche bahn",
+   "=db",
+   "=ticket",
+   "квиток",
+   "проїзний"
   ]
  },
  "placeWords": {

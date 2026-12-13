@@ -1,4 +1,36 @@
 {
+ "currencies": {
+  "CHF": [
+   "chf"
+  ],
+  "EUR": [
+   "euros",
+   "eur",
+   "€",
+   "euro"
+  ],
+  "GBP": [
+   "£",
+   "gbp"
+  ],
+  "PLN": [
+   "zł",
+   "pln"
+  ],
+  "TRY": [
+   "tl",
+   "₺"
+  ],
+  "UAH": [
+   "грн",
+   "uah",
+   "₴"
+  ],
+  "USD": [
+   "usd",
+   "us$"
+  ]
+ },
  "discountWords": [
   "rabatt",
   "preisvorteil",
@@ -6,8 +38,164 @@
   "gutschein",
   "aktion"
  ],
+ "howLineRulesWork": "lineRules: for receipts printed one thing per line (Ukrainian tills, Spanish tickets). The lines above a price are the product's name. itemStartWords (start of line) begin a new product and are not part of its name; itemLabels are cut off the front of a name; itemDiscountWords / itemMarkupWords change the product DIRECTLY above (not when repeated after a dashed line); repeatLines and summaryWords only repeat results and are ignored; payWords give the best total; roundingWords change only the total; neverItems (start of line) are never products; legalForms are dropped from the shop's name; joinWithSpace: short words a till's line break never cuts in half; noDateLines hold a date that is not the purchase date. currencies: the code whose words appear most often wins.",
  "howStoreTypesWork": "storeTypes: words looked for as whole words in the top lines of a receipt (the shop's name and header). The first type that matches gives items Mr. Tally could not recognise a category (and a place). Known products always keep their own.",
  "howWordsWork": "Words are found as whole words, in any letter case; a space matches any spaces. A * at the end means 'and anything after it' (preis* also finds Preisvorteil). totalWords may be anywhere in a line; subtotalWords and discountWords anywhere, even inside a longer word; paymentWords and notProductWords must START the line, unless they begin with a * (then anywhere). skipLines of a store are lines that are never products.",
+ "lineRules": {
+  "itemDiscountWords": [
+   "знижка",
+   "скидка",
+   "descuento"
+  ],
+  "itemLabels": [
+   "billete:",
+   "billete"
+  ],
+  "itemMarkupWords": [
+   "націнка",
+   "надбавка",
+   "наценка"
+  ],
+  "itemStartWords": [
+   "штрих-код",
+   "штрих код",
+   "штрихкод",
+   "шк"
+  ],
+  "joinWithSpace": [
+   "без",
+   "з",
+   "зі",
+   "із",
+   "в",
+   "у",
+   "та",
+   "і",
+   "й",
+   "для",
+   "на",
+   "по",
+   "до",
+   "від",
+   "де",
+   "y",
+   "de",
+   "la",
+   "el",
+   "con",
+   "und",
+   "mit"
+  ],
+  "legalForms": [
+   "тов",
+   "фоп",
+   "пп",
+   "прат",
+   "ат",
+   "магазин",
+   "s.a.",
+   "s.l.",
+   "gmbh"
+  ],
+  "neverItems": [
+   "готівка",
+   "інше",
+   "гаманець",
+   "баланс",
+   "решта",
+   "пдв",
+   "без пдв",
+   "каса",
+   "касир",
+   "чек №",
+   "чек",
+   "фн",
+   "зн",
+   "пн",
+   "ід",
+   "мас",
+   "режим",
+   "онлайн",
+   "online",
+   "дякуємо",
+   "фіскальний чек",
+   "*фіскальний чек",
+   "checkbox",
+   "elkasa",
+   "резонанс",
+   "*службова інформація",
+   "ідентифіковано",
+   "власний рахунок",
+   "витрачено в чеку",
+   "поточний баланс",
+   "спецпропозиції",
+   "акції",
+   "e-mail",
+   "гаряча лінія",
+   "тел.",
+   "тел",
+   "base",
+   "iva",
+   "perfil",
+   "viajes antes",
+   "viajes disponibles",
+   "operación",
+   "operacion",
+   "modo de pago",
+   "nº. ttp",
+   "nº ttp",
+   "n°. ttp",
+   "n° ttp",
+   "nº tsc",
+   "n° tsc",
+   "caducidad",
+   "código de control",
+   "codigo de control",
+   "número de factura",
+   "numero de factura",
+   "cif",
+   "відд.",
+   "україна",
+   "вул.",
+   "м. київ",
+   "м.київ",
+   "магазин"
+  ],
+  "noDateLines": [
+   "caducidad",
+   "термін придатності",
+   "придатний до",
+   "mhd",
+   "gültig bis"
+  ],
+  "payWords": [
+   "до сплати",
+   "к оплате",
+   "total a pagar",
+   "a pagar",
+   "zu zahlen"
+  ],
+  "repeatLines": [
+   "знижко*",
+   "со скидкой",
+   "ціна кг/шт",
+   "цiна кг/шт"
+  ],
+  "roundingWords": [
+   "заокруглення",
+   "округлення",
+   "округление",
+   "redondeo",
+   "rundung"
+  ],
+  "summaryWords": [
+   "знижки за лояльністю",
+   "в т.ч.",
+   "в т. ч.",
+   "у т.ч.",
+   "загальна знижка"
+  ]
+ },
  "notProductWords": [
   "tel",
   "fax",
@@ -199,6 +387,24 @@
  ],
  "storeTypes": [
   {
+   "category": "transport",
+   "words": [
+    "consorcio regional de transportes",
+    "metro de madrid",
+    "emt madrid",
+    "renfe",
+    "cercanías",
+    "bvg",
+    "deutsche bahn",
+    "db fernverkehr",
+    "укрзалізниця",
+    "метрополітен",
+    "київпастранс",
+    "sncf",
+    "ratp"
+   ]
+  },
+  {
    "category": "food",
    "place": "eating_out",
    "words": [
@@ -296,7 +502,8 @@
     "супермаркет",
     "supermercado",
     "supermarché",
-    "supermarkt"
+    "supermarkt",
+    "світ гурмана"
    ]
   }
  ],
@@ -374,6 +581,35 @@
     "rossmann"
    ],
    "name": "Rossmann"
+  },
+  {
+   "match": [
+    "атб-маркет",
+    "atb-market",
+    "атб-market",
+    "atbmarket"
+   ],
+   "name": "АТБ"
+  },
+  {
+   "match": [
+    "сільпо",
+    "silpo"
+   ],
+   "name": "Сільпо"
+  },
+  {
+   "match": [
+    "світ гурмана"
+   ],
+   "name": "Світ Гурмана"
+  },
+  {
+   "match": [
+    "metro de madrid",
+    "consorcio regional de transportes"
+   ],
+   "name": "Metro de Madrid"
   }
  ],
  "subtotalWords": [
