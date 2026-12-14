@@ -1,4 +1,5 @@
 {
+ "_copyright": "© 2026 [FULL NAME]. All rights reserved. Not open data. See LICENSE.md",
  "blockReceipts": [
   {
    "blockEnd": "^\\s*[-–—=_]{5,}\\s*$",
@@ -63,7 +64,7 @@
   "aktion"
  ],
  "howBlockReceiptsWork": "Shops that print every product as a block: a barcode row, the name (maybe over two rows), 'price× qty=  amount', maybe a discount row. blockStart, ignoreLines, repeatTotal and totalLine are patterns (regular expressions, any case). The products must make the totalLine's number within 'tolerance' (0.10), otherwise the receipt is shown for checking before it is saved. blockEnd: a row after which products stop (payment rows follow). walletLines: rows inside the total that are not products (change put into the shop wallet) - kept as rounding.",
- "howLineRulesWork": "lineRules: for receipts printed one thing per line (Ukrainian tills, Spanish tickets). The lines above a price are the product's name. itemStartWords (start of line) begin a new product and are not part of its name; itemLabels are cut off the front of a name; itemDiscountWords / itemMarkupWords change the product DIRECTLY above (not when repeated after a dashed line); repeatLines and summaryWords only repeat results and are ignored; payWords give the best total; roundingWords change only the total; neverItems (start of line) are never products; legalForms are dropped from the shop's name; joinWithSpace: short words a till's line break never cuts in half; noDateLines hold a date that is not the purchase date. currencies: the code whose words appear most often wins.",
+ "howLineRulesWork": "lineRules: for receipts printed one thing per line (Ukrainian tills, Spanish tickets). routeFromWords / routeToWords start the lines of a ticket's route ('ORIGEN-PLAZA ELIPTICA', 'DESTINO-…'): a transport ticket with only a total gets one line named after its route. The lines above a price are the product's name. itemStartWords (start of line) begin a new product and are not part of its name; itemLabels are cut off the front of a name; itemDiscountWords / itemMarkupWords change the product DIRECTLY above (not when repeated after a dashed line); repeatLines and summaryWords only repeat results and are ignored; payWords give the best total; roundingWords change only the total; neverItems (start of line) are never products; legalForms are dropped from the shop's name; joinWithSpace: short words a till's line break never cuts in half; noDateLines hold a date that is not the purchase date. currencies: the code whose words appear most often wins.",
  "howStoreTypesWork": "storeTypes: words looked for as whole words in the top lines of a receipt (the shop's name and header). The first type that matches gives items Mr. Tally could not recognise a category (and a place). Known products always keep their own.",
  "howWordsWork": "Words are found as whole words, in any letter case; a space matches any spaces. A * at the end means 'and anything after it' (preis* also finds Preisvorteil). totalWords may be anywhere in a line; subtotalWords and discountWords anywhere, even inside a longer word; paymentWords and notProductWords must START the line, unless they begin with a * (then anywhere). skipLines of a store are lines that are never products.",
  "lineRules": {
@@ -213,6 +214,20 @@
    "redondeo",
    "rundung"
   ],
+  "routeFromWords": [
+   "origen",
+   "von",
+   "from",
+   "звідки",
+   "відправлення"
+  ],
+  "routeToWords": [
+   "destino",
+   "nach",
+   "to",
+   "куди",
+   "призначення"
+  ],
   "summaryWords": [
    "знижки за лояльністю",
    "в т.ч.",
@@ -279,6 +294,8 @@
   "n.fact",
   "n.caja",
   "descripcion",
+  "articulo",
+  "artículo",
   "descripción",
   "cantidad",
   "can.",
@@ -426,7 +443,15 @@
     "метрополітен",
     "київпастранс",
     "sncf",
-    "ratp"
+    "ratp",
+    "avanza",
+    "mobility ado",
+    "venta a bordo",
+    "alsa",
+    "interbus",
+    "flixbus",
+    "blablacar",
+    "cabify"
    ]
   },
   {
@@ -530,6 +555,16 @@
     "supermarkt",
     "світ гурмана"
    ]
+  },
+  {
+   "category": "clothes",
+   "words": [
+    "universo fiesta",
+    "party fiesta",
+    "disfraces",
+    "partyland",
+    "party city"
+   ]
   }
  ],
  "stores": [
@@ -559,10 +594,14 @@
   },
   {
    "match": [
-    "lidl"
+    "lidl",
+    "ladl",
+    "lidl supermercados",
+    "lidl.es",
+    "lidl.de"
    ],
    "name": "Lidl",
-   "notes": "'Lidl Plus Rabatt' lines are real discounts: never skip them. Only the app advert is skipped.",
+   "notes": "'Lidl Plus Rabatt' lines are real discounts: never skip them. Only the app advert is skipped. 'ladl': the logo is often read as LADL.",
    "skipLines": [
     "lidl plus app"
    ]
@@ -597,9 +636,15 @@
   {
    "match": [
     "dm-drogerie",
-    "dm drogerie"
+    "dm drogerie",
+    "dm drogerie markt",
+    "dm.de",
+    "dm-drogerie markt",
+    "dm-drog",
+    "dm drog"
    ],
-   "name": "dm"
+   "name": "dm",
+   "notes": "Vision often reads the logo line 'dm-drogerie markt' as 'dm-drogerle': 'dm-drog' finds both."
   },
   {
    "match": [
@@ -635,6 +680,15 @@
     "consorcio regional de transportes"
    ],
    "name": "Metro de Madrid"
+  },
+  {
+   "match": [
+    "avanza movilidad",
+    "avanza by mobility",
+    "mobility ado"
+   ],
+   "name": "Avanza",
+   "notes": "Madrid buses. A ticket bought on board ('VENTA A BORDO'): one line, the total is 'PRECIO ABONADO'. 'Billete: AB-47597' is the ticket number."
   }
  ],
  "subtotalWords": [
@@ -690,6 +744,8 @@
   "à payer",
   "a payer",
   "підсумок",
-  "total compra"
+  "total compra",
+  "precio abonado*",
+  "importe abonado"
  ]
 }

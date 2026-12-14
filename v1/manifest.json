@@ -1,19 +1,25 @@
 {
+ "_copyright": "© 2026 [FULL NAME]. All rights reserved. Not open data. See LICENSE.md",
  "files": {
+  "category-words-off.json": {
+   "bytes": 46435,
+   "sha256": "d3607a49ba4b81d32e43decb40370ae0cf0043cd90f7a8ef2ee3a0e35bb5fa69",
+   "version": 1
+  },
   "dictionary.json": {
-   "bytes": 91987,
-   "sha256": "3f596cbdfb1b5fae6e5a17f41701acb34d80d628158971a106c5fdc8bfb7f5aa",
-   "version": 9
+   "bytes": 46218,
+   "sha256": "97cc39cbd341128a254d718b320cea8dd8b7e6f78d352dcc244b8a62d132c8e1",
+   "version": 10
   },
   "phrases.json": {
-   "bytes": 203838,
-   "sha256": "e4c8049ebf05fbe62ecc233a4625320c4e0afb5d295fc3c6e9e2b2425db61030",
-   "version": 17
+   "bytes": 203928,
+   "sha256": "60f8de93c329b5cd447c969cf75d38cd226b3540b4ef2720f591bde58cb1594b",
+   "version": 18
   },
   "receipt-rules.json": {
-   "bytes": 13071,
-   "sha256": "ef92d4f38afee254c3e4bb85cdac765c46ae907680fe293ca73a4630b508263e",
-   "version": 11
+   "bytes": 14486,
+   "sha256": "78a5d0856b92a5432a27ef2b201512e57b6b87a513e8c7493242b8a4e769cedd",
+   "version": 12
   }
  },
  "schema": 1
