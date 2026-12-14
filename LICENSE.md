@@ -1,6 +1,6 @@
 # Licence — mr-tally-data
 
-Copyright © 2026 [FULL NAME]. All rights reserved.
+Copyright © 2026 Oleksii Ralnikov. All rights reserved.
 
 This repository holds the public data files of the iPhone app **Mr. Tally**: the app downloads them to keep its
 dictionary, receipt rules and phrases current. They are public **only so that the app can download them**.
@@ -31,4 +31,4 @@ Individual contents: Database Contents License (DbCL) 1.0.
 "Mr. Tally", his figure and logo are the developer's names and signs. No licence to them is granted.
 
 ## Contact / permissions
-[E-MAIL]
+oleksiiralnikov@gmail.com

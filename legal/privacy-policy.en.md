@@ -7,7 +7,7 @@ Mr. Tally keeps your money on your iPhone. We do not collect, see, sell or share
 anything else about you. There is no account, no analytics, no advertising and no tracking.
 
 ## Who is responsible
-[FULL NAME], [STREET AND NUMBER], [POSTCODE CITY], Germany · e-mail: [E-MAIL]
+Oleksii Ralnikov, Liverpooler Straße 20, 13349 Berlin, Germany · e-mail: oleksiiralnikov@gmail.com
 (the "developer", "we"). For questions about this policy, write to the e-mail address above.
 
 ## What stays on your iPhone — and only there

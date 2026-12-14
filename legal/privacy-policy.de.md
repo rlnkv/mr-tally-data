@@ -7,7 +7,7 @@ Mr. Tally behält Ihr Geld auf Ihrem iPhone. Wir erheben, sehen, verkaufen oder 
 Ihre Belege noch sonst etwas über Sie. Es gibt kein Konto, keine Analyse, keine Werbung und kein Tracking.
 
 ## Verantwortlicher
-[VOLLSTÄNDIGER NAME], [STRASSE UND HAUSNUMMER], [PLZ ORT], Deutschland · E-Mail: [E-MAIL]
+Oleksii Ralnikov, Liverpooler Straße 20, 13349 Berlin, Deutschland · E-Mail: oleksiiralnikov@gmail.com
 („Entwickler“, „wir“). Fragen zu dieser Erklärung richten Sie bitte an die genannte E-Mail-Adresse.
 
 ## Was auf Ihrem iPhone bleibt – und nur dort

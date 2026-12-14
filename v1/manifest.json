@@ -1,5 +1,5 @@
 {
- "_copyright": "© 2026 [FULL NAME]. All rights reserved. Not open data. See LICENSE.md",
+ "_copyright": "© 2026 Oleksii Ralnikov. All rights reserved. Not open data. See LICENSE.md",
  "files": {
   "category-words-off.json": {
    "bytes": 46435,
@@ -7,19 +7,19 @@
    "version": 1
   },
   "dictionary.json": {
-   "bytes": 46218,
-   "sha256": "97cc39cbd341128a254d718b320cea8dd8b7e6f78d352dcc244b8a62d132c8e1",
-   "version": 10
+   "bytes": 46223,
+   "sha256": "45d729ea7930a829ed3183eef90e6064aa3600075f240b199e6d0bfdd5863d94",
+   "version": 11
   },
   "phrases.json": {
-   "bytes": 203928,
-   "sha256": "60f8de93c329b5cd447c969cf75d38cd226b3540b4ef2720f591bde58cb1594b",
-   "version": 18
+   "bytes": 203933,
+   "sha256": "c0b3ba668a5cbaf7e96f45898ecf113bfd707059c0166d51c19cad63b6b583fa",
+   "version": 19
   },
   "receipt-rules.json": {
-   "bytes": 14486,
-   "sha256": "78a5d0856b92a5432a27ef2b201512e57b6b87a513e8c7493242b8a4e769cedd",
-   "version": 12
+   "bytes": 14491,
+   "sha256": "7d557a9992081286972b5c59388542398e4ce216b5639ef2d0057d1070093ad8",
+   "version": 13
   }
  },
  "schema": 1

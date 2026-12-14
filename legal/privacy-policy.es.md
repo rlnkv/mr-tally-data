@@ -7,7 +7,7 @@ Mr. Tally guarda su dinero en su iPhone. No recogemos, vemos, vendemos ni compar
 nada sobre usted. No hay cuenta, ni analítica, ni publicidad, ni seguimiento.
 
 ## Responsable
-[NOMBRE COMPLETO], [CALLE Y NÚMERO], [CÓDIGO POSTAL CIUDAD], Alemania · correo: [E-MAIL]
+Oleksii Ralnikov, Liverpooler Straße 20, 13349 Berlin, Alemania · correo: oleksiiralnikov@gmail.com
 (el «desarrollador», «nosotros»). Para cualquier pregunta sobre esta política, escriba a ese correo.
 
 ## Lo que se queda en su iPhone, y solo allí
