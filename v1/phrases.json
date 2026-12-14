@@ -1802,6 +1802,12 @@
    "{name}. المصاريف المملّة هي الأشجع، {sir}.",
    "دُفعت الفواتير، {sir}. الأنوار باقية، ورأيي الطيب فيك كذلك."
   ],
+  "ar.book_opened": [
+   "دفتر «{name}»، {sir}. حبر جديد وصفحات نظيفة.",
+   "فُتح «{name}». كل قرش في درجه المناسب.",
+   "«{name}»، {sir}. سأبقيه منفصلًا عن غيره تمامًا.",
+   "دفتر مختلف، والعناية نفسها. «{name}» جاهز."
+  ],
   "ar.confused": [
    "عذرًا، {sir}، شرد ذهني قليلًا. يمكن كتابة «قهوة 3» للتسجيل، أو «كم على البقالة؟» للسؤال.",
    "لستُ متأكدًا أنني فهمت، {sir}. مبلغ مثل «خبز 2,20» أسجّله، وسؤال مثل «كم هذا الشهر؟» أجيب عنه.",
@@ -2030,6 +2036,14 @@
    "{name}, {sir}. The grown-up part of the month, handled with grace.",
    "Paid and filed, {sir}. The utilities may now sleep soundly."
   ],
+  "book_opened": [
+   "The {name} book, {sir}. Fresh ink, clean pages.",
+   "{name} it is. I have changed my spectacles accordingly.",
+   "Opening {name}, {sir}. Every penny in its proper drawer.",
+   "{name}, {sir}. I shall keep it strictly apart from the others.",
+   "Ah, {name}. A different book, the same diligence.",
+   "{name} is open. Do carry on, {sir}."
+  ],
   "cat_beauty": [
    "{name}, {sir}. Looking after oneself is never a frivolous entry.",
    "Filed, {sir}. Elegance, I find, is always money well spent."
@@ -2187,6 +2201,12 @@
    "Rechnungen bezahlt, {sir}. Das Licht bleibt an, und meine gute Meinung von Ihnen auch.",
    "{name}, {sir}. Der erwachsene Teil des Monats, mit Würde erledigt.",
    "Bezahlt und abgeheftet, {sir}. Die Stadtwerke können ruhig schlafen."
+  ],
+  "de.book_opened": [
+   "Das Buch „{name}“, {sir}. Frische Tinte, saubere Seiten.",
+   "„{name}“ ist offen. Jeder Cent in seine eigene Schublade.",
+   "„{name}“, {sir}. Ich halte es streng getrennt von den anderen.",
+   "Anderes Buch, gleiche Sorgfalt. „{name}“ steht bereit."
   ],
   "de.cat_beauty": [
    "{name}, {sir}. Sich um sich selbst zu kümmern, ist nie ein leichtfertiger Eintrag.",
@@ -2560,6 +2580,12 @@
    "{name}, {sir}. La parte adulta del mes, resuelta con dignidad.",
    "Pagado y archivado, {sir}. Las compañías de luz y agua ya pueden dormir tranquilas."
   ],
+  "es.book_opened": [
+   "El libro «{name}», {sir}. Tinta fresca, páginas limpias.",
+   "Abro «{name}». Cada céntimo en su cajón.",
+   "«{name}», {sir}. Lo mantendré bien separado de los demás.",
+   "Otro libro, el mismo esmero. «{name}» está listo."
+  ],
   "es.cat_beauty": [
    "{name}, {sir}. Cuidarse nunca es un gasto frívolo.",
    "Anotado, {sir}. La elegancia, a mi juicio, siempre es dinero bien invertido."
@@ -2914,6 +2940,12 @@
    "Un engagement honoré, {sir}. Le registre approuve en silence.",
    "{name}. Les dépenses ennuyeuses sont les plus courageuses, {sir}.",
    "Factures réglées, {sir}. La lumière reste allumée, et ma bonne opinion de vous aussi."
+  ],
+  "fr.book_opened": [
+   "Le carnet « {name} », {sir}. Encre fraîche, pages propres.",
+   "J'ouvre « {name} ». Chaque centime dans son tiroir.",
+   "« {name} », {sir}. Je le tiendrai bien à part des autres.",
+   "Autre carnet, même rigueur. « {name} » est prêt."
   ],
   "fr.confused": [
    "Pardonnez-moi, {sir}, mon esprit s'est égaré un instant. Écrivez « café 3 » pour noter, ou « combien pour les courses ? » pour demander.",
@@ -3392,6 +3424,12 @@
    "{name}. Sıkıcı masraflar en cesur olanlardır, {sir}.",
    "Faturalar ödendi, {sir}. Işıklar yanmaya devam ediyor, sizin hakkınızdaki iyi düşüncelerim de."
   ],
+  "tr.book_opened": [
+   "“{name}” defteri, {sir}. Taze mürekkep, temiz sayfalar.",
+   "“{name}” açıldı. Her kuruş kendi çekmecesine.",
+   "“{name}”, {sir}. Onu diğerlerinden ayrı tutacağım.",
+   "Defter değişti, özen aynı. “{name}” hizmetinizde."
+  ],
   "tr.confused": [
    "Affedersiniz, {sir}, aklım biraz dağıldı. Kaydetmek için “kahve 3”, sormak için “market için ne kadar?” yazabilirsiniz.",
    "Tam anlayamadım, {sir}. “ekmek 2,20” gibi bir tutarı kaydederim; “bu ay ne kadar?” gibi bir soruyu yanıtlarım.",
@@ -3689,6 +3727,12 @@
    "Рахунки сплачено, {sir}. Світло горить, а моя думка про вас лишається найкращою.",
    "{name}, {sir}. Доросла частина місяця, виконана з гідністю.",
    "Сплачено й записано, {sir}. Комунальники можуть спати спокійно."
+  ],
+  "uk.book_opened": [
+   "Книга «{name}», {sir}. Свіже чорнило, чисті сторінки.",
+   "Відкриваю «{name}». Кожна копійка — у свою шухляду.",
+   "«{name}», {sir}. Триматиму її окремо від інших.",
+   "Інша книга — та сама сумлінність. «{name}» до ваших послуг."
   ],
   "uk.cat_beauty": [
    "{name}, {sir}. Турбота про себе ніколи не буває легковажним записом.",
