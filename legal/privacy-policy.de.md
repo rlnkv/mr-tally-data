@@ -1,10 +1,11 @@
 # Mr. Tally — Datenschutzerklärung
 
-*Stand: 14. Dezember 2026*
+*Stand: 15. Dezember 2026*
 
 ## Kurz gesagt
 Mr. Tally behält Ihr Geld auf Ihrem iPhone. Wir erheben, sehen, verkaufen oder teilen weder Ihre Einträge noch
-Ihre Belege noch sonst etwas über Sie. Es gibt kein Konto, keine Analyse, keine Werbung und kein Tracking.
+Ihre Belege noch sonst etwas über Sie. Es gibt kein Konto, keine Analyse, keine Werbung und kein Tracking. Einzige Ausnahme: ein Belegbeispiel, das Sie
+uns selbst senden, vorher bereinigt (siehe unten).
 
 ## Verantwortlicher
 Oleksii Ralnikov, Liverpooler Straße 20, 13349 Berlin, Deutschland · E-Mail: oleksiiralnikov@gmail.com
@@ -35,6 +36,21 @@ Wie bei jedem Internetabruf erhalten diese Server technisch Ihre IP-Adresse und 
 Sie verarbeiten diese nach ihren eigenen Datenschutzerklärungen; wir erhalten nichts. Rechtsgrundlage:
 Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse, die öffentlichen Daten der App und Wechselkurse aktuell
 zu halten). Es werden keine Cookies verwendet.
+
+## Belegbeispiele, die Sie selbst senden
+Wenn ein Bon schwer zu lesen war, können Sie auf seiner Prüfansicht **„Diesen Bon an die Werkstatt senden“** wählen.
+Nichts wird automatisch gesendet. Bevor etwas das iPhone verlässt, **bereinigt** die App den Bon auf dem Telefon:
+Kartennummern, Kundenkarten-Nummern, der Name der Kassenkraft, Autorisierungs- und Transaktionscodes,
+Telefonnummern und E-Mail-Adressen von Personen sowie Namen nach „Kunde“ werden durch „[hidden]“ ersetzt (auf dem
+Foto mit Balken abgedeckt); QR-Codes und Barcodes werden unkenntlich gemacht; das Foto wird auf den Bon zugeschnitten
+und ohne Standort-, Kamera- oder Gerätedaten neu gespeichert; die Uhrzeit wird entfernt (das Datum bleibt). Sie sehen
+das bereinigte Foto und den Text zuerst. Beides geht dann als E-Mail, die **Sie** aus Ihrer eigenen Mail-App senden;
+dadurch erhalten wir auch Ihre E-Mail-Adresse und nutzen sie nur, um zu antworten, wenn Sie darum bitten.
+
+Was wir mit einem Beispiel tun: Wir nutzen es **ausschließlich, um das Lesen von Bons zu verbessern** (als Testfall für
+die Leselogik), bewahren es **höchstens 24 Monate** auf und löschen es auf Wunsch früher — nennen Sie dazu den auf dem
+Bildschirm gezeigten Beispielcode (z. B. MT-7KQ2XD). Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Ihre Einwilligung,
+erteilt durch das Senden der E-Mail); Sie können sie jederzeit mit Wirkung für die Zukunft widerrufen.
 
 ## Apple
 Sie laden Mr. Tally über Apples App Store; dafür gilt Apples Datenschutzrichtlinie. Wenn Sie in den iOS-Einstellungen

@@ -1823,6 +1823,16 @@
    "حُسب بقيمة {converted}، {sir} ({amount} بسعر صرف {date}). والأصل محفوظ طبعًا.",
    "حسنًا، {sir}: سُجّل {amount} بقيمة {converted} بسعر صرف {date}."
   ],
+  "ar.discreet_off": [
+   "كما كنّا، {sir}.",
+   "عادت الأرقام إلى عملها، {sir}.",
+   "المبالغ ظاهرة من جديد."
+  ],
+  "ar.discreet_on": [
+   "بكل تكتّم، {sir}.",
+   "المبالغ تحت المنديل، {sir}.",
+   "لا رقم يظهر للعيون الفضولية."
+  ],
   "ar.empty": [
    "لا شيء للتسجيل، {sir}."
   ],
@@ -1943,6 +1953,42 @@
   "ar.receipt_unread": [
    "اعتراف صغير، {sir}: لم أستطع قراءة {amount}. سجّلتُه باسم «{name}»؛ يمكن الضغط على القسيمة لتقسيمه.",
    "تمتمت الفاتورة في بعض المواضع، {sir}. سُجّل {amount} معًا باسم «{name}» إلى أن يتّضح الأمر."
+  ],
+  "ar.regular_catchup": [
+   "حلّ موعد بعض الدفعات أثناء غيابكم ({count})، {sir}: {names}.",
+   "في غيابكم، {sir}، استحقّت دفعات منتظمة ({count}): {names}."
+  ],
+  "ar.regular_due": [
+   "موعد {name} اليوم، {sir}: {amount}. هل تم الدفع؟",
+   "اليوم يوم {name}، {sir}: {amount}. هل أسجّله؟"
+  ],
+  "ar.regular_filed": [
+   "سُجّل: {name}، {amount}. بدقة الساعة، {sir}.",
+   "{name}، {amount}، سُجّل تلقائيًا، {sir}. كما اتفقنا."
+  ],
+  "ar.regular_grown": [
+   "يبدو أن {name} أُعجب بأموالكم، {sir}. من الآن {amount}.",
+   "{name} يطلب الآن {amount}، {sir}. الشهية تأتي مع الأكل."
+  ],
+  "ar.regular_offer": [
+   "{name}، {amount}، {date}. هل أحفظه، {sir}؟",
+   "{name} بمبلغ {amount}، {date}. هل أضيفه إلى المواعيد، {sir}؟"
+  ],
+  "ar.regular_paid": [
+   "{name}، {amount}: دُفع وسُجّل، {sir}.",
+   "تمّ: {name}، {amount}. دقّة في المواعيد كالعادة، {sir}."
+  ],
+  "ar.regular_saved": [
+   "حسنًا، {sir}. سأذكّركم في يومه.",
+   "دُوِّن في المواعيد، {sir}. لا أنسى موعدًا أبدًا."
+  ],
+  "ar.regular_shrunk": [
+   "أصبح {name} الآن {amount}، {sir}. تطوّر نادر وسارّ.",
+   "صار {name} أكثر تواضعًا، {sir}: من الآن {amount}."
+  ],
+  "ar.regular_skipped": [
+   "تم تخطّي {name} هذه المرة، {sir}.",
+   "حسنًا، {sir}: تخطّينا {name} هذه المرة."
   ],
   "ar.search_empty": [
    "فتّشت كل الأدراج، {sir}، ولم أجد شيئًا كهذا. ربما كلمة أخرى؟",
@@ -2255,6 +2301,16 @@
    "Als {converted} gezählt, {sir} ({amount} zum Kurs vom {date}). Das Original bleibt selbstverständlich erhalten.",
    "Sehr wohl, {sir}: {amount} steht nun als {converted} in den Büchern, zum Kurs vom {date}."
   ],
+  "de.discreet_off": [
+   "Alles wie gehabt, {sir}.",
+   "Die Zahlen sind wieder im Dienst, {sir}.",
+   "Vorhang auf für die Beträge."
+  ],
+  "de.discreet_on": [
+   "Diskretion, {sir}.",
+   "Die Beträge liegen unter der Serviette, {sir}.",
+   "Keine Zahl für neugierige Blicke."
+  ],
   "de.early_morning": [
    "{name} noch vor sieben, {sir}. Das Kassenbuch hatte noch nicht einmal seinen Tee.",
    "Mit den Lerchen auf, {sir}. {name} ist notiert, und der Wasserkessel steht schon auf dem Herd.",
@@ -2407,6 +2463,42 @@
    "Ein kleines Geständnis, {sir}: {amount} konnte ich nicht entziffern. Ich habe es als „{name}“ verbucht; tippen Sie auf den Zettel, um es aufzuteilen.",
    "Der Bon hat stellenweise genuschelt, {sir}. {amount} steht vorerst gesammelt unter „{name}“."
   ],
+  "de.regular_catchup": [
+   "Während Ihrer Abwesenheit wurden {count} Zahlungen fällig, {sir}: {names}.",
+   "{count} regelmäßige Zahlungen haben vorgesprochen, {sir}: {names}."
+  ],
+  "de.regular_due": [
+   "{name}, {amount}, ist heute fällig, {sir}. Schon bezahlt?",
+   "Heute ist {name} dran, {sir}: {amount}. Soll ich es eintragen?"
+  ],
+  "de.regular_filed": [
+   "Eingetragen: {name}, {amount}. Wie ein Uhrwerk, {sir}.",
+   "{name}, {amount}, von selbst eingetragen, {sir}. Wie vereinbart."
+  ],
+  "de.regular_grown": [
+   "{name} hat Ihr Geld lieb gewonnen, {sir}. Ab jetzt {amount}.",
+   "{name} verlangt nun {amount}, {sir}. Der Appetit kommt beim Essen."
+  ],
+  "de.regular_offer": [
+   "{name}, {amount}, {date}. Soll ich das festhalten, {sir}?",
+   "{name} zu {amount}, {date}. Darf ich es in den Kalender eintragen, {sir}?"
+  ],
+  "de.regular_paid": [
+   "{name}, {amount}: bezahlt und eingetragen, {sir}.",
+   "Erledigt: {name}, {amount}. Pünktlich wie immer, {sir}."
+  ],
+  "de.regular_saved": [
+   "Sehr wohl, {sir}. Ich erinnere Sie am Tag selbst.",
+   "Steht im Kalender, {sir}. Ein Datum vergesse ich nie."
+  ],
+  "de.regular_shrunk": [
+   "{name} kostet jetzt {amount}, {sir}. Eine seltene, angenehme Wendung.",
+   "{name} ist bescheidener geworden, {sir}: ab jetzt {amount}."
+  ],
+  "de.regular_skipped": [
+   "{name} diesmal ausgelassen, {sir}.",
+   "Sehr wohl, {sir}: {name} fällt diesmal aus."
+  ],
   "de.search_empty": [
    "Ich habe jede Schublade durchsucht, {sir}, und nichts dergleichen gefunden. Vielleicht ein anderes Wort?",
    "Davon keine Spur im Kassenbuch, {sir}. Versuchen wir ein anderes Wort?"
@@ -2450,6 +2542,18 @@
    "Unter „kleine Freuden“ verbucht, {sir}. Eine durchaus ehrenwerte Kategorie.",
    "{name}, {sir}. Eine süße Note in einer ansonsten vernünftigen Symphonie.",
    "Eingetragen, {sir}. Auch das Kassenbuch nascht gern; es verbirgt es nur besser."
+  ],
+  "discreet_off": [
+   "As you were, {sir}.",
+   "The figures are back on duty, {sir}.",
+   "Curtain up on the numbers.",
+   "Back in plain view, {sir}."
+  ],
+  "discreet_on": [
+   "Discretion, {sir}.",
+   "Amounts under the napkin, {sir}.",
+   "Not a figure shall be seen, {sir}.",
+   "The ledger is closed to prying eyes."
   ],
   "early_morning": [
    "{name} before seven, {sir}. The ledger has not even had its tea yet.",
@@ -2633,6 +2737,16 @@
    "Contado como {converted}, {sir} ({amount} al cambio del {date}). El original se conserva, por supuesto.",
    "Muy bien, {sir}: {amount} queda anotado como {converted}, al cambio del {date}."
   ],
+  "es.discreet_off": [
+   "Como estábamos, {sir}.",
+   "Las cifras vuelven a su puesto, {sir}.",
+   "Se levanta el telón de los importes."
+  ],
+  "es.discreet_on": [
+   "Discreción, {sir}.",
+   "Los importes, bajo la servilleta, {sir}.",
+   "Ni una cifra a la vista de curiosos."
+  ],
   "es.early_morning": [
    "{name} antes de las siete, {sir}. El libro de cuentas aún no ha tomado su té.",
    "Madrugando, {sir}. {name} apuntado, y la tetera ya está al fuego.",
@@ -2783,6 +2897,42 @@
   "es.receipt_unread": [
    "Una pequeña confesión, {sir}: no he podido leer {amount}. Lo he apuntado como «{name}»; toque la nota para dividirlo.",
    "El tique murmuraba en algunas partes, {sir}. {amount} queda apuntado junto como «{name}» hasta que me diga algo mejor."
+  ],
+  "es.regular_catchup": [
+   "Mientras usted no estaba, {sir}, vencieron {count} pagos: {names}.",
+   "En su ausencia, {sir}, pasaron {count} pagos habituales: {names}."
+  ],
+  "es.regular_due": [
+   "{name}, {amount}, vence hoy, {sir}. ¿Ya está pagado?",
+   "Hoy toca {name}, {sir}: {amount}. ¿Lo anoto?"
+  ],
+  "es.regular_filed": [
+   "Anotado: {name}, {amount}. Como un reloj, {sir}.",
+   "{name}, {amount}, anotado por sí solo, {sir}. Como acordamos."
+  ],
+  "es.regular_grown": [
+   "{name} le ha cogido cariño a su dinero, {sir}. A partir de ahora, {amount}.",
+   "{name} pide ahora {amount}, {sir}. El apetito viene comiendo."
+  ],
+  "es.regular_offer": [
+   "{name}, {amount}, {date}. ¿Lo dejo anotado, {sir}?",
+   "{name} por {amount}, {date}. ¿Lo apunto en la agenda, {sir}?"
+  ],
+  "es.regular_paid": [
+   "{name}, {amount}: pagado y anotado, {sir}.",
+   "Hecho: {name}, {amount}. Puntual como siempre, {sir}."
+  ],
+  "es.regular_saved": [
+   "Muy bien, {sir}. Se lo recordaré el día que toque.",
+   "Queda en la agenda, {sir}. Nunca olvido una fecha."
+  ],
+  "es.regular_shrunk": [
+   "{name} ahora cuesta {amount}, {sir}. Una novedad tan rara como agradable.",
+   "{name} se ha vuelto más modesto, {sir}: {amount} a partir de ahora."
+  ],
+  "es.regular_skipped": [
+   "{name}, omitido esta vez, {sir}.",
+   "Muy bien, {sir}: esta vez sin {name}."
   ],
   "es.search_empty": [
    "He revuelto todos los cajones, {sir}, y no hay nada parecido. ¿Quizá otra palabra?",
@@ -2962,6 +3112,16 @@
    "Compté pour {converted}, {sir} ({amount} au cours du {date}). L'original reste bien sûr classé.",
    "Fort bien, {sir} : {amount} entre dans les comptes pour {converted}, au cours du {date}."
   ],
+  "fr.discreet_off": [
+   "Comme avant, {sir}.",
+   "Les chiffres reprennent leur service, {sir}.",
+   "Lever de rideau sur les montants."
+  ],
+  "fr.discreet_on": [
+   "Discrétion, {sir}.",
+   "Les montants sous la serviette, {sir}.",
+   "Pas un chiffre pour les regards curieux."
+  ],
   "fr.empty": [
    "Rien à noter, {sir}."
   ],
@@ -3082,6 +3242,42 @@
   "fr.receipt_unread": [
    "Un petit aveu, {sir} : je n'ai pas pu déchiffrer {amount}. Je l'ai noté comme « {name} » ; touchez la fiche pour le répartir.",
    "Le ticket marmonnait par endroits, {sir}. {amount} est noté ensemble comme « {name} » en attendant mieux."
+  ],
+  "fr.regular_catchup": [
+   "En votre absence, {sir}, {count} paiements sont arrivés à échéance : {names}.",
+   "Pendant que vous étiez ailleurs, {sir}, {count} paiements réguliers se sont présentés : {names}."
+  ],
+  "fr.regular_due": [
+   "{name}, {amount}, arrive à échéance aujourd'hui, {sir}. Déjà réglé ?",
+   "C'est le jour de {name}, {sir} : {amount}. Je l'inscris ?"
+  ],
+  "fr.regular_filed": [
+   "Inscrit : {name}, {amount}. Réglé comme une horloge, {sir}.",
+   "{name}, {amount}, inscrit tout seul, {sir}. Comme convenu."
+  ],
+  "fr.regular_grown": [
+   "{name} s'est pris d'affection pour votre argent, {sir}. Désormais {amount}.",
+   "{name} demande désormais {amount}, {sir}. L'appétit vient en mangeant."
+  ],
+  "fr.regular_offer": [
+   "{name}, {amount}, {date}. Dois-je le garder, {sir} ?",
+   "{name} à {amount}, {date}. Je l'inscris à l'agenda, {sir} ?"
+  ],
+  "fr.regular_paid": [
+   "{name}, {amount} : payé et inscrit, {sir}.",
+   "Réglé : {name}, {amount}. Ponctuel comme toujours, {sir}."
+  ],
+  "fr.regular_saved": [
+   "Très bien, {sir}. Je vous le rappellerai le jour venu.",
+   "C'est noté à l'agenda, {sir}. Je n'oublie jamais une date."
+  ],
+  "fr.regular_shrunk": [
+   "{name} coûte désormais {amount}, {sir}. Une évolution rare et agréable.",
+   "{name} s'est fait plus modeste, {sir} : {amount} désormais."
+  ],
+  "fr.regular_skipped": [
+   "{name}, sauté pour cette fois, {sir}.",
+   "Très bien, {sir} : {name} attendra la prochaine fois."
   ],
   "fr.search_empty": [
    "J'ai fouillé tous les tiroirs, {sir}, et rien de tel. Peut-être un autre mot ?",
@@ -3278,6 +3474,42 @@
    "The receipt mumbled in places, {sir}. {amount} is filed together as '{name}' until you tell me better.",
    "A few lines would not speak to me, {sir}. Their {amount} waits under '{name}' for your expert eye."
   ],
+  "regular_catchup": [
+   "{count} payments came due while you were away, {sir}: {names}.",
+   "While you were out, {sir}, {count} regular payments called: {names}."
+  ],
+  "regular_due": [
+   "{name}, {amount}, is due today, {sir}. Paid already?",
+   "Today is the day for {name}, {sir}: {amount}. Shall I file it?"
+  ],
+  "regular_filed": [
+   "Filed: {name}, {amount}. Like clockwork, {sir}.",
+   "{name}, {amount}, filed by itself, {sir}. As agreed."
+  ],
+  "regular_grown": [
+   "Your {name} has grown fond of your money, {sir}. {amount} from now on.",
+   "{name} now asks {amount}, {sir}. Ambition is a fine thing, in moderation."
+  ],
+  "regular_offer": [
+   "{name}, {amount}, {date}. Shall I keep it, {sir}?",
+   "{name} at {amount}, {date}. Shall I put it in the diary, {sir}?"
+  ],
+  "regular_paid": [
+   "{name}, {amount}, paid and filed, {sir}.",
+   "Settled: {name}, {amount}. Punctual as ever, {sir}."
+  ],
+  "regular_saved": [
+   "Very good, {sir}. I shall remind you on the day.",
+   "In the diary it goes, {sir}. I never forget a date."
+  ],
+  "regular_shrunk": [
+   "{name} is now {amount}, {sir}. A rare and pleasant development.",
+   "{name} has become more modest, {sir}: {amount} from now on."
+  ],
+  "regular_skipped": [
+   "{name} skipped this time, {sir}. The diary is none the wiser.",
+   "Very well, {sir}: {name} sits this one out."
+  ],
   "search_empty": [
    "I have turned out every drawer, {sir}, and found nothing of the sort. Perhaps another word?",
    "Not a trace of it in the ledger, {sir}. Shall we try a different word?"
@@ -3445,6 +3677,16 @@
    "{converted} olarak sayıldı, {sir} ({date} kuruyla {amount}). Aslı elbette kayıtta duruyor.",
    "Pekâlâ, {sir}: {amount}, {date} kuruyla {converted} olarak deftere geçti."
   ],
+  "tr.discreet_off": [
+   "Her şey eskisi gibi, {sir}.",
+   "Rakamlar yeniden görevde, {sir}.",
+   "Tutarlar sahneye döndü."
+  ],
+  "tr.discreet_on": [
+   "Gizlilik, {sir}.",
+   "Tutarlar peçetenin altında, {sir}.",
+   "Meraklı gözlere tek rakam yok."
+  ],
   "tr.empty": [
    "Kaydedilecek bir şey yok, {sir}."
   ],
@@ -3565,6 +3807,42 @@
   "tr.receipt_unread": [
    "Küçük bir itiraf, {sir}: {amount} tutarını okuyamadım. Bunu “{name}” olarak kaydettim; bölmek için fişe dokunun.",
    "Fiş yer yer mırıldandı, {sir}. {amount}, siz daha iyisini söyleyene kadar “{name}” olarak kaydedildi."
+  ],
+  "tr.regular_catchup": [
+   "Siz yokken {count} ödemenin günü geldi, {sir}: {names}.",
+   "Yokluğunuzda {count} düzenli ödeme uğradı, {sir}: {names}."
+  ],
+  "tr.regular_due": [
+   "{name} bugün ödenecek, {sir}: {amount}. Ödendi mi?",
+   "Bugün {name} günü, {sir}: {amount}. Kaydedeyim mi?"
+  ],
+  "tr.regular_filed": [
+   "Kaydedildi: {name}, {amount}. Saat gibi, {sir}.",
+   "{name}, {amount}, kendiliğinden kaydedildi, {sir}. Anlaştığımız gibi."
+  ],
+  "tr.regular_grown": [
+   "{name} paranızı epey sevdi, {sir}. Bundan sonra {amount}.",
+   "{name} artık {amount} istiyor, {sir}. İştah yedikçe açılır."
+  ],
+  "tr.regular_offer": [
+   "{name}, {amount}, {date}. Kaydedeyim mi, {sir}?",
+   "{name}: {amount}, {date}. Takvime ekleyeyim mi, {sir}?"
+  ],
+  "tr.regular_paid": [
+   "{name}, {amount}: ödendi ve kaydedildi, {sir}.",
+   "Tamam: {name}, {amount}. Her zamanki gibi dakik, {sir}."
+  ],
+  "tr.regular_saved": [
+   "Peki, {sir}. Günü gelince size hatırlatırım.",
+   "Takvime yazıldı, {sir}. Ben tarih unutmam."
+  ],
+  "tr.regular_shrunk": [
+   "{name} artık {amount}, {sir}. Nadir ve hoş bir gelişme.",
+   "{name} alçakgönüllü oldu, {sir}: bundan sonra {amount}."
+  ],
+  "tr.regular_skipped": [
+   "{name} bu sefer atlandı, {sir}.",
+   "Peki, {sir}: {name} bu sefer yok."
   ],
   "tr.search_empty": [
    "Bütün çekmeceleri karıştırdım, {sir}, öyle bir şey bulamadım. Başka bir kelime mi deneyelim?",
@@ -3781,6 +4059,16 @@
    "Пораховано як {converted}, {sir} ({amount} за курсом на {date}). Оригінал, звісно, зберігається.",
    "Чудово, {sir}: {amount} записано як {converted} за курсом на {date}."
   ],
+  "uk.discreet_off": [
+   "Усе як було, {sir}.",
+   "Цифри знову на службі, {sir}.",
+   "Суми повертаються на сцену."
+  ],
+  "uk.discreet_on": [
+   "Стриманість, {sir}.",
+   "Суми під серветкою, {sir}.",
+   "Жодної цифри стороннім очам."
+  ],
   "uk.early_morning": [
    "{name} ще до сьомої, {sir}. Книга навіть чаю не встигла випити.",
    "Ранні пташки, {sir}. {name} записано, чайник уже на плиті.",
@@ -3935,6 +4223,42 @@
   "uk.receipt_unread": [
    "Маленьке зізнання, {sir}: {amount} я не зміг розібрати. Записав це як «{name}»; торкніться записки, щоб розділити.",
    "Чек подекуди бурмотів, {sir}. {amount} записано разом як «{name}», доки ви не підкажете краще."
+  ],
+  "uk.regular_catchup": [
+   "Поки вас не було, {sir}, настав час для платежів ({count}): {names}.",
+   "За вашої відсутності, {sir}, прийшли регулярні платежі ({count}): {names}."
+  ],
+  "uk.regular_due": [
+   "Сьогодні час для «{name}», {sir}: {amount}. Уже сплачено?",
+   "{name}: {amount}, сьогодні за розкладом, {sir}. Записати?"
+  ],
+  "uk.regular_filed": [
+   "Записано: {name}, {amount}. Як годинник, {sir}.",
+   "{name}, {amount}, записано автоматично, {sir}. Як домовлялися."
+  ],
+  "uk.regular_grown": [
+   "«{name}» дедалі більше любить ваші гроші, {sir}. Відтепер {amount}.",
+   "«{name}» тепер просить {amount}, {sir}. Апетити ростуть."
+  ],
+  "uk.regular_offer": [
+   "{name}, {amount}, {date}. Записати це, {sir}?",
+   "{name} — {amount}, {date}. Внести до розкладу, {sir}?"
+  ],
+  "uk.regular_paid": [
+   "{name}, {amount}: сплачено й записано, {sir}.",
+   "Сплачено: {name}, {amount}. Пунктуально, як завжди, {sir}."
+  ],
+  "uk.regular_saved": [
+   "Чудово, {sir}. Нагадаю вам у потрібний день.",
+   "Записано до розкладу, {sir}. Дат я не забуваю."
+  ],
+  "uk.regular_shrunk": [
+   "«{name}» тепер коштує {amount}, {sir}. Рідкісна приємність.",
+   "«{name}» тепер скромніше, {sir}: {amount}."
+  ],
+  "uk.regular_skipped": [
+   "«{name}» цього разу пропущено, {sir}.",
+   "Гаразд, {sir}: цього разу без «{name}»."
   ],
   "uk.search_empty": [
    "Я перевірив усі шухляди, {sir}, і нічого такого не знайшов. Може, інше слово?",

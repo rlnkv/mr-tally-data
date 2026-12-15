@@ -1,10 +1,11 @@
 # Mr. Tally — Privacy Policy
 
-*Last updated: 14 December 2026*
+*Last updated: 15 December 2026*
 
 ## In short
 Mr. Tally keeps your money on your iPhone. We do not collect, see, sell or share your entries, receipts or
-anything else about you. There is no account, no analytics, no advertising and no tracking.
+anything else about you. There is no account, no analytics, no advertising and no tracking. The one exception is a receipt sample you
+choose to send us yourself, cleaned first (see below).
 
 ## Who is responsible
 Oleksii Ralnikov, Liverpooler Straße 20, 13349 Berlin, Germany · e-mail: oleksiiralnikov@gmail.com
@@ -35,6 +36,20 @@ Like any internet request, these servers technically receive your IP address and
 They process it under their own privacy policies; we receive nothing. Legal basis: Art. 6(1)(f) GDPR (our
 legitimate interest in keeping the app's public data and exchange rates current). No cookies are used (each
 request is made without stored cookies or cache).
+
+## Receipt samples you choose to send
+If a receipt was hard to read, you can choose **"Send this receipt to the workshop"** on its check screen. Nothing is
+sent automatically. Before anything leaves the iPhone, the app **cleans** the receipt on the phone: card numbers,
+loyalty IDs, the cashier's name, authorisation and transaction codes, people's phone numbers and e-mail addresses and
+names after "Customer" are replaced with "[hidden]" (on the photo: covered with bars); QR codes and barcodes are
+blurred; the photo is cropped to the receipt and saved anew without location, camera or device data; the time of day
+is removed (the date stays). You see the cleaned photo and text first. They then travel as an e-mail **you** send from
+your own Mail app, so we also receive your e-mail address; we use it only to reply if you ask.
+
+What we do with a sample: we use it **only to improve receipt reading** (as a test case for the reader), keep it for
+**at most 24 months**, and delete it earlier on request — quote the sample code shown on the screen (for example
+MT-7KQ2XD). Legal basis: Art. 6(1)(a) GDPR (your consent, given by sending the e-mail); you can withdraw it at any
+time with effect for the future.
 
 ## Apple
 You download Mr. Tally through Apple's App Store; Apple's privacy policy applies to that. If you agreed in iOS
