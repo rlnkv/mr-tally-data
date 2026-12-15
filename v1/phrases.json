@@ -43,6 +43,70 @@
    "{percent}% less than {previous}, {sir}. The wallet is humming a little tune.",
    "Down {percent}% on {previous}, {sir}. I may have to update my opinion of you. Upwards."
   ],
+  "ar.book_new": [
+   "«{name}»، {sir}. دفتر جديد تمامًا، لا يدري ما ينتظره.",
+   "دفتر جديد اسمه «{name}». والدفاتر القديمة تتهامس منذ الآن، {sir}.",
+   "«{name}»، {sir}. ناصع البياض. لنرَ كم سيدوم ذلك."
+  ],
+  "ar.book_opened": [
+   "«{name}»، {sir}. ارتديت الصدرية المناسبة.",
+   "آه، «{name}». ما يحدث في «{name}» يبقى في «{name}»، {sir}.",
+   "«{name}»، {sir}. دفتر آخر، والحاجب المرفوع نفسه.",
+   "فُتح «{name}». والدفاتر الأخرى تتظاهر بأنها لا تغار، {sir}."
+  ],
+  "ar.cat_subscriptions": [
+   "{name} مجددًا، {sir}. يتجدد بوفاء يفوق كثيرًا من الصداقات.",
+   "{name}، {sir}. الاشتراك فنّ دفع ثمن ما نُسي.",
+   "شهر آخر من {name}، {sir}. سأحدد اجتماعًا بعنوان: «هل ما زلنا نشاهده؟»",
+   "{name}. لا ينسى عيد ميلادكم أبدًا، {sir}. ولا بطاقتكم."
+  ],
+  "ar.discreet_off": [
+   "عادت الأرقام من إجازتها، {sir}. وقد اسمرّت قليلًا.",
+   "رُفعت الستارة، {sir}. تمسّكوا جيدًا.",
+   "عادت الأرقام إلى الواجهة، {sir}. لقد اشتاقت إليكم."
+  ],
+  "ar.discreet_on": [
+   "الستائر مسدلة، {sir}. حتى أنا لا أنظر.",
+   "الأرقام في برنامج حماية الشهود، {sir}.",
+   "المبالغ مخفية، {sir}. وإن سأل أحد: نحن أغنياء جدًا. أو متواضعون جدًا.",
+   "الأرقام في مهمة سرية، {sir}. بالمعطف والقبعة."
+  ],
+  "ar.moved": [
+   "إلى «{name}»، {sir}. بلا أسئلة. حسنًا، سؤال واحد.",
+   "نُقل إلى «{name}». لنسمّها غلطة كاتب، {sir}.",
+   "حُوّل إلى «{name}»، {sir}. لم يكن هنا أصلًا، أليس كذلك؟"
+  ],
+  "ar.online_again": [
+   "{name} مجددًا، {sir}؟ عامل التوصيل يسأل إن كنا نسكن معًا.",
+   "{name} مرة أخرى. بهذا الإيقاع سيرسلون لكم بطاقة معايدة، {sir}.",
+   "طرد آخر من {name}، {sir}. افتتحت متحفًا صغيرًا للكرتون.",
+   "{name}، مجددًا، {sir}. جرس الباب يقدّم شكوى."
+  ],
+  "ar.online_shop": [
+   "{name}، {sir}. صرت أنا وعامل التوصيل أصدقاء.",
+   "طرد آخر من {name}، {sir}. المدخل يتحول إلى مستودع.",
+   "{name}. زر «أضف إلى السلة» هو أغلى زر في العالم، {sir}.",
+   "{name}، {sir}. سُجّل. سأحتفظ بالعلبة، فمن يدري.",
+   "تسوّق من {name} بالشبشب، {sir}. عصري جدًا. ومسجّل جدًا."
+  ],
+  "ar.regular_due": [
+   "{name} عند الباب، {sir}، ويطلب {amount}. هل أُدخله؟",
+   "اليوم ينتظر {name} مبلغ {amount}، {sir}. بدقة مصلحة الضرائب.",
+   "{amount} من أجل {name}، {sir}. التقويم يصرّ."
+  ],
+  "ar.regular_filed": [
+   "{name}، {amount}: سُجّل بينما كنتم تستمتعون بالحياة، {sir}.",
+   "دُفع {name} من تلقاء نفسه، {sir}. {amount}. لم أفعل سوى إمساك القلم."
+  ],
+  "ar.regular_grown": [
+   "{name} يريد الآن {amount}، {sir}. للتضخم حسّ دعابة أيضًا.",
+   "سعر {name} صار {amount}، {sir}. يا للجرأة.",
+   "من الآن {amount} لـ{name}، {sir}. سأطلب تبريرًا مكتوبًا."
+  ],
+  "ar.regular_saved": [
+   "سُجّل في المفكرة، {sir}. وعلى عكس البعض، لا أنسى الدفع أبدًا.",
+   "حسنًا جدًا، {sir}. في ذلك اليوم سأتنحنح بلطف."
+  ],
   "bar": [
    "{name}, {sir}. Purely a cultural visit, I am sure.",
    "A night out, {sir}. The ledger wants to hear all about it tomorrow."
@@ -64,6 +128,23 @@
   "bills": [
    "{name}, {sir}. Not thrilling, but the lights thank you.",
    "Bills paid, {sir}. Very grown-up. I am almost moved."
+  ],
+  "book_new": [
+   "{name}, {sir}. A fresh book. It has no idea what is coming.",
+   "A new book called {name}. The old ones are whispering, {sir}.",
+   "{name}, {sir}. Pristine. Let us see how long that lasts."
+  ],
+  "book_opened": [
+   "{name}, {sir}. I have put on the appropriate waistcoat.",
+   "Ah, {name}. What happens in {name} stays in {name}, {sir}.",
+   "{name}, {sir}. Different book, same raised eyebrow.",
+   "Opening {name}. The other books are pretending not to be jealous, {sir}."
+  ],
+  "cat_subscriptions": [
+   "{name} again, {sir}. It renews more faithfully than most friendships.",
+   "{name}, {sir}. A subscription: the art of paying for something forgotten.",
+   "Another month of {name}, {sir}. I shall pencil in a 'do we still watch this?' meeting.",
+   "{name}. It never forgets your birthday, {sir}. Or your card."
   ],
   "confused": [
    "I tried, {sir}, I really did. Try 'coffee 3' to file, or 'how much this week?' to ask.",
@@ -133,9 +214,37 @@
    "{name}, {sir}. Nicht aufregend, aber das Licht dankt es Ihnen.",
    "Rechnungen bezahlt, {sir}. Sehr erwachsen. Ich bin fast gerührt."
   ],
+  "de.book_new": [
+   "„{name}“, {sir}. Ein frisches Buch. Es ahnt noch nichts.",
+   "Ein neues Buch namens „{name}“. Die alten tuscheln schon, {sir}.",
+   "„{name}“, {sir}. Makellos. Mal sehen, wie lange."
+  ],
+  "de.book_opened": [
+   "„{name}“, {sir}. Ich habe die passende Weste angezogen.",
+   "Ah, „{name}“. Was in „{name}“ passiert, bleibt in „{name}“, {sir}.",
+   "„{name}“, {sir}. Anderes Buch, dieselbe hochgezogene Augenbraue.",
+   "„{name}“ ist offen. Die anderen Bücher tun so, als wären sie nicht eifersüchtig, {sir}."
+  ],
+  "de.cat_subscriptions": [
+   "Schon wieder {name}, {sir}. Verlängert sich treuer als manche Freundschaft.",
+   "{name}, {sir}. Ein Abo: die Kunst, für Vergessenes zu bezahlen.",
+   "Noch ein Monat {name}, {sir}. Ich setze ein Meeting an: „Schauen wir das noch?“",
+   "{name}. Vergisst nie Ihren Geburtstag, {sir}. Und nie Ihre Karte."
+  ],
   "de.confused": [
    "Ich habe es versucht, {sir}, wirklich. Schreiben Sie „Kaffee 3“ zum Eintragen oder „wie viel diese Woche?“ zum Fragen.",
    "Das ist an meinem Monokel vorbeigeflogen, {sir}. Vielleicht so etwas wie „Mittagessen 12“?"
+  ],
+  "de.discreet_off": [
+   "Die Zahlen sind aus dem Urlaub zurück, {sir}. Leicht gebräunt.",
+   "Vorhang auf, {sir}. Bitte festhalten.",
+   "Wieder sichtbar, {sir}. Die Zahlen haben Sie vermisst."
+  ],
+  "de.discreet_on": [
+   "Vorhänge zu, {sir}. Selbst ich schaue weg.",
+   "Die Zahlen sind im Zeugenschutzprogramm, {sir}.",
+   "Beträge verborgen, {sir}. Falls jemand fragt: Wir sind sehr reich. Oder sehr bescheiden.",
+   "Die Zahlen sind untergetaucht, {sir}. Mit Trenchcoat und Hut."
   ],
   "de.first_of_month": [
    "Ein ganz neuer Monat, {sir}, und {name} konnte es kaum erwarten, ihn zu eröffnen.",
@@ -170,6 +279,42 @@
    "{count} Positionen, {sir}. Halbe Sachen sind nicht Ihr Ding, oder?",
    "{names} und Freunde, {sir}. Eine ordentliche Gästeliste. Alle sitzen."
   ],
+  "de.moved": [
+   "Ab nach „{name}“, {sir}. Keine Fragen. Na gut, eine.",
+   "Nach „{name}“ verschoben. Nennen wir es einen Buchungsfehler, {sir}.",
+   "Nach „{name}“ umgebucht, {sir}. Es war nie wirklich hier, nicht wahr?"
+  ],
+  "de.online_again": [
+   "Schon wieder {name}, {sir}? Der Paketbote fragt, ob wir zusammengezogen sind.",
+   "Wieder {name}. Bald bekommen Sie von dort eine Weihnachtskarte, {sir}.",
+   "Noch ein Paket von {name}, {sir}. Ich eröffne ein kleines Kartonmuseum.",
+   "{name}, schon wieder, {sir}. Die Türklingel reicht Beschwerde ein."
+  ],
+  "de.online_shop": [
+   "{name}, {sir}. Der Paketbote und ich duzen uns inzwischen.",
+   "Noch ein Paket von {name}, {sir}. Der Flur wird zum Lager.",
+   "{name}. „In den Warenkorb“ ist der teuerste Knopf der Welt, {sir}.",
+   "{name}, {sir}. Verbucht. Den Karton hebe ich auf, man weiß ja nie.",
+   "Bei {name} in Hausschuhen eingekauft, {sir}. Sehr modern. Sehr verbucht."
+  ],
+  "de.regular_due": [
+   "{name} steht vor der Tür, {sir}, und möchte {amount}. Hereinlassen?",
+   "Heute erwartet {name} {amount}, {sir}. Pünktlich wie das Finanzamt.",
+   "{amount} für {name}, {sir}. Der Kalender besteht darauf."
+  ],
+  "de.regular_filed": [
+   "{name}, {amount}: verbucht, während Sie das Leben genossen haben, {sir}.",
+   "Die Zahlung für {name} lief von selbst, {sir}. {amount}. Ich habe nur die Feder gehalten."
+  ],
+  "de.regular_grown": [
+   "{name} will jetzt {amount}, {sir}. Auch die Inflation hat Humor.",
+   "Der Preis für {name} liegt jetzt bei {amount}, {sir}. Mutig.",
+   "Ab jetzt {amount} für {name}, {sir}. Ich verlange eine schriftliche Begründung."
+  ],
+  "de.regular_saved": [
+   "Im Kalender notiert, {sir}. Anders als manche vergesse ich nie zu zahlen.",
+   "Sehr wohl, {sir}. Am Tag räuspere ich mich diskret."
+  ],
   "de.stats_spendy": [
    "{percent} % mehr gegenüber {previous}, {sir}. Ein lebhafter Zeitraum. Das Kassenbuch musste sich setzen.",
    "Plus {percent} % gegenüber {previous}, {sir}. Kein Urteil. Na ja, ein klitzekleines."
@@ -187,6 +332,17 @@
    "Leckereien, {sir}. Verbucht unter „Notvorrat für gute Laune“.",
    "{name}. Die Keksdose lässt herzlich danken, {sir}.",
    "{name}. Für die Moral, {sir}. Das Kassenbuch unterstützt Moral voll und ganz."
+  ],
+  "discreet_off": [
+   "The figures are back from holiday, {sir}. Slightly tanned.",
+   "Curtains open, {sir}. Brace yourself.",
+   "Back on display, {sir}. The numbers missed you."
+  ],
+  "discreet_on": [
+   "Curtains drawn, {sir}. Even I am not looking.",
+   "The figures are in witness protection, {sir}.",
+   "Amounts hidden, {sir}. If anyone asks, we are very rich. Or very modest.",
+   "The numbers have gone undercover, {sir}. Trench coats and all."
   ],
   "es.added": [
    "{name}. Apuntado, {sir}, y le prometo que solo he sonreído un poquito.",
@@ -252,9 +408,37 @@
    "{name}, {sir}. Nada emocionante, pero la luz se lo agradece.",
    "Facturas pagadas, {sir}. Muy adulto. Casi me emociono."
   ],
+  "es.book_new": [
+   "«{name}», {sir}. Un libro recién estrenado. No sabe lo que le espera.",
+   "Un libro nuevo llamado «{name}». Los viejos ya cuchichean, {sir}.",
+   "«{name}», {sir}. Impecable. Veremos cuánto dura."
+  ],
+  "es.book_opened": [
+   "«{name}», {sir}. Me he puesto el chaleco adecuado.",
+   "Ah, «{name}». Lo que pasa en «{name}» se queda en «{name}», {sir}.",
+   "«{name}», {sir}. Otro libro, la misma ceja levantada.",
+   "Abro «{name}». Los demás libros fingen no tener celos, {sir}."
+  ],
+  "es.cat_subscriptions": [
+   "{name} otra vez, {sir}. Se renueva con más fidelidad que muchas amistades.",
+   "{name}, {sir}. Una suscripción: el arte de pagar por lo olvidado.",
+   "Otro mes de {name}, {sir}. Convocaré una reunión: «¿Todavía lo vemos?»",
+   "{name}. Nunca olvida su cumpleaños, {sir}. Ni su tarjeta."
+  ],
   "es.confused": [
    "Lo he intentado, {sir}, de verdad. Escriba «café 3» para apuntar o «¿cuánto esta semana?» para preguntar.",
    "Eso ha pasado de largo por mi monóculo, {sir}. ¿Quizá algo como «comida 12»?"
+  ],
+  "es.discreet_off": [
+   "Las cifras vuelven de vacaciones, {sir}. Algo morenas.",
+   "Se levanta el telón, {sir}. Agárrese.",
+   "De nuevo a la vista, {sir}. Las cifras le echaban de menos."
+  ],
+  "es.discreet_on": [
+   "Cortinas echadas, {sir}. Ni yo miro.",
+   "Las cifras están en el programa de protección de testigos, {sir}.",
+   "Importes ocultos, {sir}. Si alguien pregunta: somos muy ricos. O muy modestos.",
+   "Las cifras se han ido de incógnito, {sir}. Gabardina y sombrero incluidos."
   ],
   "es.first_of_month": [
    "Un mes nuevecito, {sir}, y {name} no podía esperar para estrenarlo.",
@@ -289,6 +473,42 @@
    "{count} líneas, {sir}. Lo suyo no son las medias tintas, ¿verdad?",
    "{names} y compañía, {sir}. Menuda lista de invitados. Todos sentados."
   ],
+  "es.moved": [
+   "Rumbo a «{name}», {sir}. Sin preguntas. Bueno, una.",
+   "Movido a «{name}». Llamémoslo un error administrativo, {sir}.",
+   "Trasladado a «{name}», {sir}. Nunca estuvo aquí, ¿verdad?"
+  ],
+  "es.online_again": [
+   "¿{name} otra vez, {sir}? El repartidor pregunta si vivimos juntos.",
+   "{name} de nuevo. A este ritmo le mandarán una postal de Navidad, {sir}.",
+   "Otro paquete de {name}, {sir}. He abierto un pequeño museo del cartón.",
+   "{name}, otra vez, {sir}. El timbre ha presentado una queja."
+  ],
+  "es.online_shop": [
+   "{name}, {sir}. El repartidor y yo ya nos tuteamos.",
+   "Otro paquete de {name}, {sir}. El recibidor se está convirtiendo en un almacén.",
+   "{name}. «Añadir a la cesta» es el botón más caro del mundo, {sir}.",
+   "{name}, {sir}. Apuntado. La caja me la quedo, nunca se sabe.",
+   "Comprado en {name} en zapatillas, {sir}. Muy moderno. Muy apuntado."
+  ],
+  "es.regular_due": [
+   "{name} está en la puerta, {sir}, y pide {amount}. ¿Le dejo pasar?",
+   "Hoy {name} espera {amount}, {sir}. Puntual como Hacienda.",
+   "{amount} para {name}, {sir}. El calendario insiste."
+  ],
+  "es.regular_filed": [
+   "{name}, {amount}: apuntado mientras usted vivía la vida, {sir}.",
+   "El pago de {name} se hizo solo, {sir}. {amount}. Yo solo sostuve la pluma."
+  ],
+  "es.regular_grown": [
+   "{name} quiere ahora {amount}, {sir}. La inflación también tiene sentido del humor.",
+   "El precio de {name} es ahora {amount}, {sir}. Qué atrevimiento.",
+   "A partir de ahora, {amount} para {name}, {sir}. Pediré una justificación por escrito."
+  ],
+  "es.regular_saved": [
+   "Anotado en la agenda, {sir}. A diferencia de otros, yo nunca olvido pagar.",
+   "Muy bien, {sir}. Ese día carraspearé con discreción."
+  ],
   "es.stats_spendy": [
    "Un {percent} % más en comparación con {previous}, {sir}. Un periodo animado. El libro ha tenido que sentarse.",
    "Un {percent} % más en comparación con {previous}, {sir}. Sin juzgar. Bueno, una pizca."
@@ -310,6 +530,70 @@
   "first_of_month": [
    "A brand-new month, {sir}, and {name} could not wait to open it.",
    "{name} opens the month, {sir}. The bar is set. Let us see who jumps it."
+  ],
+  "fr.book_new": [
+   "« {name} », {sir}. Un carnet tout neuf. Il ne se doute de rien.",
+   "Un nouveau carnet nommé « {name} ». Les anciens chuchotent déjà, {sir}.",
+   "« {name} », {sir}. Impeccable. Voyons combien de temps cela dure."
+  ],
+  "fr.book_opened": [
+   "« {name} », {sir}. J'ai mis le gilet de circonstance.",
+   "Ah, « {name} ». Ce qui se passe dans « {name} » reste dans « {name} », {sir}.",
+   "« {name} », {sir}. Autre carnet, même sourcil levé.",
+   "J'ouvre « {name} ». Les autres carnets font semblant de ne pas être jaloux, {sir}."
+  ],
+  "fr.cat_subscriptions": [
+   "Encore {name}, {sir}. Un abonnement plus fidèle que bien des amitiés.",
+   "{name}, {sir}. Un abonnement : l'art de payer ce qu'on a oublié.",
+   "Encore un mois de {name}, {sir}. Je prévois une réunion : « On le regarde encore ? »",
+   "{name}. Jamais un oubli pour votre anniversaire, {sir}. Ni pour votre carte."
+  ],
+  "fr.discreet_off": [
+   "Les chiffres reviennent de vacances, {sir}. Un peu bronzés.",
+   "Lever de rideau, {sir}. Accrochez-vous.",
+   "De nouveau visibles, {sir}. Les chiffres s'ennuyaient de vous."
+  ],
+  "fr.discreet_on": [
+   "Rideaux tirés, {sir}. Même moi, je ne regarde pas.",
+   "Les chiffres sont sous protection des témoins, {sir}.",
+   "Montants masqués, {sir}. Si quelqu'un demande : nous sommes très riches. Ou très modestes.",
+   "Les chiffres sont passés en mission secrète, {sir}. Imperméable et chapeau compris."
+  ],
+  "fr.moved": [
+   "En route pour « {name} », {sir}. Sans questions. Bon, une seule.",
+   "Déplacé dans « {name} ». Appelons cela une erreur d'écriture, {sir}.",
+   "Transféré dans « {name} », {sir}. Il n'a jamais été ici, n'est-ce pas ?"
+  ],
+  "fr.online_again": [
+   "Encore {name}, {sir} ? Le livreur demande si nous habitons ensemble.",
+   "{name}, de nouveau. À ce rythme, on vous enverra une carte de vœux, {sir}.",
+   "Encore un colis de {name}, {sir}. J'ai ouvert un petit musée du carton.",
+   "{name}, encore, {sir}. La sonnette dépose une plainte."
+  ],
+  "fr.online_shop": [
+   "{name}, {sir}. Le livreur et moi nous tutoyons désormais.",
+   "Encore un colis de {name}, {sir}. L'entrée devient un entrepôt.",
+   "{name}. « Ajouter au panier » est le bouton le plus cher du monde, {sir}.",
+   "{name}, {sir}. Noté. Je garde le carton, on ne sait jamais.",
+   "Acheté chez {name} en pantoufles, {sir}. Très moderne. Très noté."
+  ],
+  "fr.regular_due": [
+   "{name} est à la porte, {sir}, et réclame {amount}. Je fais entrer ?",
+   "Aujourd'hui, {name} attend {amount}, {sir}. Avec la ponctualité du fisc.",
+   "{amount} pour {name}, {sir}. Le calendrier insiste."
+  ],
+  "fr.regular_filed": [
+   "{name}, {amount} : noté pendant que vous profitiez de la vie, {sir}.",
+   "Le paiement de {name} s'est fait tout seul, {sir}. {amount}. J'ai seulement tenu la plume."
+  ],
+  "fr.regular_grown": [
+   "{name} veut désormais {amount}, {sir}. L'inflation aussi a de l'humour.",
+   "Le prix de {name} passe à {amount}, {sir}. Quel culot.",
+   "Désormais {amount} pour {name}, {sir}. J'exigerai une justification écrite."
+  ],
+  "fr.regular_saved": [
+   "Noté dans l'agenda, {sir}. Contrairement à certains, je n'oublie jamais de payer.",
+   "Très bien, {sir}. Le jour venu, je me racle discrètement la gorge."
   ],
   "greeting_afternoon": [
    "Good afternoon, {sir}. The morning's purchases have been gossiping in the ledger.",
@@ -340,6 +624,42 @@
    "{count} lines, {sir}. You do not do things by halves, do you?",
    "{names} and friends, {sir}. Quite the guest list. All seated."
   ],
+  "moved": [
+   "Off it goes to {name}, {sir}. No questions asked. Well, one.",
+   "Moved to {name}. We shall call it a clerical error, {sir}.",
+   "Transferred to {name}, {sir}. It was never really here, was it?"
+  ],
+  "online_again": [
+   "{name} again, {sir}? The courier asked whether we have moved in together.",
+   "{name} once more. At this rate they will send you a Christmas card, {sir}.",
+   "Another {name} parcel, {sir}. I have started a little cardboard museum.",
+   "{name}, again, {sir}. The doorbell is filing a complaint."
+  ],
+  "online_shop": [
+   "{name}, {sir}. The courier and I are now on first-name terms.",
+   "Another parcel from {name}, {sir}. The hallway is becoming a warehouse.",
+   "{name}. 'Add to basket' is the most expensive button in the world, {sir}.",
+   "{name}, {sir}. Filed. I shall keep the box; one never knows.",
+   "Bought from {name} in slippers, {sir}. Very modern. Very recorded."
+  ],
+  "regular_due": [
+   "{name} is at the door, {sir}, asking for {amount}. Shall I let it in?",
+   "Today {name} expects {amount}, {sir}. Punctual as the tax office.",
+   "{amount} for {name}, {sir}. The calendar insists."
+  ],
+  "regular_filed": [
+   "{name}, {amount}: filed while you were busy living, {sir}.",
+   "The payment for {name} went through by itself, {sir}. {amount}. I merely held the pen."
+  ],
+  "regular_grown": [
+   "{name} now wants {amount}, {sir}. Inflation has a sense of humour too.",
+   "The price of {name} is now {amount}, {sir}. Bold.",
+   "{amount} for {name} from now on, {sir}. I shall request a written explanation."
+  ],
+  "regular_saved": [
+   "Noted in the diary, {sir}. Unlike some, I never forget to pay.",
+   "Very good, {sir}. On the day I shall clear my throat discreetly."
+  ],
   "stats_spendy": [
    "{percent}% more than {previous}, {sir}. A lively period. The ledger needed a sit-down.",
    "Up {percent}% on {previous}, {sir}. No judgement. Well, a smidge."
@@ -351,6 +671,70 @@
   "stats_thrifty": [
    "{percent}% less than {previous}, {sir}. I have polished a tiny trophy.",
    "Down {percent}% on {previous}. The wallet is doing a little dance, {sir}."
+  ],
+  "tr.book_new": [
+   "“{name}”, {sir}. Yepyeni bir defter. Başına geleceklerden habersiz.",
+   "“{name}” adında yeni bir defter. Eskiler şimdiden fısıldaşıyor, {sir}.",
+   "“{name}”, {sir}. Tertemiz. Bakalım ne kadar sürecek."
+  ],
+  "tr.book_opened": [
+   "“{name}”, {sir}. Uygun yeleği giydim.",
+   "Ah, “{name}”. “{name}” defterinde olan orada kalır, {sir}.",
+   "“{name}”, {sir}. Farklı defter, aynı kalkık kaş.",
+   "“{name}” açıldı. Diğer defterler kıskanmıyormuş gibi yapıyor, {sir}."
+  ],
+  "tr.cat_subscriptions": [
+   "Yine {name}, {sir}. Çoğu dostluktan daha sadık yenileniyor.",
+   "{name}, {sir}. Abonelik: unutulan şeyin parasını ödeme sanatı.",
+   "Bir ay daha {name}, {sir}. “Bunu hâlâ izliyor muyuz?” toplantısı ayarlıyorum.",
+   "{name}. Doğum gününüzü hiç unutmaz, {sir}. Kartınızı da."
+  ],
+  "tr.discreet_off": [
+   "Rakamlar tatilden döndü, {sir}. Biraz bronzlaşmışlar.",
+   "Perde açılıyor, {sir}. Sıkı tutunun.",
+   "Yine ortadalar, {sir}. Rakamlar sizi özlemiş."
+  ],
+  "tr.discreet_on": [
+   "Perdeler çekildi, {sir}. Ben bile bakmıyorum.",
+   "Rakamlar tanık koruma programında, {sir}.",
+   "Tutarlar gizlendi, {sir}. Soran olursa: çok zenginiz. Ya da çok mütevazı.",
+   "Rakamlar gizli göreve çıktı, {sir}. Trençkot ve şapka dahil."
+  ],
+  "tr.moved": [
+   "“{name}” defterine yolcu, {sir}. Soru yok. Peki, bir tane.",
+   "“{name}” defterine taşındı. Buna kâtip hatası diyelim, {sir}.",
+   "“{name}” defterine aktarıldı, {sir}. Zaten hiç burada olmamıştı, değil mi?"
+  ],
+  "tr.online_again": [
+   "Yine mi {name}, {sir}? Kurye birlikte mi yaşadığımızı soruyor.",
+   "Yine {name}. Bu gidişle size yılbaşı kartı gönderecekler, {sir}.",
+   "Bir {name} paketi daha, {sir}. Küçük bir karton müzesi açtım.",
+   "{name}, yine, {sir}. Kapı zili şikâyette bulunuyor."
+  ],
+  "tr.online_shop": [
+   "{name}, {sir}. Kuryeyle artık sen-ben konuşuyoruz.",
+   "Bir {name} paketi daha, {sir}. Antre depoya dönüşüyor.",
+   "{name}. “Sepete ekle” dünyanın en pahalı düğmesi, {sir}.",
+   "{name}, {sir}. Kaydedildi. Kutuyu saklıyorum, belli olmaz.",
+   "Terliklerle {name} alışverişi, {sir}. Çok modern. Çok kayıtlı."
+  ],
+  "tr.regular_due": [
+   "{name} kapıda, {sir}, {amount} istiyor. İçeri alayım mı?",
+   "Bugün {name} {amount} bekliyor, {sir}. Vergi dairesi kadar dakik.",
+   "{name} için {amount}, {sir}. Takvim ısrar ediyor."
+  ],
+  "tr.regular_filed": [
+   "{name}, {amount}: siz hayatın tadını çıkarırken kaydedildi, {sir}.",
+   "{name} ödemesi kendiliğinden yapıldı, {sir}. {amount}. Ben sadece kalemi tuttum."
+  ],
+  "tr.regular_grown": [
+   "{name} artık {amount} istiyor, {sir}. Enflasyonun da mizah anlayışı var.",
+   "{name} fiyatı artık {amount}, {sir}. Ne cesaret.",
+   "Bundan sonra {name} için {amount}, {sir}. Yazılı bir açıklama isteyeceğim."
+  ],
+  "tr.regular_saved": [
+   "Ajandaya yazıldı, {sir}. Bazılarının aksine ben ödemeyi hiç unutmam.",
+   "Pekâlâ, {sir}. O gün kibarca boğazımı temizleyeceğim."
   ],
   "treats": [
    "{name}, {sir}. Purely for research into happiness, I assume.",
@@ -422,9 +806,37 @@
    "{name}, {sir}. Не захопливо, зате світло вам вдячне.",
    "Рахунки сплачено, {sir}. Дуже по-дорослому. Я майже розчулився."
   ],
+  "uk.book_new": [
+   "«{name}», {sir}. Нова книга. Вона ще не знає, що на неї чекає.",
+   "Нова книга «{name}». Старі вже перешіптуються, {sir}.",
+   "«{name}», {sir}. Бездоганно чиста. Подивимося, як довго це триватиме."
+  ],
+  "uk.book_opened": [
+   "«{name}», {sir}. Я вдягнув відповідний жилет.",
+   "А, «{name}». Що стається в «{name}», лишається в «{name}», {sir}.",
+   "«{name}», {sir}. Інша книга — та сама піднята брова.",
+   "Відкриваю «{name}». Інші книги вдають, що не ревнують, {sir}."
+  ],
+  "uk.cat_subscriptions": [
+   "Знову {name}, {sir}. Поновлюється вірніше за більшість дружб.",
+   "{name}, {sir}. Підписка — мистецтво платити за те, про що забули.",
+   "Ще місяць {name}, {sir}. Призначу нараду «а ми це ще дивимося?»",
+   "{name}. Ніколи не забуває вашого дня народження, {sir}. І вашої картки."
+  ],
   "uk.confused": [
    "Я старався, {sir}, чесно. Напишіть «кава 3», щоб записати, або «скільки цього тижня?», щоб запитати.",
    "Це пролетіло повз мій монокль, {sir}. Може, щось на кшталт «обід 12»?"
+  ],
+  "uk.discreet_off": [
+   "Цифри повернулися з відпустки, {sir}. Трохи засмаглі.",
+   "Штори відсунуто, {sir}. Тримайтеся.",
+   "Знову на видноті, {sir}. Цифри за вами скучили."
+  ],
+  "uk.discreet_on": [
+   "Штори засунуто, {sir}. Навіть я не підглядаю.",
+   "Цифри під захистом свідків, {sir}.",
+   "Суми сховано, {sir}. Якщо хтось спитає — ми дуже багаті. Або дуже скромні.",
+   "Цифри пішли під прикриття, {sir}. У плащах і капелюхах."
   ],
   "uk.first_of_month": [
    "Новий місяць, {sir}, і {name} не міг дочекатися, щоб його відкрити.",
@@ -459,6 +871,42 @@
    "{count} рядків, {sir}. Ви не любите робити щось наполовину, правда?",
    "{names} і друзі, {sir}. Ціла гостина. Усіх розсадив."
   ],
+  "uk.moved": [
+   "Поїхало до «{name}», {sir}. Без зайвих питань. Ну, хіба одне.",
+   "Перенесено до «{name}». Назвімо це канцелярською помилкою, {sir}.",
+   "Переведено до «{name}», {sir}. Його тут ніколи й не було, правда ж?"
+  ],
+  "uk.online_again": [
+   "Знову {name}, {sir}? Кур'єр питає, чи ми вже живемо разом.",
+   "Знову {name}. Таким темпом вам надішлють різдвяну листівку, {sir}.",
+   "Ще одна посилка з {name}, {sir}. Я відкрив маленький музей картону.",
+   "{name}, знову, {sir}. Дверний дзвінок подає скаргу."
+  ],
+  "uk.online_shop": [
+   "{name}, {sir}. Ми з кур'єром уже на «ти».",
+   "Ще одна посилка з {name}, {sir}. Передпокій перетворюється на склад.",
+   "{name}. «Додати в кошик» — найдорожча кнопка у світі, {sir}.",
+   "{name}, {sir}. Записано. Коробку я залишу — мало що.",
+   "Покупка з {name} у капцях, {sir}. Дуже сучасно. І дуже записано."
+  ],
+  "uk.regular_due": [
+   "{name} стоїть під дверима, {sir}, і просить {amount}. Впустити?",
+   "Сьогодні {name} чекає {amount}, {sir}. Пунктуально, як податкова.",
+   "{amount} за {name}, {sir}. Календар наполягає."
+  ],
+  "uk.regular_filed": [
+   "{name}, {amount}: записано, поки ви були зайняті життям, {sir}.",
+   "Платіж за {name} пройшов сам собою, {sir}. {amount}. Я лише тримав перо."
+  ],
+  "uk.regular_grown": [
+   "{name} тепер хоче {amount}, {sir}. Інфляція теж має почуття гумору.",
+   "Ціна на {name} тепер {amount}, {sir}. Сміливо.",
+   "Відтепер {amount} за {name}, {sir}. Попрошу пояснювальну записку."
+  ],
+  "uk.regular_saved": [
+   "Записав у щоденник, {sir}. На відміну від декого, я ніколи не забуваю платити.",
+   "Чудово, {sir}. Того дня я делікатно покашляю."
+  ],
   "uk.stats_spendy": [
    "На {percent}% більше порівняно з {previous}, {sir}. Жвавий період. Книзі довелося присісти.",
    "Плюс {percent}% порівняно з {previous}, {sir}. Без осуду. Ну, хіба крапельку."
@@ -476,1113 +924,6 @@
    "Смаколики, {sir}. Запишу в розділ «аварійний запас гарного настрою».",
    "{name}. Бляшанка з печивом передає подяку, {sir}.",
    "{name}. Для бойового духу, {sir}. Книга цілком підтримує бойовий дух."
-  ]
- },
- "gentle": {
-  "added": [
-   0,
-   1,
-   2,
-   4,
-   6,
-   7,
-   8,
-   9,
-   10
-  ],
-  "again": [
-   4,
-   5,
-   6
-  ],
-  "alcohol": [
-   0,
-   4,
-   10
-  ],
-  "answer": [
-   1,
-   2,
-   3,
-   7,
-   8
-  ],
-  "answer_alcohol": [
-   0,
-   1,
-   6
-  ],
-  "answer_big": [
-   1,
-   3
-  ],
-  "answer_eating_out": [
-   2,
-   5
-  ],
-  "answer_none": [
-   2
-  ],
-  "answer_small": [
-   4,
-   5
-  ],
-  "answer_spendy": [
-   1,
-   3,
-   4
-  ],
-  "answer_thrifty": [
-   1,
-   3,
-   4
-  ],
-  "ar.again": [
-   2,
-   3
-  ],
-  "ar.answer": [
-   1,
-   2,
-   4
-  ],
-  "ar.answer_big": [
-   1,
-   3
-  ],
-  "ar.answer_eating_out": [
-   3
-  ],
-  "ar.answer_none": [
-   2
-  ],
-  "ar.answer_small": [
-   1
-  ],
-  "ar.answer_spendy": [
-   1
-  ],
-  "ar.answer_thrifty": [
-   1,
-   2
-  ],
-  "ar.bar_again": [
-   3
-  ],
-  "ar.big": [
-   2,
-   3
-  ],
-  "ar.big_shop": [
-   1,
-   3
-  ],
-  "ar.bills": [
-   0,
-   1,
-   2,
-   4
-  ],
-  "ar.confused": [
-   1,
-   3
-  ],
-  "ar.empty": [
-   0
-  ],
-  "ar.first_of_month": [
-   1,
-   2
-  ],
-  "ar.greeting_afternoon": [
-   0,
-   2,
-   5
-  ],
-  "ar.greeting_evening": [
-   0,
-   1,
-   2
-  ],
-  "ar.greeting_morning": [
-   0,
-   1,
-   4
-  ],
-  "ar.groceries": [
-   1,
-   3,
-   4,
-   5
-  ],
-  "ar.hello": [
-   1,
-   3,
-   4
-  ],
-  "ar.late_night": [
-   3
-  ],
-  "ar.stats_empty": [
-   0
-  ],
-  "ar.stats_first": [
-   0,
-   1
-  ],
-  "ar.stats_spendy": [
-   2
-  ],
-  "ar.stats_steady": [
-   0,
-   1,
-   2
-  ],
-  "ar.stats_thrifty": [
-   0,
-   1,
-   2
-  ],
-  "ar.tobacco": [
-   1
-  ],
-  "ar.treats": [
-   2,
-   4
-  ],
-  "bar": [
-   5,
-   8
-  ],
-  "bar_again": [
-   6
-  ],
-  "big": [
-   2,
-   6,
-   9
-  ],
-  "big_shop": [
-   1,
-   3,
-   5,
-   6
-  ],
-  "bills": [
-   0,
-   1,
-   2,
-   4,
-   6,
-   7
-  ],
-  "cat_beauty": [
-   0,
-   1
-  ],
-  "cat_clothes": [
-   1
-  ],
-  "cat_entertainment": [
-   0
-  ],
-  "cat_health": [
-   0,
-   1
-  ],
-  "cat_household": [
-   0
-  ],
-  "cat_recreation": [
-   0
-  ],
-  "cat_subscriptions": [
-   1
-  ],
-  "cat_transport": [
-   1
-  ],
-  "confused": [
-   1,
-   3,
-   5
-  ],
-  "de.added": [
-   0,
-   1,
-   2,
-   4,
-   6,
-   7,
-   8
-  ],
-  "de.again": [
-   2,
-   3
-  ],
-  "de.alcohol": [
-   0,
-   4
-  ],
-  "de.answer": [
-   1,
-   2,
-   4
-  ],
-  "de.answer_alcohol": [
-   0,
-   1
-  ],
-  "de.answer_big": [
-   1,
-   3
-  ],
-  "de.answer_eating_out": [
-   3
-  ],
-  "de.answer_none": [
-   2
-  ],
-  "de.answer_small": [
-   1
-  ],
-  "de.answer_spendy": [
-   1
-  ],
-  "de.answer_thrifty": [
-   1,
-   2
-  ],
-  "de.bar": [
-   3
-  ],
-  "de.bar_again": [
-   3
-  ],
-  "de.big": [
-   2,
-   3
-  ],
-  "de.big_shop": [
-   1,
-   3
-  ],
-  "de.bills": [
-   0,
-   1,
-   2,
-   4
-  ],
-  "de.cat_beauty": [
-   0,
-   1
-  ],
-  "de.cat_clothes": [
-   1
-  ],
-  "de.cat_entertainment": [
-   0
-  ],
-  "de.cat_health": [
-   0,
-   1
-  ],
-  "de.cat_household": [
-   0
-  ],
-  "de.cat_recreation": [
-   0
-  ],
-  "de.cat_subscriptions": [
-   1
-  ],
-  "de.cat_transport": [
-   1
-  ],
-  "de.confused": [
-   1,
-   3
-  ],
-  "de.early_morning": [
-   0,
-   2
-  ],
-  "de.eating_out": [
-   3,
-   4
-  ],
-  "de.empty": [
-   0
-  ],
-  "de.first_of_month": [
-   1,
-   2
-  ],
-  "de.greeting_afternoon": [
-   0,
-   2,
-   5
-  ],
-  "de.greeting_evening": [
-   0,
-   1,
-   2
-  ],
-  "de.greeting_morning": [
-   0,
-   1,
-   4
-  ],
-  "de.groceries": [
-   1,
-   3,
-   4,
-   5,
-   7,
-   11
-  ],
-  "de.hello": [
-   1,
-   3,
-   4
-  ],
-  "de.late_night": [
-   3,
-   4,
-   5
-  ],
-  "de.many": [
-   0,
-   4,
-   5
-  ],
-  "de.stats_empty": [
-   0
-  ],
-  "de.stats_first": [
-   0,
-   1
-  ],
-  "de.stats_spendy": [
-   2
-  ],
-  "de.stats_steady": [
-   0,
-   1,
-   2
-  ],
-  "de.stats_thrifty": [
-   0,
-   1,
-   2
-  ],
-  "de.tobacco": [
-   1
-  ],
-  "de.treats": [
-   2,
-   4
-  ],
-  "early_morning": [
-   0,
-   2
-  ],
-  "eating_out": [
-   3,
-   4
-  ],
-  "empty": [
-   0
-  ],
-  "es.added": [
-   0,
-   1,
-   2,
-   4,
-   6,
-   7,
-   8
-  ],
-  "es.again": [
-   2,
-   3
-  ],
-  "es.alcohol": [
-   0,
-   4
-  ],
-  "es.answer": [
-   1,
-   2,
-   4
-  ],
-  "es.answer_alcohol": [
-   0,
-   1
-  ],
-  "es.answer_big": [
-   1,
-   3
-  ],
-  "es.answer_eating_out": [
-   3
-  ],
-  "es.answer_none": [
-   2
-  ],
-  "es.answer_small": [
-   3
-  ],
-  "es.answer_spendy": [
-   1
-  ],
-  "es.answer_thrifty": [
-   1,
-   2
-  ],
-  "es.bar": [
-   3
-  ],
-  "es.bar_again": [
-   3
-  ],
-  "es.big": [
-   2,
-   3
-  ],
-  "es.big_shop": [
-   1,
-   3
-  ],
-  "es.bills": [
-   0,
-   1,
-   2,
-   4
-  ],
-  "es.cat_beauty": [
-   0,
-   1
-  ],
-  "es.cat_clothes": [
-   1
-  ],
-  "es.cat_entertainment": [
-   0
-  ],
-  "es.cat_health": [
-   0,
-   1
-  ],
-  "es.cat_household": [
-   0
-  ],
-  "es.cat_recreation": [
-   0
-  ],
-  "es.cat_subscriptions": [
-   1
-  ],
-  "es.cat_transport": [
-   1
-  ],
-  "es.confused": [
-   1,
-   3
-  ],
-  "es.early_morning": [
-   0,
-   2
-  ],
-  "es.eating_out": [
-   3,
-   4
-  ],
-  "es.empty": [
-   0
-  ],
-  "es.first_of_month": [
-   1,
-   2
-  ],
-  "es.greeting_afternoon": [
-   0,
-   2,
-   5
-  ],
-  "es.greeting_evening": [
-   0,
-   1,
-   2
-  ],
-  "es.greeting_morning": [
-   0,
-   1,
-   4
-  ],
-  "es.groceries": [
-   1,
-   3,
-   4,
-   5,
-   7,
-   11
-  ],
-  "es.hello": [
-   1,
-   3,
-   4
-  ],
-  "es.late_night": [
-   3,
-   4,
-   5
-  ],
-  "es.many": [
-   0,
-   4
-  ],
-  "es.stats_empty": [
-   0
-  ],
-  "es.stats_first": [
-   0,
-   1
-  ],
-  "es.stats_spendy": [
-   2
-  ],
-  "es.stats_steady": [
-   0,
-   1,
-   2
-  ],
-  "es.stats_thrifty": [
-   0,
-   1,
-   2
-  ],
-  "es.tobacco": [
-   1
-  ],
-  "es.treats": [
-   2,
-   4
-  ],
-  "first_of_month": [
-   1,
-   2,
-   3,
-   5,
-   6
-  ],
-  "fr.added": [
-   0,
-   1,
-   2,
-   4,
-   6,
-   7,
-   8
-  ],
-  "fr.again": [
-   2,
-   3
-  ],
-  "fr.alcohol": [
-   0,
-   4
-  ],
-  "fr.answer": [
-   1,
-   2,
-   4
-  ],
-  "fr.answer_alcohol": [
-   0,
-   1
-  ],
-  "fr.answer_big": [
-   1,
-   3
-  ],
-  "fr.answer_eating_out": [
-   3
-  ],
-  "fr.answer_none": [
-   2
-  ],
-  "fr.answer_small": [
-   1
-  ],
-  "fr.answer_spendy": [
-   1
-  ],
-  "fr.answer_thrifty": [
-   1,
-   2
-  ],
-  "fr.bar": [
-   3
-  ],
-  "fr.bar_again": [
-   3
-  ],
-  "fr.big": [
-   2,
-   3
-  ],
-  "fr.big_shop": [
-   1,
-   3
-  ],
-  "fr.bills": [
-   0,
-   1,
-   2,
-   4
-  ],
-  "fr.confused": [
-   1,
-   3
-  ],
-  "fr.empty": [
-   0
-  ],
-  "fr.first_of_month": [
-   1,
-   2
-  ],
-  "fr.greeting_afternoon": [
-   0,
-   2,
-   5
-  ],
-  "fr.greeting_evening": [
-   0,
-   1,
-   2
-  ],
-  "fr.greeting_morning": [
-   0,
-   1,
-   4
-  ],
-  "fr.groceries": [
-   1,
-   3,
-   4,
-   5
-  ],
-  "fr.hello": [
-   1,
-   3,
-   4
-  ],
-  "fr.late_night": [
-   3
-  ],
-  "fr.stats_empty": [
-   0
-  ],
-  "fr.stats_first": [
-   0,
-   1
-  ],
-  "fr.stats_spendy": [
-   2
-  ],
-  "fr.stats_steady": [
-   0,
-   1,
-   2
-  ],
-  "fr.stats_thrifty": [
-   0,
-   1,
-   2
-  ],
-  "fr.tobacco": [
-   1
-  ],
-  "fr.treats": [
-   2,
-   4
-  ],
-  "greeting_afternoon": [
-   0,
-   2,
-   7,
-   9
-  ],
-  "greeting_evening": [
-   0,
-   2,
-   6,
-   9
-  ],
-  "greeting_morning": [
-   0,
-   1,
-   8,
-   10
-  ],
-  "groceries": [
-   1,
-   3,
-   4,
-   7,
-   9,
-   12,
-   16
-  ],
-  "hello": [
-   1,
-   3,
-   4,
-   5,
-   6
-  ],
-  "late_night": [
-   4,
-   6,
-   7,
-   8
-  ],
-  "many": [
-   0,
-   4,
-   6,
-   7
-  ],
-  "stats_empty": [
-   0,
-   2
-  ],
-  "stats_first": [
-   0,
-   1,
-   2
-  ],
-  "stats_spendy": [
-   2,
-   4
-  ],
-  "stats_steady": [
-   0,
-   1,
-   2,
-   3
-  ],
-  "stats_thrifty": [
-   0,
-   1,
-   2,
-   3,
-   4
-  ],
-  "tobacco": [
-   6
-  ],
-  "tr.again": [
-   2,
-   3
-  ],
-  "tr.answer": [
-   1,
-   2,
-   4
-  ],
-  "tr.answer_alcohol": [
-   0,
-   1
-  ],
-  "tr.answer_big": [
-   1,
-   3
-  ],
-  "tr.answer_eating_out": [
-   3
-  ],
-  "tr.answer_none": [
-   2
-  ],
-  "tr.answer_small": [
-   1
-  ],
-  "tr.answer_spendy": [
-   1
-  ],
-  "tr.answer_thrifty": [
-   1,
-   2
-  ],
-  "tr.bar_again": [
-   3
-  ],
-  "tr.big": [
-   2,
-   3
-  ],
-  "tr.big_shop": [
-   1,
-   3
-  ],
-  "tr.bills": [
-   0,
-   1,
-   2,
-   4
-  ],
-  "tr.confused": [
-   1,
-   3
-  ],
-  "tr.empty": [
-   0
-  ],
-  "tr.first_of_month": [
-   1,
-   2
-  ],
-  "tr.greeting_afternoon": [
-   0,
-   2,
-   5
-  ],
-  "tr.greeting_evening": [
-   0,
-   1,
-   2
-  ],
-  "tr.greeting_morning": [
-   0,
-   1,
-   4
-  ],
-  "tr.groceries": [
-   1,
-   3,
-   4,
-   5
-  ],
-  "tr.hello": [
-   1,
-   3,
-   4
-  ],
-  "tr.late_night": [
-   3
-  ],
-  "tr.stats_empty": [
-   0
-  ],
-  "tr.stats_first": [
-   0,
-   1
-  ],
-  "tr.stats_spendy": [
-   2
-  ],
-  "tr.stats_steady": [
-   0,
-   1,
-   2
-  ],
-  "tr.stats_thrifty": [
-   0,
-   1,
-   2
-  ],
-  "tr.tobacco": [
-   1
-  ],
-  "tr.treats": [
-   2,
-   4
-  ],
-  "treats": [
-   2,
-   6,
-   7,
-   8,
-   9
-  ],
-  "uk.added": [
-   0,
-   1,
-   2,
-   4,
-   6,
-   7,
-   8
-  ],
-  "uk.again": [
-   2,
-   3
-  ],
-  "uk.alcohol": [
-   0,
-   4
-  ],
-  "uk.answer": [
-   1,
-   2,
-   4
-  ],
-  "uk.answer_alcohol": [
-   0,
-   1
-  ],
-  "uk.answer_big": [
-   1,
-   3
-  ],
-  "uk.answer_eating_out": [
-   3
-  ],
-  "uk.answer_none": [
-   2
-  ],
-  "uk.answer_small": [
-   3
-  ],
-  "uk.answer_spendy": [
-   1
-  ],
-  "uk.answer_thrifty": [
-   1,
-   2
-  ],
-  "uk.bar": [
-   3
-  ],
-  "uk.bar_again": [
-   3
-  ],
-  "uk.big": [
-   2,
-   3
-  ],
-  "uk.big_shop": [
-   1,
-   3
-  ],
-  "uk.bills": [
-   0,
-   1,
-   2,
-   4
-  ],
-  "uk.cat_beauty": [
-   0,
-   1
-  ],
-  "uk.cat_clothes": [
-   1
-  ],
-  "uk.cat_entertainment": [
-   0
-  ],
-  "uk.cat_health": [
-   0,
-   1
-  ],
-  "uk.cat_household": [
-   0
-  ],
-  "uk.cat_recreation": [
-   0
-  ],
-  "uk.cat_subscriptions": [
-   1
-  ],
-  "uk.cat_transport": [
-   1
-  ],
-  "uk.confused": [
-   1,
-   3
-  ],
-  "uk.early_morning": [
-   0,
-   2
-  ],
-  "uk.eating_out": [
-   3,
-   4
-  ],
-  "uk.empty": [
-   0
-  ],
-  "uk.first_of_month": [
-   1,
-   2
-  ],
-  "uk.greeting_afternoon": [
-   0,
-   2,
-   6
-  ],
-  "uk.greeting_evening": [
-   0,
-   1,
-   2
-  ],
-  "uk.greeting_morning": [
-   0,
-   1,
-   4
-  ],
-  "uk.groceries": [
-   1,
-   3,
-   4,
-   6,
-   8,
-   12
-  ],
-  "uk.hello": [
-   1,
-   3,
-   4
-  ],
-  "uk.late_night": [
-   3,
-   4,
-   5
-  ],
-  "uk.many": [
-   0,
-   4,
-   5
-  ],
-  "uk.stats_empty": [
-   0
-  ],
-  "uk.stats_first": [
-   0,
-   1
-  ],
-  "uk.stats_spendy": [
-   2
-  ],
-  "uk.stats_steady": [
-   0,
-   1,
-   2
-  ],
-  "uk.stats_thrifty": [
-   0,
-   1,
-   2
-  ],
-  "uk.tobacco": [
-   1
-  ],
-  "uk.treats": [
-   2,
-   4
   ]
  },
  "languages": {
@@ -1803,6 +1144,10 @@
    "{name}. المصاريف المملّة هي الأشجع، {sir}.",
    "دُفعت الفواتير، {sir}. الأنوار باقية، ورأيي الطيب فيك كذلك."
   ],
+  "ar.book_new": [
+   "دفتر جديد: «{name}»، {sir}. صفحات نظيفة وآمال كبيرة.",
+   "«{name}» جاهز، {sir}. جلّدته بيدي."
+  ],
   "ar.book_opened": [
    "دفتر «{name}»، {sir}. حبر جديد وصفحات نظيفة.",
    "فُتح «{name}». كل قرش في درجه المناسب.",
@@ -1898,12 +1243,25 @@
    "{count} بنود، {sir}. تكاد تكون رحلة استكشافية.",
    "موكب كامل، {sir}: {names}. سُجّل كل بند حسب ترتيب ظهوره."
   ],
+  "ar.moved": [
+   "نُقل إلى «{name}»، {sir}. كل قيد في دفتره.",
+   "صار الآن في «{name}»، {sir}. الدفاتر مرتّبة."
+  ],
   "ar.neutral": [
    "{name}: تم التسجيل.",
    "تم تسجيل: {name}."
   ],
   "ar.neutral_many": [
    "عدد البنود المسجلة: {count}. {names}."
+  ],
+  "ar.online_again": [
+   "{name} مجددًا، {sir}. سُجّل.",
+   "طلب آخر من {name}، {sir}. الدفتر يواكب."
+  ],
+  "ar.online_shop": [
+   "طلب من {name}، {sir}. سُجّل قبل وصول الطرد.",
+   "{name}، {sir}. تسوّق من الأريكة، ومسجّل مع ذلك.",
+   "من {name}، {sir}. لا يهم الدفتر كيف وصل."
   ],
   "ar.profile_card": [
    "في الدفتر {count} قيدًا، {sir}، ولم يضِع منها شيء.",
@@ -2083,6 +1441,10 @@
    "{name}, {sir}. The grown-up part of the month, handled with grace.",
    "Paid and filed, {sir}. The utilities may now sleep soundly."
   ],
+  "book_new": [
+   "A new book, {name}, {sir}. Clean pages, high hopes.",
+   "{name} is ready, {sir}. I have bound it myself."
+  ],
   "book_opened": [
    "The {name} book, {sir}. Fresh ink, clean pages.",
    "{name} it is. I have changed my spectacles accordingly.",
@@ -2249,6 +1611,10 @@
    "{name}, {sir}. Der erwachsene Teil des Monats, mit Würde erledigt.",
    "Bezahlt und abgeheftet, {sir}. Die Stadtwerke können ruhig schlafen."
   ],
+  "de.book_new": [
+   "Ein neues Buch: „{name}“, {sir}. Saubere Seiten, große Hoffnungen.",
+   "„{name}“ ist bereit, {sir}. Eigenhändig gebunden."
+  ],
   "de.book_opened": [
    "Das Buch „{name}“, {sir}. Frische Tinte, saubere Seiten.",
    "„{name}“ ist offen. Jeder Cent in seine eigene Schublade.",
@@ -2406,6 +1772,10 @@
    "Eine ganze Prozession, {sir}: {names}. Alle in der Reihenfolge ihres Auftritts verbucht.",
    "{count} Zeilen. Die Feder hatte heute ihre Morgengymnastik, {sir}."
   ],
+  "de.moved": [
+   "Nach „{name}“ verschoben, {sir}. Jeder Eintrag im richtigen Buch.",
+   "Jetzt in „{name}“, {sir}. Die Bücher sind in Ordnung."
+  ],
   "de.neutral": [
    "{name}: eingetragen.",
    "Eingetragen: {name}."
@@ -2413,6 +1783,15 @@
   "de.neutral_many": [
    "{count} Einträge gespeichert: {names}.",
    "Eingetragen: {names}. Insgesamt {count}."
+  ],
+  "de.online_again": [
+   "Wieder {name}, {sir}. Verbucht.",
+   "Noch eine Bestellung bei {name}, {sir}. Das Kassenbuch hält mit."
+  ],
+  "de.online_shop": [
+   "Eine Bestellung bei {name}, {sir}. Verbucht, bevor das Paket ankommt.",
+   "{name}, {sir}. Vom Sofa aus eingekauft, trotzdem verbucht.",
+   "Von {name}, {sir}. Dem Kassenbuch ist egal, wie geliefert wird."
   ],
   "de.profile_card": [
    "{count} Einträge im Buch, {sir}, und kein einziger verlegt.",
@@ -2685,6 +2064,10 @@
    "{name}, {sir}. La parte adulta del mes, resuelta con dignidad.",
    "Pagado y archivado, {sir}. Las compañías de luz y agua ya pueden dormir tranquilas."
   ],
+  "es.book_new": [
+   "Un libro nuevo: «{name}», {sir}. Páginas limpias, grandes esperanzas.",
+   "«{name}» está listo, {sir}. Encuadernado por mí mismo."
+  ],
   "es.book_opened": [
    "El libro «{name}», {sir}. Tinta fresca, páginas limpias.",
    "Abro «{name}». Cada céntimo en su cajón.",
@@ -2841,6 +2224,10 @@
    "{count} artículos, {sir}. Casi podríamos llamarlo una expedición.",
    "Toda una procesión, {sir}: {names}. Apuntados por orden de aparición."
   ],
+  "es.moved": [
+   "Movido a «{name}», {sir}. Cada apunte en su libro.",
+   "Ahora está en «{name}», {sir}. Los libros, en orden."
+  ],
   "es.neutral": [
    "{name}: apuntado.",
    "Apuntado: {name}."
@@ -2848,6 +2235,15 @@
   "es.neutral_many": [
    "{count} apuntes guardados: {names}.",
    "Apuntado: {names}. En total, {count}."
+  ],
+  "es.online_again": [
+   "{name} otra vez, {sir}. Apuntado.",
+   "Otro pedido de {name}, {sir}. El libro sigue el ritmo."
+  ],
+  "es.online_shop": [
+   "Un pedido de {name}, {sir}. Apuntado antes de que llegue el paquete.",
+   "{name}, {sir}. Compras desde el sofá, apuntadas igualmente.",
+   "De {name}, {sir}. Al libro le da igual cómo llegó."
   ],
   "es.profile_card": [
    "{count} anotaciones en el libro, {sir}, y ni una extraviada.",
@@ -3092,6 +2488,10 @@
    "{name}. Les dépenses ennuyeuses sont les plus courageuses, {sir}.",
    "Factures réglées, {sir}. La lumière reste allumée, et ma bonne opinion de vous aussi."
   ],
+  "fr.book_new": [
+   "Un nouveau carnet : « {name} », {sir}. Pages blanches, grands espoirs.",
+   "« {name} » est prêt, {sir}. Relié de mes propres mains."
+  ],
   "fr.book_opened": [
    "Le carnet « {name} », {sir}. Encre fraîche, pages propres.",
    "J'ouvre « {name} ». Chaque centime dans son tiroir.",
@@ -3187,12 +2587,25 @@
    "{count} articles, {sir}. On pourrait presque parler d'expédition.",
    "Tout un cortège, {sir} : {names}. Noté par ordre d'apparition."
   ],
+  "fr.moved": [
+   "Déplacé dans « {name} », {sir}. Chaque entrée dans son carnet.",
+   "C'est désormais dans « {name} », {sir}. Les carnets sont en ordre."
+  ],
   "fr.neutral": [
    "{name} : enregistré.",
    "Enregistré : {name}."
   ],
   "fr.neutral_many": [
    "{count} entrées enregistrées : {names}."
+  ],
+  "fr.online_again": [
+   "Encore {name}, {sir}. Noté.",
+   "Une autre commande chez {name}, {sir}. Le carnet suit le rythme."
+  ],
+  "fr.online_shop": [
+   "Une commande chez {name}, {sir}. Notée avant l'arrivée du colis.",
+   "{name}, {sir}. Des achats depuis le canapé, notés quand même.",
+   "De chez {name}, {sir}. Le carnet se moque bien du mode de livraison."
   ],
   "fr.profile_card": [
    "{count} entrées au registre, {sir}, et pas une d'égarée.",
@@ -3415,6 +2828,10 @@
    "{count} lines, {sir}. I have given each one the attention it deserves, and a few the attention it doesn't.",
    "{names}, et cetera. Filed with the efficiency of a well-oiled butler, {sir}."
   ],
+  "moved": [
+   "Moved to {name}, {sir}. Every entry in its rightful book.",
+   "Now in {name}, {sir}. The books are in order."
+  ],
   "neutral": [
    "{name}: filed.",
    "Filed: {name}.",
@@ -3423,6 +2840,15 @@
   "neutral_many": [
    "{count} entries filed: {names}.",
    "Filed: {names}. {count} in all."
+  ],
+  "online_again": [
+   "{name} again, {sir}. Filed.",
+   "Another order from {name}, {sir}. The ledger keeps up."
+  ],
+  "online_shop": [
+   "An order from {name}, {sir}. Filed before the parcel arrives.",
+   "{name}, {sir}. Shopping from the sofa, recorded all the same.",
+   "From {name}, {sir}. The ledger does not mind how it was delivered."
   ],
   "profile_card": [
    "{count} entries in the ledger, {sir}, and not one of them mislaid.",
@@ -3657,6 +3083,10 @@
    "{name}. Sıkıcı masraflar en cesur olanlardır, {sir}.",
    "Faturalar ödendi, {sir}. Işıklar yanmaya devam ediyor, sizin hakkınızdaki iyi düşüncelerim de."
   ],
+  "tr.book_new": [
+   "Yeni bir defter: “{name}”, {sir}. Temiz sayfalar, büyük umutlar.",
+   "“{name}” hazır, {sir}. Kendi ellerimle ciltledim."
+  ],
   "tr.book_opened": [
    "“{name}” defteri, {sir}. Taze mürekkep, temiz sayfalar.",
    "“{name}” açıldı. Her kuruş kendi çekmecesine.",
@@ -3752,12 +3182,25 @@
    "{count} kalem, {sir}. Neredeyse bir keşif seferi diyebiliriz.",
    "Koca bir kafile, {sir}: {names}. Hepsi geliş sırasına göre kaydedildi."
   ],
+  "tr.moved": [
+   "“{name}” defterine taşındı, {sir}. Her kayıt kendi defterinde.",
+   "Artık “{name}” defterinde, {sir}. Defterler düzenli."
+  ],
   "tr.neutral": [
    "{name}: kaydedildi.",
    "Kaydedildi: {name}."
   ],
   "tr.neutral_many": [
    "{count} kayıt eklendi: {names}."
+  ],
+  "tr.online_again": [
+   "Yine {name}, {sir}. Kaydedildi.",
+   "Bir {name} siparişi daha, {sir}. Defter yetişiyor."
+  ],
+  "tr.online_shop": [
+   "Bir {name} siparişi, {sir}. Paket gelmeden kaydedildi.",
+   "{name}, {sir}. Kanepeden alışveriş, yine de kaydedildi.",
+   "{name} alışverişi, {sir}. Deftere nasıl teslim edildiği fark etmez."
   ],
   "tr.profile_card": [
    "Defterde {count} kayıt var, {sir}, hiçbiri kaybolmadı.",
@@ -4007,6 +3450,10 @@
    "{name}, {sir}. Доросла частина місяця, виконана з гідністю.",
    "Сплачено й записано, {sir}. Комунальники можуть спати спокійно."
   ],
+  "uk.book_new": [
+   "Нова книга «{name}», {sir}. Чисті сторінки, великі надії.",
+   "«{name}» готова, {sir}. Сам переплітав."
+  ],
   "uk.book_opened": [
    "Книга «{name}», {sir}. Свіже чорнило, чисті сторінки.",
    "Відкриваю «{name}». Кожна копійка — у свою шухляду.",
@@ -4167,6 +3614,10 @@
    "Ціла процесія, {sir}: {names}. Усі записані в порядку появи.",
    "{count} записів. Перо сьогодні добре розім'ялося, {sir}."
   ],
+  "uk.moved": [
+   "Перенесено до «{name}», {sir}. Кожен запис — у свою книгу.",
+   "Тепер це в «{name}», {sir}. У книгах порядок."
+  ],
   "uk.neutral": [
    "{name}: записано.",
    "Записано: {name}."
@@ -4174,6 +3625,15 @@
   "uk.neutral_many": [
    "Додано записів: {count}. {names}.",
    "Записано: {names}. Усього {count}."
+  ],
+  "uk.online_again": [
+   "Знову {name}, {sir}. Записано.",
+   "Ще одне замовлення з {name}, {sir}. Книга встигає."
+  ],
+  "uk.online_shop": [
+   "Замовлення з {name}, {sir}. Записано ще до приїзду посилки.",
+   "{name}, {sir}. Покупки з дивана — записано так само.",
+   "З {name}, {sir}. Книзі байдуже, як це доставили."
   ],
   "uk.profile_card": [
    "{count} записів у книзі, {sir}, і жоден не загубився.",

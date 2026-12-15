@@ -1408,6 +1408,70 @@
    "billet d'avion"
   ]
  },
+ "onlineShops": {
+  "ABOUT YOU": [
+   "about you",
+   "aboutyou"
+  ],
+  "ASOS": [
+   "asos"
+  ],
+  "AliExpress": [
+   "aliexpress"
+  ],
+  "Allegro": [
+   "allegro"
+  ],
+  "Amazon": [
+   "amazon",
+   "amzn"
+  ],
+  "Etsy": [
+   "etsy"
+  ],
+  "MAKEUP": [
+   "makeup.com.ua"
+  ],
+  "Miravia": [
+   "miravia"
+  ],
+  "OLX": [
+   "olx"
+  ],
+  "OTTO": [
+   "otto.de",
+   "otto versand"
+  ],
+  "PcComponentes": [
+   "pccomponentes"
+  ],
+  "Prom.ua": [
+   "prom.ua",
+   "пром.юа"
+  ],
+  "Rozetka": [
+   "rozetka",
+   "розетка"
+  ],
+  "SHEIN": [
+   "shein"
+  ],
+  "Temu": [
+   "temu"
+  ],
+  "Vinted": [
+   "vinted"
+  ],
+  "Wallapop": [
+   "wallapop"
+  ],
+  "Zalando": [
+   "zalando"
+  ],
+  "eBay": [
+   "ebay"
+  ]
+ },
  "placeWords": {
   "eating_out": [
    "coffee",
