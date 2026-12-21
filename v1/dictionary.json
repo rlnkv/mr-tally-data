@@ -168,7 +168,10 @@
    "coiffeur",
    "barbier",
    "manucure",
-   "cosmétiques"
+   "cosmétiques",
+   "parfumerie",
+   "maquillage",
+   "esthéticienne"
   ],
   "clothes": [
    "shirt",
@@ -223,7 +226,10 @@
    "جاكيت",
    "جوارب",
    "حذاء",
-   "فستان"
+   "فستان",
+   "vêtements",
+   "vêtement",
+   "manteau"
   ],
   "commitments": [
    "=rent",
@@ -321,7 +327,12 @@
    "=prêt",
    "crèche",
    "frais de scolarité",
-   "impôts"
+   "impôts",
+   "mutuelle",
+   "forfait",
+   "=gaz",
+   "charges",
+   "facture"
   ],
   "entertainment": [
    "cinema",
@@ -378,7 +389,10 @@
    "parque de atracciones",
    "musée",
    "exposition",
-   "parc d'attractions"
+   "parc d'attractions",
+   "=livre",
+   "=livres",
+   "spectacle"
   ],
   "food": [
    "käse",
@@ -776,7 +790,19 @@
    "lentilles",
    "thon",
    "яйце",
-   "гарбуз"
+   "гарбуз",
+   "courses",
+   "boulangerie",
+   "boucherie",
+   "poissonnerie",
+   "fromagerie",
+   "traiteur",
+   "primeur",
+   "croissant",
+   "épicerie",
+   "=marché",
+   "hypermarché",
+   "supérette"
   ],
   "gifts": [
    "gift",
@@ -904,7 +930,10 @@
    "kinésithérapeute",
    "lunettes",
    "opticien",
-   "prise de sang"
+   "prise de sang",
+   "ordonnance",
+   "médicaments",
+   "infirmier"
   ],
   "household": [
    "liquide vaisselle",
@@ -1052,7 +1081,10 @@
    "pressing",
    "plombier",
    "électricien",
-   "ménage"
+   "ménage",
+   "droguerie",
+   "bricolage",
+   "quincaillerie"
   ],
   "other": [
    "скарбничк",
@@ -1117,7 +1149,9 @@
    "hostal",
    "salle de sport",
    "piscine",
-   "hôtel"
+   "hôtel",
+   "loisirs",
+   "=sport"
   ],
   "snacks": [
    "frutos secos",
@@ -1405,7 +1439,14 @@
    "stationnement",
    "péage",
    "lavage auto",
-   "billet d'avion"
+   "billet d'avion",
+   "=billet",
+   "billet de train",
+   "=ratp",
+   "=sp95",
+   "=sp98",
+   "ticket t+",
+   "autoroute"
   ]
  },
  "onlineShops": {
@@ -1522,7 +1563,14 @@
    "déjeuner",
    "dîner",
    "brasserie",
-   "resto"
+   "resto",
+   "bistrot",
+   "cantine",
+   "apéro",
+   "crêperie",
+   "pizzeria",
+   "=mcdo",
+   "restau"
   ],
   "groceries": [
    "продукти",
@@ -1546,7 +1594,14 @@
    "mercado",
    "courses",
    "supermarché",
-   "épicerie"
+   "épicerie",
+   "boulangerie",
+   "boucherie",
+   "primeur",
+   "hypermarché",
+   "supérette",
+   "=marché",
+   "fromagerie"
   ]
  },
  "places": [
@@ -1637,6 +1692,9 @@
   "barilla penne rig": {
    "category": "food"
   },
+  "basmati reis": {
+   "category": "food"
+  },
   "bastel zubehor": {
    "category": "household"
   },
@@ -1682,6 +1740,9 @@
   "bio e baconwür": {
    "category": "food"
   },
+  "bio e fier ha dha g&g tratben drunchirs": {
+   "category": "food"
+  },
   "bio e hummus": {
    "category": "food"
   },
@@ -1692,6 +1753,9 @@
    "category": "food"
   },
   "bio äpfel pink": {
+   "category": "food"
+  },
+  "bio-eier 0kt 10er": {
    "category": "food"
   },
   "bio-eier okt 10er": {
@@ -1719,6 +1783,9 @@
    ]
   },
   "blumerkohl st": {
+   "category": "food"
+  },
+  "blätterteig": {
    "category": "food"
   },
   "bo-kaiserbroetchen 1st": {
@@ -1760,6 +1827,9 @@
   "butterkäse": {
    "category": "food"
   },
+  "butterkäse [ogt]": {
+   "category": "food"
+  },
   "bvg": {
    "category": "transport"
   },
@@ -1784,6 +1854,10 @@
   "cafe": {
    "category": "food",
    "place": "eating_out"
+  },
+  "caffee": {
+   "category": "food",
+   "place": "groceries"
   },
   "champignon": {
    "category": "food"
@@ -1900,6 +1974,9 @@
   "edeka fromm": {
    "category": "food"
   },
+  "eetangsnack knusprig original tao kae noieirdr": {
+   "category": "snacks"
+  },
   "ehr alm wentg süss": {
    "category": "food"
   },
@@ -1926,6 +2003,9 @@
   },
   "eier bodenhaltung": {
    "category": "food"
+  },
+  "eigenant": {
+   "category": "other"
   },
   "eisbergsalat": {
    "category": "food",
@@ -2083,6 +2163,9 @@
   "glanzbrot": {
    "category": "food"
   },
+  "gratinkäse ger light": {
+   "category": "food"
+  },
   "griltrippe v s": {
    "category": "food",
    "tags": [
@@ -2102,6 +2185,9 @@
    "category": "recreation"
   },
   "h-kochsahne 12%": {
+   "category": "food"
+  },
+  "h-milch 3 5%": {
    "category": "food"
   },
   "ha sammy sandwich": {
@@ -2216,10 +2302,25 @@
   "instant reisnudeln tom yum cre": {
    "category": "food"
   },
+  "instant reisnudeln tom yum cre amy55gmama1995(9*6)": {
+   "category": "food"
+  },
   "instant reisnudeln tom yum cre amy55maa5080": {
    "category": "food"
   },
+  "instant-reisnudein gedünstes ri naffeisch55gmama 450 pefp90r": {
+   "category": "food"
+  },
   "instant-reisnudein gedünstes ri ndfleisch \"mama\" t4t4 5*$)": {
+   "category": "food"
+  },
+  "instant-reisnudein gedünstes ri ndfleisch55gmamam": {
+   "category": "food"
+  },
+  "instant-reisnudein huhn mama": {
+   "category": "food"
+  },
+  "instant-reisnudein hutin mama": {
    "category": "food"
   },
   "instant-reisnudeln gedünstes ri ncfleisch \"mama\" 44t9 5 18* 6)": {
@@ -2348,6 +2449,10 @@
   "king prawns": {
    "category": "food"
   },
+  "kita": {
+   "category": "commitments",
+   "place": "other"
+  },
   "kiwi": {
    "category": "food",
    "tags": [
@@ -2429,6 +2534,10 @@
   },
   "kpur h minutensch": {
    "category": "food"
+  },
+  "kr thyroxin 125": {
+   "category": "health",
+   "place": "other"
   },
   "kuerbis hokkaido x": {
    "category": "food"
@@ -2551,6 +2660,9 @@
   "nk mat kimchi jongga f": {
    "category": "food"
   },
+  "nk mat kimchi vegan in dose 30 og jonggasfe*e*ioor": {
+   "category": "food"
+  },
   "novantaceppi": {
    "category": "snacks"
   },
@@ -2567,6 +2679,12 @@
    ]
   },
   "oetk oferfrische": {
+   "category": "food",
+   "tags": [
+    "frozen"
+   ]
+  },
+  "oetker ristorante detker bistorante": {
    "category": "food",
    "tags": [
     "frozen"
@@ -2637,6 +2755,9 @@
    ]
   },
   "pökelbraten": {
+   "category": "food"
+  },
+  "qs putenhackfl gew": {
    "category": "food"
   },
   "restaurant": {
@@ -2895,11 +3016,17 @@
   "zeus griec 01iv oe": {
    "category": "food"
   },
+  "zimtschnecke": {
+   "category": "sweets"
+  },
   "zitronen": {
    "category": "food"
   },
   "zuckers milschshoko": {
    "category": "food"
+  },
+  "zuz (*)": {
+   "category": "other"
   },
   "zwiebeln rot": {
    "category": "food",
@@ -2938,6 +3065,9 @@
   },
   "продукти": {
    "category": "food"
+  },
+  "підарунки": {
+   "category": "gifts"
   },
   "радіо телебачення": {
    "category": "commitments"

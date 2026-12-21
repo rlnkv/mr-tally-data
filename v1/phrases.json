@@ -1453,6 +1453,11 @@
    "Ah, {name}. A different book, the same diligence.",
    "{name} is open. Do carry on, {sir}."
   ],
+  "camera_hint": [
+   "Lay the receipt flat, {sir}, and keep it in the light.",
+   "Flat and well lit, {sir}, if you please. The whole receipt in the frame.",
+   "Smooth the receipt out and find some light, {sir}. I read best without wrinkles."
+  ],
   "cat_beauty": [
    "{name}, {sir}. Looking after oneself is never a frivolous entry.",
    "Filed, {sir}. Elegance, I find, is always money well spent."
@@ -1620,6 +1625,11 @@
    "„{name}“ ist offen. Jeder Cent in seine eigene Schublade.",
    "„{name}“, {sir}. Ich halte es streng getrennt von den anderen.",
    "Anderes Buch, gleiche Sorgfalt. „{name}“ steht bereit."
+  ],
+  "de.camera_hint": [
+   "Legen Sie den Bon flach hin, {sir}, und halten Sie ihn ins Licht.",
+   "Flach und gut beleuchtet, {sir}, bitte. Der ganze Bon ins Bild.",
+   "Den Bon glatt streichen und ins Licht, {sir}. Ohne Knitter lese ich am besten."
   ],
   "de.cat_beauty": [
    "{name}, {sir}. Sich um sich selbst zu kümmern, ist nie ein leichtfertiger Eintrag.",
@@ -1825,6 +1835,11 @@
    "Einen Moment, {sir}. Ich justiere mein Monokel.",
    "Ich lese, {sir}. Das Kleingedruckte ist sehr klein.",
    "Ich prüfe den Bon, {sir}. Er gibt sich bemerkenswert verschlossen."
+  ],
+  "de.receipt_reading_many": [
+   "Ich lese {count} Bons, {sir}. Einen nach dem anderen, wie es sich gehört.",
+   "{count} Bons, {sir}. Ich nehme sie der Reihe nach, wie am Postschalter.",
+   "Ein kleiner Stapel von {count} Bons, {sir}. Monokel poliert, ich lese."
   ],
   "de.receipt_total_only": [
    "Nur die Summe war lesbar, {sir}: {amount}, verbucht als „{name}“. Die Einzelheiten bleiben ein Geheimnis.",
@@ -2074,6 +2089,11 @@
    "«{name}», {sir}. Lo mantendré bien separado de los demás.",
    "Otro libro, el mismo esmero. «{name}» está listo."
   ],
+  "es.camera_hint": [
+   "Ponga el tique plano, {sir}, y a buena luz.",
+   "Plano y con luz, {sir}, por favor. El tique entero en la imagen.",
+   "Alise el tique y busque algo de luz, {sir}. Sin arrugas leo mucho mejor."
+  ],
   "es.cat_beauty": [
    "{name}, {sir}. Cuidarse nunca es un gasto frívolo.",
    "Anotado, {sir}. La elegancia, a mi juicio, siempre es dinero bien invertido."
@@ -2278,6 +2298,11 @@
    "Leyendo, {sir}. La letra pequeña es muy pequeña.",
    "Examinando el tique, {sir}. Es bastante reservado."
   ],
+  "es.receipt_reading_many": [
+   "Leyendo {count} tiques, {sir}. Uno tras otro, como es debido.",
+   "{count} tiques, {sir}. Los tomo por orden, como en la cola de correos.",
+   "Un pequeño montón de {count} tiques, {sir}. Monóculo pulido, leyendo."
+  ],
   "es.receipt_total_only": [
    "Solo se leía el total, {sir}: {amount}, apuntado como «{name}». Los detalles siguen siendo un misterio.",
    "Solo he podido leer la última línea, {sir}: {amount}, apuntado como «{name}»."
@@ -2387,7 +2412,7 @@
    "{name}, noté, {sir}. Proprement, et sans le moindre jugement.",
    "Inscrit à l'encre, {sir}. {name} fait désormais partie de l'histoire familiale.",
    "Très bien, {sir}. {name} est entré au registre avec tous les honneurs.",
-   "{name}. Noté, et je n'ai levé qu'un sourcil, {sir}.",
+   "{name}. Noté, séché au buvard et classé sans commentaire, {sir}.",
    "Noté, {sir}. Le registre accueille {name} avec son élégance habituelle.",
    "{name}, enregistré. La postérité vous remerciera, {sir}. Ou du moins le fisc.",
    "{name}. Un bel ajout à la collection, {sir}.",
@@ -2406,7 +2431,9 @@
    "{name}. Je le classe dans « vie sociale », {sir}, là où il a sa place.",
    "{name}, {sir}. Pour les invités, naturellement. Des invités très assoiffés.",
    "Noté, {sir}. Le registre lève son verre et baisse la voix.",
-   "{name}, {sir}. Santé. Je le dis strictement en tant que comptable."
+   "{name}, {sir}. Santé. Je le dis strictement en tant que comptable.",
+   "{name}, {sir}. Rangé à la section cave, avec une petite toux polie.",
+   "Noté, {sir}. Avec modération, comme le recommande toujours l'étiquette."
   ],
   "fr.answer": [
    "Le registre a parlé ; je me contente de tenir la porte.",
@@ -2448,7 +2475,7 @@
   "fr.answer_spendy": [
    "C'est {percent} % de plus par rapport à {previous} au même moment, {sir}. Je le mentionne en passant. À voix haute.",
    "{percent} % de plus par rapport à {previous}, {sir}. La période est d'humeur généreuse.",
-   "{percent} % de plus par rapport à {previous}. J'ai ajusté mes sourcils en conséquence, {sir}."
+   "{percent} % de plus par rapport à {previous}. J'ai taillé un second crayon, au cas où, {sir}."
   ],
   "fr.answer_thrifty": [
    "Et c'est {percent} % de moins par rapport à {previous} au même moment. Je vais peut-être fêter ça discrètement, {sir}.",
@@ -2486,7 +2513,9 @@
    "{name}, {sir}. Rien de glamour, mais le toit vous remercie.",
    "Un engagement honoré, {sir}. Le registre approuve en silence.",
    "{name}. Les dépenses ennuyeuses sont les plus courageuses, {sir}.",
-   "Factures réglées, {sir}. La lumière reste allumée, et ma bonne opinion de vous aussi."
+   "Factures réglées, {sir}. La lumière reste allumée, et ma bonne opinion de vous aussi.",
+   "{name}, {sir}. La partie adulte du mois, menée avec dignité.",
+   "Payé et classé, {sir}. Les fournisseurs d'électricité peuvent dormir tranquilles."
   ],
   "fr.book_new": [
    "Un nouveau carnet : « {name} », {sir}. Pages blanches, grands espoirs.",
@@ -2497,6 +2526,43 @@
    "J'ouvre « {name} ». Chaque centime dans son tiroir.",
    "« {name} », {sir}. Je le tiendrai bien à part des autres.",
    "Autre carnet, même rigueur. « {name} » est prêt."
+  ],
+  "fr.camera_hint": [
+   "Posez le ticket bien à plat, {sir}, et à la lumière.",
+   "À plat et bien éclairé, {sir}, je vous prie. Le ticket entier dans le cadre.",
+   "Lissez le ticket et trouvez un peu de lumière, {sir}. Je lis mieux sans plis."
+  ],
+  "fr.cat_beauty": [
+   "{name}, {sir}. Prendre soin de soi n'est jamais une dépense frivole.",
+   "Noté, {sir}. L'élégance, à mon avis, est toujours de l'argent bien placé."
+  ],
+  "fr.cat_clothes": [
+   "{name}, {sir}. La garde-robe s'agrandit ; le registre prend vos mesures.",
+   "De nouveaux vêtements, {sir}. Je les ai rangés bien pliés, comme il se doit."
+  ],
+  "fr.cat_entertainment": [
+   "{name}, {sir}. Un peu de joie, dûment comptabilisée.",
+   "Des loisirs, {sir}. Même un majordome apprécie un bon spectacle, à distance respectueuse."
+  ],
+  "fr.cat_health": [
+   "{name}, {sir}. La santé d'abord ; le registre attendra volontiers son tour.",
+   "Noté avec soin, {sir}. J'espère que cela vous fera le plus grand bien."
+  ],
+  "fr.cat_household": [
+   "{name}, pour la maison, {sir}. Un foyer bien tenu commence par un registre bien tenu.",
+   "Les affaires du foyer, {sir}. Rien de palpitant, mais la maison serait perdue sans elles."
+  ],
+  "fr.cat_recreation": [
+   "{name}, {sir}. Du temps libre bien employé, et désormais bien noté.",
+   "Un moment pour soi, {sir}. Le registre approuve le repos, pourvu qu'il soit détaillé."
+  ],
+  "fr.cat_subscriptions": [
+   "{name}, {sir}. Un abonnement fidèlement renouvelé. L'utilisons-nous encore ? Simple question.",
+   "{name} : un mois de plus, {sir}. La fidélité, récompensée par une facture mensuelle."
+  ],
+  "fr.cat_transport": [
+   "{name}, {sir}. Aller de A à B, au prix habituel d'un trajet de A à B.",
+   "Frais de transport, {sir}. Le registre a composté votre billet."
   ],
   "fr.confused": [
    "Pardonnez-moi, {sir}, mon esprit s'est égaré un instant. Écrivez « café 3 » pour noter, ou « combien pour les courses ? » pour demander.",
@@ -2521,6 +2587,24 @@
    "Discrétion, {sir}.",
    "Les montants sous la serviette, {sir}.",
    "Pas un chiffre pour les regards curieux."
+  ],
+  "fr.early_morning": [
+   "{name} avant sept heures, {sir}. Le registre n'a même pas encore pris son thé.",
+   "Debout avec les alouettes, {sir}. {name} est noté et la bouilloire est sur le feu.",
+   "Un départ matinal, {sir}. {name} est la première chose que le registre voit aujourd'hui.",
+   "L'avenir appartient à ceux qui se lèvent tôt, {sir}. Et le registre note : {name}.",
+   "Le soleil est à peine levé, {sir}, et le registre travaille déjà. Admirable, quoique légèrement inquiétant.",
+   "Même le boulanger se frotte encore les yeux, {sir}. {name}, dûment noté."
+  ],
+  "fr.eating_out": [
+   "{name}, un repas dehors, {sir}. Quelqu'un d'autre a fait la vaisselle, et cela a un prix.",
+   "Un repas au restaurant, {sir}. Rangé sous « souvenirs, service compris ».",
+   "{name}. La cuisine de la maison vous salue et demande si elle est encore aimée, {sir}.",
+   "Manger dehors, {sir}. Une belle tradition, et le registre en est le témoin patient.",
+   "{name}, noté. J'espère que la compagnie valait le repas, {sir}.",
+   "Un dîner préparé par d'autres mains, {sir}. Noté avec un petit hochement approbateur.",
+   "{name}. Les restaurants aussi doivent vivre, {sir}, et vous les soutenez généreusement.",
+   "Noté, {sir}. Ni casseroles ni poêles, juste une modeste ligne dans le registre."
   ],
   "fr.empty": [
    "Rien à noter, {sir}."
@@ -2561,7 +2645,13 @@
    "Des achats raisonnables, {sir}. Je n'ai presque rien à dire. Presque.",
    "Le garde-manger se remplit et le registre s'assagit, {sir}.",
    "{name} pour la cuisine. Un choix responsable, {sir} ; j'en suis discrètement fier.",
-   "Provisions assurées, {sir}. Le réfrigérateur va être ravi."
+   "Provisions assurées, {sir}. Le réfrigérateur va être ravi.",
+   "{name}, pour le garde-manger. Raisonnable, nourrissant et presque ennuyeux, {sir}.",
+   "Des courses, {sir}. Le réfrigérateur est prévenu et prépare un accueil.",
+   "{name}. Rangé entre « l'essentiel » et « ce qu'on oubliera au fond du placard », {sir}.",
+   "Une course responsable, {sir}. J'applaudirais bien, mais j'ai les mains pleines de tickets.",
+   "Courses notées, {sir}. Quelque part, une carotte se sent très appréciée.",
+   "{name}, noté. Cuisiner à la maison : le héros discret de tout budget familial, {sir}."
   ],
   "fr.hello": [
    "À votre service, {sir}. Nous notons quelque chose, ou nous admirons simplement le registre ?",
@@ -2576,9 +2666,14 @@
   ],
   "fr.late_night": [
    "{name} à cette heure-ci, {sir} ? Je ferai semblant d'avoir dormi.",
-   "Des inscriptions à minuit, {sir}. Le registre ne dort jamais, mais il hausse un sourcil.",
+   "Des inscriptions à minuit, {sir}. Le registre ne dort jamais, mais il soupire un peu.",
    "{name}, noté à la lueur d'une bougie, {sir}. Dois-je aussi noter un verre d'eau et un coucher précoce ?",
-   "À cette heure, {sir} ? Je le note avec discrétion et un bâillement."
+   "À cette heure, {sir} ? Je le note avec discrétion et un bâillement.",
+   "{name} après vingt-deux heures, {sir}. Je l'ai noté sans bruit pour ne pas réveiller le budget.",
+   "Une inscription nocturne, {sir}. Le registre a allumé une bougie tout exprès.",
+   "{name}, noté. La pendule de la cuisine désapprouve, {sir} ; je reste neutre.",
+   "Vous veillez tard, {sir}, et votre argent aussi, semble-t-il.",
+   "{name} à cette heure-ci. Je le range sous « décisions prises au clair de lune », {sir}."
   ],
   "fr.many": [
    "{count} lignes notées, {sir} : {names} et compagnie. Une sortie fructueuse.",
@@ -2639,6 +2734,11 @@
    "Un instant, {sir}. J'ajuste mon monocle.",
    "Je lis, {sir}. Les petits caractères sont très petits.",
    "J'examine le ticket, {sir}. Il est plutôt réservé."
+  ],
+  "fr.receipt_reading_many": [
+   "Je lis {count} tickets, {sir}. Un à la fois, comme il se doit.",
+   "{count} tickets, {sir}. Je les prends dans l'ordre, comme une file d'attente à la poste.",
+   "Une petite pile de {count} tickets, {sir}. Monocle astiqué, lecture en cours."
   ],
   "fr.receipt_total_only": [
    "Seul le total était lisible, {sir} : {amount}, noté comme « {name} ». Les détails restent un mystère.",
@@ -2723,14 +2823,18 @@
    "{name}, {sir}. Classé sous « fumée et miroirs ».",
    "Du tabac, {sir}. Le registre tousse poliment et tourne la page.",
    "Noté, {sir}. J'ouvre une fenêtre dans le tableur.",
-   "{name}. Je n'en dirai pas plus, {sir}, et je le dis de manière très appuyée."
+   "{name}. Je n'en dirai pas plus, {sir}, et je le dis de manière très appuyée.",
+   "Noté, {sir}. Je ne dirai rien et j'ouvrirai simplement une fenêtre.",
+   "{name}, {sir}. Noté avec la discrétion d'une porte de fumoir bien fermée."
   ],
   "fr.treats": [
    "{name}, {sir}. Une petite douceur. Le registre fait semblant de ne pas voir.",
    "Des gourmandises, {sir}. Je les ai notées discrètement, derrière les légumes.",
    "{name}. Tout foyer a besoin de bonne humeur, {sir}, et la bonne humeur contient du sucre.",
    "{name}. Le dentiste vous salue, {sir}.",
-   "Classé dans « petits plaisirs », {sir}. Une catégorie tout à fait respectable."
+   "Classé dans « petits plaisirs », {sir}. Une catégorie tout à fait respectable.",
+   "{name}, {sir}. Une note sucrée dans une symphonie par ailleurs raisonnable.",
+   "Noté, {sir}. Le registre aussi est gourmand ; il le cache simplement mieux."
   ],
   "greeting_afternoon": [
    "Good afternoon, {sir}. The ledger and I have been having a quiet moment.",
@@ -2882,6 +2986,11 @@
    "One moment, {sir}. I am adjusting my monocle.",
    "Reading it now, {sir}. The small print is very small.",
    "Examining the receipt, {sir}. It is being remarkably cagey."
+  ],
+  "receipt_reading_many": [
+   "Reading {count} receipts, {sir}. One at a time, as is proper.",
+   "{count} receipts, {sir}. I shall take them in order, like a queue at the post office.",
+   "A small stack of {count} receipts, {sir}. Monocle polished, reading now."
   ],
   "receipt_total_only": [
    "Only the total was legible, {sir}: {amount}, filed as '{name}'. The details remain a mystery, like the fine print of life.",
@@ -3460,6 +3569,11 @@
    "«{name}», {sir}. Триматиму її окремо від інших.",
    "Інша книга — та сама сумлінність. «{name}» до ваших послуг."
   ],
+  "uk.camera_hint": [
+   "Покладіть чек рівно, {sir}, і тримайте його на світлі.",
+   "Рівно і світло, {sir}, будь ласка. Увесь чек у кадрі.",
+   "Розгладьте чек і знайдіть світло, {sir}. Без зморшок я читаю краще."
+  ],
   "uk.cat_beauty": [
    "{name}, {sir}. Турбота про себе ніколи не буває легковажним записом.",
    "Записано, {sir}. Елегантність, як на мене, — завжди вдале вкладення."
@@ -3667,6 +3781,11 @@
    "Хвилинку, {sir}. Поправляю монокль.",
    "Читаю, {sir}. Дрібний шрифт дуже дрібний.",
    "Розглядаю чек, {sir}. Він напрочуд мовчазний."
+  ],
+  "uk.receipt_reading_many": [
+   "Читаю чеки ({count} шт.), {sir}. По черзі, як годиться.",
+   "Стосик чеків ({count} шт.), {sir}. Беру по одному, без поспіху.",
+   "Чеків: {count}, {sir}. Монокль протерто, читаю."
   ],
   "uk.receipt_total_only": [
    "Розбірливою була лише сума, {sir}: {amount}, записано як «{name}». Подробиці лишаються таємницею.",
