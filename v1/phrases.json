@@ -1893,6 +1893,26 @@
    "{name} diesmal ausgelassen, {sir}.",
    "Sehr wohl, {sir}: {name} fällt diesmal aus."
   ],
+  "de.report_first": [
+   "Der erste volle Monat im Buch, {sir}. Nächstes Mal habe ich einen Vergleich.",
+   "Ein sauber erfasster Monat, {sir}. Jetzt weiß das Kassenbuch, wie ein gewöhnlicher Monat aussieht.",
+   "Unser erster Monatsrückblick, {sir}. Hier beginnt die Geschichte."
+  ],
+  "de.report_spendy": [
+   "{percent} % mehr gegenüber {previous}, {sir}. Ein großzügiger Monat; das Kassenbuch hat tapfer Schritt gehalten.",
+   "Plus {percent} % gegenüber {previous}, {sir}. Gewiss war alles nötig, und manches sogar entzückend.",
+   "{percent} % mehr gegenüber {previous}, {sir}. Neuer Monat, neue Seite, frisch gespitzter Bleistift."
+  ],
+  "de.report_steady": [
+   "Kaum ein Unterschied gegenüber {previous}, {sir}. Ein Monat von bewundernswerter Beständigkeit.",
+   "Nahezu unverändert gegenüber {previous}, {sir}. Das Kassenbuch findet so viel Ruhe sehr erholsam.",
+   "Kaum eine Welle gegenüber {previous}, {sir}. Der Haushalt hält ruhig Kurs."
+  ],
+  "de.report_thrifty": [
+   "{percent} % weniger gegenüber {previous}, {sir}. Der Monat schließt, und das Kassenbuch steht ein wenig aufrechter.",
+   "Minus {percent} % gegenüber {previous}, {sir}. Abgelegt unter „still und großartig“.",
+   "{percent} % weniger gegenüber {previous}, {sir}. Das Sparschwein lässt seine Komplimente ausrichten."
+  ],
   "de.search_empty": [
    "Ich habe jede Schublade durchsucht, {sir}, und nichts dergleichen gefunden. Vielleicht ein anderes Wort?",
    "Davon keine Spur im Kassenbuch, {sir}. Versuchen wir ein anderes Wort?"
@@ -2355,6 +2375,26 @@
    "{name}, omitido esta vez, {sir}.",
    "Muy bien, {sir}: esta vez sin {name}."
   ],
+  "es.report_first": [
+   "El primer mes completo en el libro, {sir}. La próxima vez tendré con qué compararlo.",
+   "Un mes bien anotado, {sir}. Ahora el libro sabe cómo es un mes corriente.",
+   "Nuestro primer resumen mensual, {sir}. Aquí empieza la historia."
+  ],
+  "es.report_spendy": [
+   "Un {percent} % más en comparación con {previous}, {sir}. Un mes generoso; el libro ha estado a la altura.",
+   "Un {percent} % más en comparación con {previous}, {sir}. Seguro que todo era necesario, y algo incluso encantador.",
+   "Un {percent} % más en comparación con {previous}, {sir}. Mes nuevo, página nueva y un lápiz recién afilado."
+  ],
+  "es.report_steady": [
+   "Casi sin diferencia en comparación con {previous}, {sir}. Un mes de constancia admirable.",
+   "Prácticamente igual en comparación con {previous}, {sir}. Al libro le parece de lo más sosegado.",
+   "Apenas una onda en comparación con {previous}, {sir}. La casa mantiene el rumbo."
+  ],
+  "es.report_thrifty": [
+   "Un {percent} % menos en comparación con {previous}, {sir}. El mes se cierra y el libro se yergue un poco más.",
+   "Un {percent} % menos en comparación con {previous}, {sir}. Archivado como «discretamente espléndido».",
+   "Un {percent} % menos en comparación con {previous}, {sir}. La hucha le envía sus felicitaciones."
+  ],
   "es.search_empty": [
    "He revuelto todos los cajones, {sir}, y no hay nada parecido. ¿Quizá otra palabra?",
    "Ni rastro de eso en el libro de cuentas, {sir}. ¿Probamos con otra palabra?"
@@ -2792,6 +2832,26 @@
    "{name}, sauté pour cette fois, {sir}.",
    "Très bien, {sir} : {name} attendra la prochaine fois."
   ],
+  "fr.report_first": [
+   "Le premier mois complet du registre, {sir}. La prochaine fois, j'aurai de quoi comparer.",
+   "Un mois bien consigné, {sir}. Le registre sait désormais à quoi ressemble un mois ordinaire.",
+   "Notre premier bilan mensuel, {sir}. L'histoire, comme on dit, commence ici."
+  ],
+  "fr.report_spendy": [
+   "{percent} % de plus par rapport à {previous}, {sir}. Un mois généreux ; le registre a vaillamment suivi.",
+   "{percent} % de plus par rapport à {previous}, {sir}. Tout était nécessaire, j'en suis sûr, et certaines choses même charmantes.",
+   "{percent} % de plus par rapport à {previous}, {sir}. Nouveau mois, nouvelle page, crayon fraîchement taillé."
+  ],
+  "fr.report_steady": [
+   "Presque aucune différence par rapport à {previous}, {sir}. Un mois d'une constance admirable.",
+   "Pratiquement identique par rapport à {previous}, {sir}. Le registre trouve cette régularité fort reposante.",
+   "À peine une ride par rapport à {previous}, {sir}. La maison garde le cap."
+  ],
+  "fr.report_thrifty": [
+   "{percent} % de moins par rapport à {previous}, {sir}. Le mois se clôt et le registre se tient un peu plus droit.",
+   "{percent} % de moins par rapport à {previous}, {sir}. Classé sous « discrètement splendide ».",
+   "{percent} % de moins par rapport à {previous}, {sir}. La tirelire vous adresse ses compliments."
+  ],
   "fr.search_empty": [
    "J'ai fouillé tous les tiroirs, {sir}, et rien de tel. Peut-être un autre mot ?",
    "Pas la moindre trace dans le registre, {sir}. Essayons un autre mot ?"
@@ -3044,6 +3104,26 @@
   "regular_skipped": [
    "{name} skipped this time, {sir}. The diary is none the wiser.",
    "Very well, {sir}: {name} sits this one out."
+  ],
+  "report_first": [
+   "The first full month on record, {sir}. Next time I shall have something to compare it with.",
+   "A month well recorded, {sir}. The ledger now knows what an ordinary month looks like.",
+   "Our first monthly review, {sir}. History, as they say, starts here."
+  ],
+  "report_spendy": [
+   "{percent}% more than {previous}, {sir}. A generous month; the ledger kept up admirably.",
+   "Up {percent}% compared with {previous}, {sir}. I am sure every item was essential, and some were even delightful.",
+   "{percent}% above {previous}, {sir}. A new month, a fresh page and a freshly sharpened pencil."
+  ],
+  "report_steady": [
+   "Much the same as {previous}, {sir}. A month of admirable consistency.",
+   "Level with {previous}, {sir}. The ledger finds such steadiness most restful.",
+   "Barely a ripple compared with {previous}, {sir}. The household holds its course."
+  ],
+  "report_thrifty": [
+   "{percent}% less than {previous}, {sir}. The month closes with the ledger standing a little taller.",
+   "Down {percent}% compared with {previous}, {sir}. Filed under 'quietly splendid'.",
+   "{percent}% below {previous}, {sir}. The piggy bank asks me to pass on its compliments."
   ],
   "search_empty": [
    "I have turned out every drawer, {sir}, and found nothing of the sort. Perhaps another word?",
@@ -3838,6 +3918,26 @@
   "uk.regular_skipped": [
    "«{name}» цього разу пропущено, {sir}.",
    "Гаразд, {sir}: цього разу без «{name}»."
+  ],
+  "uk.report_first": [
+   "Перший повний місяць у книзі, {sir}. Наступного разу буде з чим порівняти.",
+   "Місяць сумлінно записано, {sir}. Тепер книга знає, який вигляд має звичайний місяць.",
+   "Наш перший місячний огляд, {sir}. Історія, як кажуть, починається тут."
+  ],
+  "uk.report_spendy": [
+   "На {percent}% більше порівняно з {previous}, {sir}. Щедрий місяць, і книга чудово за ним встигала.",
+   "Плюс {percent}% порівняно з {previous}, {sir}. Усе, безперечно, було потрібне, а дещо навіть чарівне.",
+   "На {percent}% більше порівняно з {previous}, {sir}. Новий місяць, чиста сторінка й щойно загострений олівець."
+  ],
+  "uk.report_steady": [
+   "Майже без різниці порівняно з {previous}, {sir}. Місяць зразкової сталості.",
+   "Рівно, як по лінійці, порівняно з {previous}, {sir}. Книгу така сталість дуже заспокоює.",
+   "Ледь помітна різниця порівняно з {previous}, {sir}. Домашній бюджет тримає курс."
+  ],
+  "uk.report_thrifty": [
+   "На {percent}% менше порівняно з {previous}, {sir}. Місяць закрито, і книга стоїть трохи рівніше.",
+   "Мінус {percent}% порівняно з {previous}, {sir}. Записую до розділу «тихо й чудово».",
+   "На {percent}% менше порівняно з {previous}, {sir}. Скарбничка просить передати свої компліменти."
   ],
   "uk.search_empty": [
    "Я перевірив усі шухляди, {sir}, і нічого такого не знайшов. Може, інше слово?",
