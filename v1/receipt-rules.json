@@ -11,6 +11,7 @@
     "^ціна\\s*кг",
     "^сума\\s+з\\S{0,2}\\s+знижк"
    ],
+   "layout": "barcode-blocks",
    "match": [
     "атб-маркет",
     "atbmarket"
@@ -66,6 +67,7 @@
  "howBlockReceiptsWork": "Shops that print every product as a block: a barcode row, the name (maybe over two rows), 'price× qty=  amount', maybe a discount row. blockStart, ignoreLines, repeatTotal and totalLine are patterns (regular expressions, any case). The products must make the totalLine's number within 'tolerance' (0.10), otherwise the receipt is shown for checking before it is saved. blockEnd: a row after which products stop (payment rows follow). walletLines: rows inside the total that are not products (change put into the shop wallet) - kept as rounding.",
  "howLineRulesWork": "lineRules: for receipts printed one thing per line (Ukrainian tills, Spanish tickets). routeFromWords / routeToWords start the lines of a ticket's route ('ORIGEN-PLAZA ELIPTICA', 'DESTINO-…'): a transport ticket with only a total gets one line named after its route. The lines above a price are the product's name. itemStartWords (start of line) begin a new product and are not part of its name; itemLabels are cut off the front of a name; itemDiscountWords / itemMarkupWords change the product DIRECTLY above (not when repeated after a dashed line); repeatLines and summaryWords only repeat results and are ignored; payWords give the best total; roundingWords change only the total; neverItems (start of line) are never products; legalForms are dropped from the shop's name; joinWithSpace: short words a till's line break never cuts in half; noDateLines hold a date that is not the purchase date. currencies: the code whose words appear most often wins.",
  "howStoreTypesWork": "storeTypes: words looked for as whole words in the top lines of a receipt (the shop's name and header). The first type that matches gives items Mr. Tally could not recognise a category (and a place). Known products always keep their own.",
+ "howStoresWork": "Wave 1, which shop: 'match' = words in the top rows; 'ids' = whole words anywhere on the receipt (web address, tax number) for when the logo cannot be read. Wave 2, how it prints: 'layout' names a group of shops whose receipts are printed the same way: 'barcode-blocks' (blockReceipts below), 'lines' (one thing per line, lineRules), 'price-last' (name first, the amount closes the product, codes above or below) or 'price-first' (amount on the first row, the name goes on below). No layout = the universal readers. A layout is a hint, never the last word: the products must make the printed total. A new shop in a known group needs only an entry here.",
  "howWordsWork": "Words are found as whole words, in any letter case; a space matches any spaces. A * at the end means 'and anything after it' (preis* also finds Preisvorteil). totalWords may be anywhere in a line; subtotalWords and discountWords anywhere, even inside a longer word; paymentWords and notProductWords must START the line, unless they begin with a * (then anywhere). skipLines of a store are lines that are never products.",
  "lineRules": {
   "itemDiscountWords": [
@@ -234,6 +236,10 @@
    "в т. ч.",
    "у т.ч.",
    "загальна знижка"
+  ],
+  "walletWords": [
+   "бал в гаман*",
+   "бал. в гаман*"
   ]
  },
  "notProductWords": [
@@ -569,6 +575,97 @@
  ],
  "stores": [
   {
+   "ids": [
+    "go asia",
+    "goasia",
+    "go-asia",
+    "goasia.net",
+    "27/056/34212"
+   ],
+   "layout": "price-first",
+   "match": [],
+   "name": "Go Asia",
+   "notes": "Article number, name and price on the first row; the rest of the name (and Chinese) on the next rows."
+  },
+  {
+   "ids": [
+    "409828226557"
+   ],
+   "layout": "price-last",
+   "match": [
+    "фудком"
+   ],
+   "name": "Фудком",
+   "notes": "Name (1-2 rows), price, then the ШТРИХ-КОД row BELOW. '0.658 x 79.85' stands above the name; '- 33%  -13.86' and 'ЗНИЖКА' stand below the code and belong to the product above."
+  },
+  {
+   "ids": [
+    "46103834",
+    "a-46103834"
+   ],
+   "layout": "price-last",
+   "match": [
+    "mercadona"
+   ],
+   "name": "Mercadona",
+   "notes": "Count, name, unit price (only when more than one), amount. Weighed goods: the name, then 'kg  €/kg  amount' on the next row."
+  },
+  {
+   "ids": [
+    "nanu-nana",
+    "de 246507488",
+    "de246507488"
+   ],
+   "layout": "price-last",
+   "match": [
+    "nanu-nana"
+   ],
+   "name": "NaNu-Nana",
+   "notes": "'4 x NAME  1,95  7,80 A', the code on the row below."
+  },
+  {
+   "ids": [
+    "eva.ua",
+    "320077404634"
+   ],
+   "layout": "price-last",
+   "match": [],
+   "name": "EVA"
+  },
+  {
+   "layout": "price-last",
+   "match": [
+    "вигідна покупка"
+   ],
+   "name": "Вигідна покупка"
+  },
+  {
+   "layout": "price-last",
+   "match": [
+    "м'ясокомбінат",
+    "м’ясокомбінат"
+   ],
+   "name": "Український м'ясокомбінат"
+  },
+  {
+   "ids": [
+    "grupo dia"
+   ],
+   "match": [
+    "grupo dia"
+   ],
+   "name": "Dia"
+  },
+  {
+   "match": [
+    "woolworth"
+   ],
+   "name": "Woolworth"
+  },
+  {
+   "ids": [
+    "edeka.de"
+   ],
    "match": [
     "edeka",
     "e center",
@@ -583,6 +680,9 @@
    ]
   },
   {
+   "ids": [
+    "rewe.de"
+   ],
    "match": [
     "rewe"
    ],
@@ -593,6 +693,14 @@
    ]
   },
   {
+   "ids": [
+    "lidl.de",
+    "lidl.es",
+    "ladk",
+    "lädk",
+    "lodl",
+    "de813388858"
+   ],
    "match": [
     "lidl",
     "ladl",
@@ -607,12 +715,19 @@
    ]
   },
   {
+   "ids": [
+    "aldi-nord.de",
+    "aldi-sued.de"
+   ],
    "match": [
     "aldi"
    ],
    "name": "Aldi"
   },
   {
+   "ids": [
+    "netto-online.de"
+   ],
    "match": [
     "netto marken-discount",
     "netto marken discount"
@@ -621,12 +736,18 @@
    "notes": "The word 'netto' alone is also a tax line: only trust it as a store name at the very top."
   },
   {
+   "ids": [
+    "penny.de"
+   ],
    "match": [
     "penny"
    ],
    "name": "Penny"
   },
   {
+   "ids": [
+    "kaufland.de"
+   ],
    "match": [
     "kaufland",
     "kauf land"
@@ -634,6 +755,9 @@
    "name": "Kaufland"
   },
   {
+   "ids": [
+    "dm.de"
+   ],
    "match": [
     "dm-drogerie",
     "dm drogerie",
@@ -647,12 +771,19 @@
    "notes": "Vision often reads the logo line 'dm-drogerie markt' as 'dm-drogerle': 'dm-drog' finds both."
   },
   {
+   "ids": [
+    "rossmann.de"
+   ],
    "match": [
     "rossmann"
    ],
    "name": "Rossmann"
   },
   {
+   "ids": [
+    "atbmarket.com"
+   ],
+   "layout": "barcode-blocks",
    "match": [
     "атб-маркет",
     "atb-market",
@@ -662,6 +793,11 @@
    "name": "АТБ"
   },
   {
+   "ids": [
+    "silpo.ua",
+    "407201926538"
+   ],
+   "layout": "price-last",
    "match": [
     "сільпо",
     "silpo"
@@ -669,12 +805,14 @@
    "name": "Сільпо"
   },
   {
+   "layout": "lines",
    "match": [
     "світ гурмана"
    ],
    "name": "Світ Гурмана"
   },
   {
+   "layout": "lines",
    "match": [
     "metro de madrid",
     "consorcio regional de transportes"
