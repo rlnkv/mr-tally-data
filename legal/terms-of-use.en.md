@@ -1,6 +1,6 @@
 # Mr. Tally — Terms of Use
 
-*Last updated: 14 December 2026*
+*Last updated: 26 December 2026*
 
 Mr. Tally is licensed to you under **Apple's Standard Licensed Application End User License Agreement**
 (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). These terms add a few points specific to Mr. Tally.
@@ -19,9 +19,14 @@ Developer: Oleksii Ralnikov, Liverpooler Straße 20, 13349 Berlin, Germany, olek
    artwork, sounds, receipt-reading rules and the product dictionary are © Oleksii Ralnikov, all rights reserved,
    except third-party material listed in "Licences & credits". You may not copy, extract, republish or build other
    products from them, including the public data files the app downloads.
-6. **Liability.** Mr. Tally is provided free of charge [or: for the price shown in the App Store]. We are liable without
+6. **Books and purchases.** You can try your first book free for 7 days, counted from when you start the free
+   week. After that, writing in a book needs a one-time in-app purchase for that book, at the price shown in the App
+   Store. It is not a subscription and nothing renews. A book you have not bought stays yours to read: you can still
+   look at, search, copy, export, back up, move out and delete its entries. Purchases are processed by Apple under its
+   terms; refunds are requested from Apple. Your statutory rights remain unaffected.
+7. **Liability.** Mr. Tally can be downloaded free of charge; books are paid for once, at the price shown in the App Store. We are liable without
    limitation for intent and gross negligence and for injury to life, body or health; otherwise only for breach of
    essential obligations and limited to foreseeable, typical damage, as far as the law allows. Mandatory consumer
    rights in your country remain unaffected.
-7. **Law.** German law applies, without prejudice to the mandatory consumer protection of the country where you live.
-8. **Contact.** oleksiiralnikov@gmail.com
+8. **Law.** German law applies, without prejudice to the mandatory consumer protection of the country where you live.
+9. **Contact.** oleksiiralnikov@gmail.com

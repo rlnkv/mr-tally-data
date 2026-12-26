@@ -1,6 +1,6 @@
 # Mr. Tally — Nutzungsbedingungen
 
-*Stand: 14. Dezember 2026*
+*Stand: 26. Dezember 2026*
 
 Mr. Tally wird Ihnen unter **Apples Standard-Lizenzvertrag für Endnutzer (Standard EULA)** lizenziert
 (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Diese Bedingungen ergänzen einige Punkte.
@@ -19,9 +19,15 @@ Entwickler: Oleksii Ralnikov, Liverpooler Straße 20, 13349 Berlin, oleksiiralni
    Belegregeln und das Produktwörterbuch sind © Oleksii Ralnikov, alle Rechte vorbehalten, ausgenommen die unter
    „Lizenzen & Danksagungen“ genannten Fremdinhalte. Kopieren, Entnehmen, Veröffentlichen oder Verwenden für andere
    Produkte ist nicht erlaubt, auch nicht für die öffentlichen Datendateien, die die App lädt.
-6. **Haftung.** Mr. Tally wird unentgeltlich bereitgestellt [oder: zum im App Store angezeigten Preis]. Wir haften
+6. **Bücher und Käufe.** Ihr erstes Buch können Sie 7 Tage kostenlos ausprobieren, gerechnet ab dem Start der
+   kostenlosen Woche. Danach braucht das Schreiben in einem Buch einen einmaligen In-App-Kauf für dieses Buch zum im App
+   Store angezeigten Preis. Es ist kein Abonnement, nichts verlängert sich. Ein nicht gekauftes Buch bleibt für Sie
+   lesbar: Sie können seine Einträge weiterhin ansehen, durchsuchen, kopieren, exportieren, sichern, verschieben und
+   löschen. Käufe wickelt Apple nach seinen Bedingungen ab; Erstattungen beantragen Sie bei Apple. Ihre gesetzlichen
+   Rechte bleiben unberührt.
+7. **Haftung.** Mr. Tally kann kostenlos geladen werden; Bücher werden einmalig zum im App Store angezeigten Preis bezahlt. Wir haften
    unbeschränkt bei Vorsatz und grober Fahrlässigkeit sowie für Schäden an Leben, Körper oder Gesundheit; im Übrigen nur
    bei Verletzung wesentlicher Pflichten und begrenzt auf den vorhersehbaren, typischen Schaden, soweit gesetzlich
    zulässig. Zwingende Verbraucherrechte bleiben unberührt.
-7. **Recht.** Es gilt deutsches Recht; zwingender Verbraucherschutz Ihres Wohnsitzstaates bleibt unberührt.
-8. **Kontakt.** oleksiiralnikov@gmail.com
+8. **Recht.** Es gilt deutsches Recht; zwingender Verbraucherschutz Ihres Wohnsitzstaates bleibt unberührt.
+9. **Kontakt.** oleksiiralnikov@gmail.com

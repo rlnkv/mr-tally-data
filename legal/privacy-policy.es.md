@@ -57,6 +57,16 @@ Descarga Mr. Tally a través del App Store de Apple; para ello rige la política
 iOS compartir analíticas con los desarrolladores, Apple puede darnos informes de fallos y estadísticas anónimos,
 que nunca contienen sus entradas.
 
+## Comprar libros
+Puede probar su primer libro gratis durante 7 días; después, cada libro es una compra única dentro de la app (sin
+suscripción). Las compras las realiza y gestiona por completo **Apple** a través del App Store, según los términos y
+la política de privacidad de Apple: Apple cobra el pago y nosotros nunca vemos su nombre, su Apple ID, su correo
+electrónico ni sus datos de pago. Para mostrar los precios y saber qué libros son suyos, la app consulta el App Store
+en su iPhone (mediante StoreKit de Apple) al iniciarse y cuando usted toca «Restaurar compra». La respuesta (qué
+libros están comprados y cuándo empezó la semana gratuita) se guarda solo en su iPhone. Apple nos facilita informes de
+ventas (cuántas compras, en qué país, a qué precio), nunca quién compró. Los reembolsos los gestiona Apple
+(reportaproblem.apple.com).
+
 ## Permisos
 - **Cámara / Fotos**: para leer un ticket que usted fotografía o elige. Solo en el iPhone.
 - **Face ID**: solo si activa Opciones → Privacidad → Bloqueo.
