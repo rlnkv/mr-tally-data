@@ -1,6 +1,6 @@
 # Mr. Tally — Datenschutzerklärung
 
-*Stand: 15. Dezember 2026*
+*Stand: 26. Dezember 2026*
 
 ## Kurz gesagt
 Mr. Tally behält Ihr Geld auf Ihrem iPhone. Wir erheben, sehen, verkaufen oder teilen weder Ihre Einträge noch
@@ -43,14 +43,16 @@ Nichts wird automatisch gesendet. Bevor etwas das iPhone verlässt, **bereinigt*
 Kartennummern, Kundenkarten-Nummern, der Name der Kassenkraft, Autorisierungs- und Transaktionscodes,
 Telefonnummern und E-Mail-Adressen von Personen sowie Namen nach „Kunde“ werden durch „[hidden]“ ersetzt (auf dem
 Foto mit Balken abgedeckt); QR-Codes und Barcodes werden unkenntlich gemacht; das Foto wird auf den Bon zugeschnitten
-und ohne Standort-, Kamera- oder Gerätedaten neu gespeichert; die Uhrzeit wird entfernt (das Datum bleibt). Sie sehen
-das bereinigte Foto und den Text zuerst. Beides geht dann als E-Mail, die **Sie** aus Ihrer eigenen Mail-App senden;
-dadurch erhalten wir auch Ihre E-Mail-Adresse und nutzen sie nur, um zu antworten, wenn Sie darum bitten.
+und ohne Standort-, Kamera- oder Gerätedaten neu gespeichert; die Uhrzeit wird entfernt (das Datum bleibt). Sie können
+angeben, was falsch gelesen wurde, auf Wunsch mit einer kurzen Bemerkung (bitte nichts Persönliches eintragen). Sie
+sehen das bereinigte Foto und den Text zuerst. Beides geht dann als E-Mail, die **Sie** aus Ihrer eigenen Mail-App
+senden, oder auf einem anderen Weg, den Sie im Teilen-Menü wählen; dadurch erhalten wir auch die Adresse oder das
+Konto, von dem Sie senden, und nutzen sie nur, um zu antworten, wenn Sie darum bitten.
 
 Was wir mit einem Beispiel tun: Wir nutzen es **ausschließlich, um das Lesen von Bons zu verbessern** (als Testfall für
 die Leselogik), bewahren es **höchstens 24 Monate** auf und löschen es auf Wunsch früher — nennen Sie dazu den auf dem
 Bildschirm gezeigten Beispielcode (z. B. MT-7KQ2XD). Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Ihre Einwilligung,
-erteilt durch das Senden der E-Mail); Sie können sie jederzeit mit Wirkung für die Zukunft widerrufen.
+erteilt durch das Senden des Beispiels); Sie können sie jederzeit mit Wirkung für die Zukunft widerrufen.
 
 ## Apple
 Sie laden Mr. Tally über Apples App Store; dafür gilt Apples Datenschutzrichtlinie. Wenn Sie in den iOS-Einstellungen

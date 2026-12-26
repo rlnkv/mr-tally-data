@@ -1,6 +1,6 @@
 # Mr. Tally — Política de privacidad
 
-*Última actualización: 15 de diciembre de 2026*
+*Última actualización: 26 de diciembre de 2026*
 
 ## En resumen
 Mr. Tally guarda su dinero en su iPhone. No recogemos, vemos, vendemos ni compartimos sus entradas, tickets ni
@@ -42,13 +42,14 @@ nada automáticamente. Antes de que nada salga del iPhone, la app **limpia** el 
 tarjeta y de fidelización, el nombre del cajero, los códigos de autorización y de transacción, los teléfonos y correos
 de personas y los nombres tras «Cliente» se sustituyen por «[hidden]» (en la foto, se tapan con barras); los códigos QR
 y de barras se difuminan; la foto se recorta al tique y se guarda de nuevo sin ubicación ni datos de cámara o
-dispositivo; se quita la hora (la fecha se mantiene). Usted ve primero la foto y el texto limpios. Después viajan en un
-correo que **usted** envía desde su propia app Mail, así que también recibimos su dirección de correo; solo la usamos
-para responder si usted lo pide.
+dispositivo; se quita la hora (la fecha se mantiene). Puede indicar qué se leyó mal, con un breve
+comentario si lo desea (no escriba nada personal). Usted ve primero la foto y el texto limpios. Después viajan en un
+correo que **usted** envía desde su propia app Mail, o por otra vía que elija en el menú Compartir, así que también
+recibimos la dirección o la cuenta desde la que envía; solo la usamos para responder si usted lo pide.
 
 Qué hacemos con una muestra: la usamos **solo para mejorar la lectura de tiques** (como caso de prueba), la guardamos
 **como máximo 24 meses** y la borramos antes si lo pide: indique el código de la muestra que aparece en pantalla (por
-ejemplo, MT-7KQ2XD). Base jurídica: art. 6.1.a) RGPD (su consentimiento, dado al enviar el correo); puede retirarlo en
+ejemplo, MT-7KQ2XD). Base jurídica: art. 6.1.a) RGPD (su consentimiento, dado al enviar la muestra); puede retirarlo en
 cualquier momento con efecto para el futuro.
 
 ## Apple

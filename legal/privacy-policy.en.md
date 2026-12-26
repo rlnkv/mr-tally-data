@@ -1,6 +1,6 @@
 # Mr. Tally — Privacy Policy
 
-*Last updated: 15 December 2026*
+*Last updated: 26 December 2026*
 
 ## In short
 Mr. Tally keeps your money on your iPhone. We do not collect, see, sell or share your entries, receipts or
@@ -43,12 +43,14 @@ sent automatically. Before anything leaves the iPhone, the app **cleans** the re
 loyalty IDs, the cashier's name, authorisation and transaction codes, people's phone numbers and e-mail addresses and
 names after "Customer" are replaced with "[hidden]" (on the photo: covered with bars); QR codes and barcodes are
 blurred; the photo is cropped to the receipt and saved anew without location, camera or device data; the time of day
-is removed (the date stays). You see the cleaned photo and text first. They then travel as an e-mail **you** send from
-your own Mail app, so we also receive your e-mail address; we use it only to reply if you ask.
+is removed (the date stays). You can say what was read wrong, with a short remark if you like (please write nothing
+personal there). You see the cleaned photo and text first. They then travel as an e-mail **you** send from your own
+Mail app, or another way you choose in the share sheet, so we also receive the address or account you send from; we
+use it only to reply if you ask.
 
 What we do with a sample: we use it **only to improve receipt reading** (as a test case for the reader), keep it for
 **at most 24 months**, and delete it earlier on request — quote the sample code shown on the screen (for example
-MT-7KQ2XD). Legal basis: Art. 6(1)(a) GDPR (your consent, given by sending the e-mail); you can withdraw it at any
+MT-7KQ2XD). Legal basis: Art. 6(1)(a) GDPR (your consent, given by sending the sample); you can withdraw it at any
 time with effect for the future.
 
 ## Apple
