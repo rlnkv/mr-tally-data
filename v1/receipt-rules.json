@@ -314,7 +314,28 @@
   "tipo iva",
   "qr tributario",
   "total articulos",
-  "total artículos"
+  "total artículos",
+  "ксо",
+  "ксо ",
+  "термінал",
+  "код транз",
+  "безготівкова",
+  "платіжна система",
+  "електронний платіжний",
+  "код уктзед",
+  "cuota",
+  "iva",
+  "desglose*",
+  "importe",
+  "kundenbeleg",
+  "k-u-n-d-e-n-b-e-l-e-g",
+  "betrag",
+  "pos-info",
+  "as-zeit",
+  "bon-nr",
+  "bed.",
+  "ihre zahlung",
+  "zahlung"
  ],
  "paymentWords": [
   "mastercard",
@@ -884,6 +905,9 @@
   "підсумок",
   "total compra",
   "precio abonado*",
-  "importe abonado"
+  "importe abonado",
+  "sum me",
+  "summ e",
+  "su mme"
  ]
 }

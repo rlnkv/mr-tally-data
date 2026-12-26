@@ -1144,6 +1144,10 @@
    "{name}. المصاريف المملّة هي الأشجع، {sir}.",
    "دُفعت الفواتير، {sir}. الأنوار باقية، ورأيي الطيب فيك كذلك."
   ],
+  "ar.book_bought": [
+   "رائع، {sir}. الدفتر لك إلى الأبد. سأجلّده بأفخر جلد عندي.",
+   "لك إلى الأبد، {sir}. عاد القلم إلى يدك."
+  ],
   "ar.book_new": [
    "دفتر جديد: «{name}»، {sir}. صفحات نظيفة وآمال كبيرة.",
    "«{name}» جاهز، {sir}. جلّدته بيدي."
@@ -1267,6 +1271,13 @@
    "في الدفتر {count} قيدًا، {sir}، ولم يضِع منها شيء.",
    "حتى الآن {count} قيدًا، {sir}. قلّما كان الدفتر بهذا الترتيب."
   ],
+  "ar.purchase_failed": [
+   "لم يتجاوب الصندوق تمامًا، {sir}. هل نحاول مجددًا بعد قليل؟"
+  ],
+  "ar.purchase_restored": [
+   "عادت مشترياتك إلى مكانها، {sir}.",
+   "كل شيء على ما يرام، {sir}: متجر App Store يتذكر، وأنا كذلك."
+  ],
   "ar.rate_offline": [
    "لم يكن بين يديّ سعر صرف حديث، {sir}، فاستعملت سعر {date}.",
    "أحدث سعر صرف متاح كان بتاريخ {date}، {sir}؛ سنكتفي به."
@@ -1388,6 +1399,19 @@
    "{name}. طبيب الأسنان يرسل تحياته، {sir}.",
    "سُجّل تحت بند «أفراح صغيرة»، {sir}. بند محترم تمامًا."
   ],
+  "ar.trial_last_day": [
+   "آخر يوم مجاني، {sir}. ابتداءً من الغد يستريح هذا الدفتر حتى يصبح لك نهائيًا، وكل قيد يبقى محفوظًا."
+  ],
+  "ar.trial_over": [
+   "انتهى الأسبوع المجاني، {sir}. الدفتر في استراحة وكل قيوده محفوظة: اقرأها وانسخها وصدّرها متى شئت."
+  ],
+  "ar.trial_started": [
+   "سبعة أيام، {sir}، والقلم بين يديك. سأُبقي الحبر جاهزًا.",
+   "بدأ الأسبوع المجاني، {sir}. اكتب بحرية، والحساب عليّ."
+  ],
+  "ar.trial_two_days": [
+   "بقي يومان من الأسبوع المجاني، {sir}. لا عجلة، أنا أتابع التقويم فقط."
+  ],
   "bar": [
    "An evening at an establishment with a bar, {sir}. I am not judging; I am merely noting it, in ink.",
    "{name}, {sir}. Research into the local hospitality, I presume. Thorough work.",
@@ -1440,6 +1464,13 @@
    "{name}, {sir}. Paid on time, which is the most elegant thing money can do.",
    "{name}, {sir}. The grown-up part of the month, handled with grace.",
    "Paid and filed, {sir}. The utilities may now sleep soundly."
+  ],
+  "book_bought": [
+   "Splendid, {sir}. The book is yours for good. I shall bind it in my finest leather.",
+   "Yours for good, {sir}. The pen is back in your hand.",
+   "Thank you, {sir}. The book is yours for good; I have polished the spine.",
+   "Splendid, {sir}. Paid once, yours forever. I shall see that it is well kept.",
+   "Much obliged, {sir}. The pen is back in your hand, and this time it stays."
   ],
   "book_new": [
    "A new book, {name}, {sir}. Clean pages, high hopes.",
@@ -1616,6 +1647,13 @@
    "{name}, {sir}. Der erwachsene Teil des Monats, mit Würde erledigt.",
    "Bezahlt und abgeheftet, {sir}. Die Stadtwerke können ruhig schlafen."
   ],
+  "de.book_bought": [
+   "Vortrefflich, {sir}. Das Buch gehört Ihnen für immer. Ich binde es in mein feinstes Leder.",
+   "Für immer Ihres, {sir}. Die Feder ist wieder in Ihrer Hand.",
+   "Vielen Dank, {sir}. Das Buch gehört Ihnen für immer; ich habe den Buchrücken poliert.",
+   "Großartig, {sir}. Einmal bezahlt, für immer Ihres. Ich sorge dafür, dass es gut gepflegt wird.",
+   "Sehr verbunden, {sir}. Die Feder ist wieder in Ihrer Hand, und diesmal bleibt sie dort."
+  ],
   "de.book_new": [
    "Ein neues Buch: „{name}“, {sir}. Saubere Seiten, große Hoffnungen.",
    "„{name}“ ist bereit, {sir}. Eigenhändig gebunden."
@@ -1750,7 +1788,17 @@
    "{name}. Abgelegt zwischen „Grundbedarf“ und „Dinge, die hinten im Schrank vergessen werden“, {sir}.",
    "Eine verantwortungsvolle Besorgung, {sir}. Ich würde applaudieren, aber meine Hände sind voller Kassenbons.",
    "Einkauf notiert, {sir}. Irgendwo fühlt sich gerade eine Karotte sehr geschätzt.",
-   "{name}, eingetragen. Zu Hause kochen: der stille Held jeder Haushaltskasse, {sir}."
+   "{name}, eingetragen. Zu Hause kochen: der stille Held jeder Haushaltskasse, {sir}.",
+   "Wieder {name}, {sir}. Routine ist das Rückgrat der Zivilisation und des Kühlschranks.",
+   "Das Übliche, {sir}. Ich hätte es selbst eintragen können, aber ich will nicht vorgreifen.",
+   "Brot, Milch und der ewige Kreislauf des Lebens, {sir}. Abgeheftet.",
+   "Wieder ein Einkauf, {sir}. Der Einkaufswagen kennt den Weg inzwischen allein.",
+   "{name}, notiert. Nichts Skandalöses, nichts Heldenhaftes, nur das edle Geschäft des Essens, {sir}.",
+   "Schon wieder Lebensmittel, {sir}. So weiter, und an der Kasse schickt man Ihnen bald Weihnachtskarten.",
+   "Abgeheftet, {sir}. Ein völlig gewöhnlicher Beleg, und in meinem Beruf ist das ein großes Lob.",
+   "{name}. Der Kühlschrank ist aufgefüllt, das Kassenbuch leicht gelangweilt. Alles in Ordnung, {sir}.",
+   "Derselbe Laden, derselbe Korb, dasselbe tadellose Urteilsvermögen, {sir}.",
+   "Vorräte, {sir}. Trügen Belege Uniform, wäre dieser gebügelt und makellos."
   ],
   "de.hello": [
    "Zu Diensten, {sir}. Wollen wir etwas eintragen oder nur das Kassenbuch bewundern?",
@@ -1806,6 +1854,16 @@
   "de.profile_card": [
    "{count} Einträge im Buch, {sir}, und kein einziger verlegt.",
    "Bisher {count} Einträge, {sir}. Das Kassenbuch war selten in besserer Ordnung."
+  ],
+  "de.purchase_failed": [
+   "Die Kasse hat nicht ganz mitgespielt, {sir}. Versuchen wir es gleich noch einmal?",
+   "Die Kasse hat geniest, {sir}. Versuchen wir es gleich noch einmal?",
+   "Der App Store ziert sich ein wenig, {sir}. Einen Moment Geduld, dann ein neuer Versuch."
+  ],
+  "de.purchase_restored": [
+   "Ihr Kauf ist wieder da, wo er hingehört, {sir}.",
+   "Alles in Ordnung, {sir}: Der App Store erinnert sich, und ich auch.",
+   "Wiederhergestellt, {sir}. Ich vergesse nie einen Kauf; das wäre höchst unprofessionell."
   ],
   "de.rate_offline": [
    "Ein frischer Kurs war nicht zur Hand, {sir}, also habe ich den vom {date} genommen.",
@@ -1957,6 +2015,26 @@
    "{name}, {sir}. Eine süße Note in einer ansonsten vernünftigen Symphonie.",
    "Eingetragen, {sir}. Auch das Kassenbuch nascht gern; es verbirgt es nur besser."
   ],
+  "de.trial_last_day": [
+   "Der letzte kostenlose Tag, {sir}. Ab morgen ruht dieses Buch, bis es ganz Ihnen gehört; jeder Eintrag bleibt sicher.",
+   "Heute ist der letzte Gratistag, {sir}. Morgen hält das Buch ein Nickerchen, jeder Eintrag sicher zugedeckt.",
+   "Letzter Gratistag, {sir}. Keinerlei Druck; ich habe mich lediglich geräuspert."
+  ],
+  "de.trial_over": [
+   "Die kostenlose Woche ist vorbei, {sir}. Das Buch ruht, jeder Eintrag ist sicher: Lesen, kopieren und exportieren Sie ihn jederzeit.",
+   "Die Gratiswoche ist vorbei, {sir}. Das Buch ruht, es schmollt nicht: Alles darin ist sicher und lesbar.",
+   "Sieben Tage, {sir}, und keiner davon vergeudet. Das Buch wartet nun geduldig, wie alle guten Bücher."
+  ],
+  "de.trial_started": [
+   "Sieben Tage, {sir}, und die Feder gehört Ihnen. Ich halte die Tinte bereit.",
+   "Die kostenlose Woche beginnt, {sir}. Schreiben Sie frei, das Zählen übernehme ich.",
+   "Sieben Gratistage, {sir}. Verbringen Sie sie großzügig; ich zähle sie sorgfältig."
+  ],
+  "de.trial_two_days": [
+   "Von der kostenlosen Woche bleiben zwei Tage, {sir}. Keine Eile, ich führe nur den Kalender.",
+   "Noch zwei Gratistage, {sir}. Ich erwähne es, wie man das Wetter erwähnt: beiläufig, aber nicht ohne Absicht.",
+   "Noch achtundvierzig Stunden Gratistinte, {sir}. Nutzen Sie sie gut; ich tue es gewiss."
+  ],
   "discreet_off": [
    "As you were, {sir}.",
    "The figures are back on duty, {sir}.",
@@ -2099,6 +2177,13 @@
    "{name}, {sir}. La parte adulta del mes, resuelta con dignidad.",
    "Pagado y archivado, {sir}. Las compañías de luz y agua ya pueden dormir tranquilas."
   ],
+  "es.book_bought": [
+   "Espléndido, {sir}. El libro es suyo para siempre. Lo encuadernaré en mi mejor piel.",
+   "Suyo para siempre, {sir}. La pluma vuelve a su mano.",
+   "Gracias, {sir}. El libro es suyo para siempre; ya le he sacado brillo al lomo.",
+   "Espléndido, {sir}. Pagado una vez, suyo para siempre. Me encargaré de que esté bien cuidado.",
+   "Muy agradecido, {sir}. La pluma vuelve a su mano, y esta vez para quedarse."
+  ],
   "es.book_new": [
    "Un libro nuevo: «{name}», {sir}. Páginas limpias, grandes esperanzas.",
    "«{name}» está listo, {sir}. Encuadernado por mí mismo."
@@ -2233,7 +2318,17 @@
    "{name}. Archivado entre «lo imprescindible» y «lo que olvidaremos al fondo del armario», {sir}.",
    "Un recado responsable, {sir}. Aplaudiría, pero tengo las manos llenas de tickets.",
    "Compra anotada, {sir}. En algún lugar, una zanahoria se siente muy valorada.",
-   "{name}, apuntado. Cocinar en casa: el héroe silencioso de toda economía doméstica, {sir}."
+   "{name}, apuntado. Cocinar en casa: el héroe silencioso de toda economía doméstica, {sir}.",
+   "{name} otra vez, {sir}. La rutina es la columna vertebral de la civilización, y de la nevera.",
+   "Lo de siempre, {sir}. Podría haberlo anotado yo mismo, pero no me atrevo.",
+   "Pan, leche y el eterno ciclo de la vida, {sir}. Anotado.",
+   "Otra visita a la tienda, {sir}. El carrito ya se sabe el camino.",
+   "{name}, anotado. Nada escandaloso, nada heroico: solo el noble oficio de comer, {sir}.",
+   "Más compra, {sir}. A este ritmo, en la caja empezarán a enviarle felicitaciones de Navidad.",
+   "Anotado, {sir}. Un ticket perfectamente corriente, lo cual en mi oficio es un gran elogio.",
+   "{name}. La nevera está llena y el libro, algo aburrido. Todo en orden, {sir}.",
+   "La misma tienda, la misma cesta, el mismo criterio impecable, {sir}.",
+   "Provisiones, {sir}. Si los tickets llevaran uniforme, este iría planchado e impecable."
   ],
   "es.hello": [
    "A su servicio, {sir}. ¿Apuntamos algo o simplemente admiramos el libro?",
@@ -2288,6 +2383,16 @@
   "es.profile_card": [
    "{count} anotaciones en el libro, {sir}, y ni una extraviada.",
    "{count} anotaciones hasta ahora, {sir}. El libro rara vez ha estado tan en orden."
+  ],
+  "es.purchase_failed": [
+   "La caja no ha colaborado del todo, {sir}. ¿Lo intentamos de nuevo en un momento?",
+   "La caja ha estornudado, {sir}. ¿Lo intentamos de nuevo en un momento?",
+   "La App Store está un poco tímida, {sir}. Un momento de paciencia y lo intentamos otra vez."
+  ],
+  "es.purchase_restored": [
+   "Su compra vuelve a estar donde debe, {sir}.",
+   "Todo en orden, {sir}: el App Store lo recuerda, y yo también.",
+   "Restaurado, {sir}. Nunca olvido una compra; sería de lo más impropio."
   ],
   "es.rate_offline": [
    "No tenía a mano un cambio reciente, {sir}, así que usé el del {date}.",
@@ -2439,6 +2544,26 @@
    "{name}, {sir}. Una nota dulce en una sinfonía por lo demás sensata.",
    "Anotado, {sir}. El libro también es goloso; solo que lo disimula mejor."
   ],
+  "es.trial_last_day": [
+   "El último día gratis, {sir}. Desde mañana este libro descansa hasta que sea suyo para siempre; cada entrada queda a salvo.",
+   "Hoy es el último día gratis, {sir}. Mañana el libro se echa la siesta, con cada anotación bien arropada.",
+   "Último día gratis, {sir}. Ninguna presión; solo he carraspeado un poquito."
+  ],
+  "es.trial_over": [
+   "La semana gratis ha terminado, {sir}. El libro descansa con todo a salvo: léalo, cópielo y expórtelo cuando quiera.",
+   "La semana gratis ha terminado, {sir}. El libro descansa, no está enfurruñado: todo sigue a salvo y a la vista.",
+   "Siete días, {sir}, y ni uno desperdiciado. Ahora el libro espera con paciencia, como hacen todos los buenos libros."
+  ],
+  "es.trial_started": [
+   "Siete días, {sir}, y la pluma es suya. Yo mantendré la tinta a punto.",
+   "Empieza la semana gratis, {sir}. Escriba con libertad; las cuentas corren de mi parte.",
+   "Siete días gratis, {sir}. Disfrútelos a lo grande; yo los contaré con esmero."
+  ],
+  "es.trial_two_days": [
+   "Quedan dos días de la semana gratis, {sir}. Sin prisa; yo solo llevo el calendario.",
+   "Quedan dos días gratis, {sir}. Lo comento como quien habla del tiempo: con ligereza, pero con intención.",
+   "Quedan cuarenta y ocho horas de tinta gratis, {sir}. Aprovéchelas; yo desde luego lo haré."
+  ],
   "first_of_month": [
    "The first entry of a brand-new month, {sir}. A clean page. Let us try to keep it that way.",
    "{name} opens the month, {sir}. Every great saga needs a first chapter.",
@@ -2556,6 +2681,13 @@
    "Factures réglées, {sir}. La lumière reste allumée, et ma bonne opinion de vous aussi.",
    "{name}, {sir}. La partie adulte du mois, menée avec dignité.",
    "Payé et classé, {sir}. Les fournisseurs d'électricité peuvent dormir tranquilles."
+  ],
+  "fr.book_bought": [
+   "Splendide, {sir}. Le carnet est à vous pour de bon. Je le relierai de mon plus beau cuir.",
+   "À vous pour de bon, {sir}. La plume revient dans votre main.",
+   "Merci, {sir}. Le carnet est à vous pour de bon ; j'ai lustré la reliure.",
+   "Splendide, {sir}. Payé une fois, à vous pour toujours. Je veillerai à ce qu'il soit bien tenu.",
+   "Bien obligé, {sir}. La plume revient dans votre main, et cette fois elle y reste."
   ],
   "fr.book_new": [
    "Un nouveau carnet : « {name} », {sir}. Pages blanches, grands espoirs.",
@@ -2691,7 +2823,17 @@
    "{name}. Rangé entre « l'essentiel » et « ce qu'on oubliera au fond du placard », {sir}.",
    "Une course responsable, {sir}. J'applaudirais bien, mais j'ai les mains pleines de tickets.",
    "Courses notées, {sir}. Quelque part, une carotte se sent très appréciée.",
-   "{name}, noté. Cuisiner à la maison : le héros discret de tout budget familial, {sir}."
+   "{name}, noté. Cuisiner à la maison : le héros discret de tout budget familial, {sir}.",
+   "{name}, encore, {sir}. La routine est la colonne vertébrale de la civilisation, et du réfrigérateur.",
+   "Comme d'habitude, {sir}. J'aurais pu l'inscrire moi-même, mais je ne me le permettrais pas.",
+   "Du pain, du lait et l'éternel cycle de la vie, {sir}. Noté.",
+   "Encore un passage au magasin, {sir}. Le caddie connaît le chemin par cœur.",
+   "{name}, noté. Rien de scandaleux, rien d'héroïque : juste la noble affaire de se nourrir, {sir}.",
+   "Encore des courses, {sir}. À ce rythme, la caisse va bientôt vous envoyer des cartes de vœux.",
+   "Noté, {sir}. Un ticket parfaitement ordinaire, ce qui, dans mon métier, est un grand compliment.",
+   "{name}. Le réfrigérateur est plein et le registre s'ennuie un peu. Tout va bien, {sir}.",
+   "Même magasin, même panier, même jugement impeccable, {sir}.",
+   "Des provisions, {sir}. Si les tickets portaient l'uniforme, celui-ci serait repassé et impeccable."
   ],
   "fr.hello": [
    "À votre service, {sir}. Nous notons quelque chose, ou nous admirons simplement le registre ?",
@@ -2745,6 +2887,16 @@
   "fr.profile_card": [
    "{count} entrées au registre, {sir}, et pas une d'égarée.",
    "{count} entrées à ce jour, {sir}. Le registre a rarement été aussi bien tenu."
+  ],
+  "fr.purchase_failed": [
+   "La caisse n'a pas tout à fait coopéré, {sir}. On réessaie dans un instant ?",
+   "La caisse a éternué, {sir}. On réessaie dans un instant ?",
+   "L'App Store fait un peu sa timide, {sir}. Un instant de patience, puis on recommence."
+  ],
+  "fr.purchase_restored": [
+   "Votre achat est de retour à sa place, {sir}.",
+   "Tout est en ordre, {sir} : l'App Store s'en souvient, et moi aussi.",
+   "Restauré, {sir}. Je n'oublie jamais un achat ; ce serait fort peu professionnel."
   ],
   "fr.rate_offline": [
    "Je n'avais pas de cours récent sous la main, {sir}, j'ai donc pris celui du {date}.",
@@ -2896,6 +3048,26 @@
    "{name}, {sir}. Une note sucrée dans une symphonie par ailleurs raisonnable.",
    "Noté, {sir}. Le registre aussi est gourmand ; il le cache simplement mieux."
   ],
+  "fr.trial_last_day": [
+   "Le dernier jour gratuit, {sir}. Dès demain ce carnet se repose jusqu'à ce qu'il soit à vous pour de bon ; chaque entrée reste en sûreté.",
+   "C'est le dernier jour gratuit, {sir}. Demain le carnet fait la sieste, chaque inscription bien bordée.",
+   "Dernier jour gratuit, {sir}. Aucune pression ; je me suis simplement raclé la gorge."
+  ],
+  "fr.trial_over": [
+   "La semaine gratuite est terminée, {sir}. Le carnet se repose, tout est en sûreté : lisez-le, copiez-le et exportez-le quand vous voulez.",
+   "La semaine gratuite est terminée, {sir}. Le carnet se repose, il ne boude pas : tout y reste en sécurité et lisible.",
+   "Sept jours, {sir}, et pas un seul de perdu. Le carnet attend désormais patiemment, comme tous les bons carnets."
+  ],
+  "fr.trial_started": [
+   "Sept jours, {sir}, et la plume est à vous. Je garde l'encre au chaud.",
+   "La semaine gratuite commence, {sir}. Écrivez librement, je m'occupe des comptes.",
+   "Sept jours gratuits, {sir}. Profitez-en largement ; je les compterai soigneusement."
+  ],
+  "fr.trial_two_days": [
+   "Il reste deux jours de la semaine gratuite, {sir}. Rien ne presse ; je tiens simplement le calendrier.",
+   "Plus que deux jours gratuits, {sir}. Je le dis comme on parle de la météo : avec légèreté, mais non sans intention.",
+   "Il reste quarante-huit heures d'encre gratuite, {sir}. Faites-en bon usage ; je n'y manquerai pas."
+  ],
   "greeting_afternoon": [
    "Good afternoon, {sir}. The ledger and I have been having a quiet moment.",
    "Afternoon, {sir}. Shall we see what the morning cost us?",
@@ -2950,7 +3122,17 @@
    "{name}. Filed between 'essentials' and 'things we will forget at the back of the cupboard', {sir}.",
    "A responsible errand, {sir}. I would applaud, but my hands are full of receipts.",
    "Provisions logged, {sir}. Somewhere, a carrot is feeling very appreciated.",
-   "{name}, filed. Cooking at home: the quiet hero of every household budget, {sir}."
+   "{name}, filed. Cooking at home: the quiet hero of every household budget, {sir}.",
+   "{name} again, {sir}. Routine is the backbone of civilisation, and of the fridge.",
+   "The usual, {sir}. I could have written this one myself, but I shan't presume.",
+   "Bread, milk and the eternal circle of life, {sir}. Filed.",
+   "Another trip to the shop, {sir}. The trolley knows the way by now.",
+   "{name}, filed. Nothing scandalous, nothing heroic, just the noble business of eating, {sir}.",
+   "Groceries again, {sir}. At this rate the cashier will start sending you Christmas cards.",
+   "Filed, {sir}. A perfectly ordinary receipt, which in my profession is high praise.",
+   "{name}. The fridge is restocked and the ledger is mildly bored. All is well, {sir}.",
+   "Same shop, same basket, same impeccable judgement, {sir}.",
+   "Provisions, {sir}. If receipts wore uniforms, this one would be pressed and spotless."
   ],
   "hello": [
    "At your service, {sir}. Shall we file something, or merely admire the ledger?",
@@ -3017,6 +3199,16 @@
   "profile_card": [
    "{count} entries in the ledger, {sir}, and not one of them mislaid.",
    "{count} entries so far, {sir}. The ledger has rarely been in better order."
+  ],
+  "purchase_failed": [
+   "The till did not quite cooperate, {sir}. Shall we try again in a moment?",
+   "The till sneezed, {sir}. Shall we try again in a moment?",
+   "The App Store is being a little shy, {sir}. A moment's patience, then another go."
+  ],
+  "purchase_restored": [
+   "Your purchase is back where it belongs, {sir}.",
+   "All in order, {sir}: the App Store remembers, and so do I.",
+   "Restored, {sir}. I never forget a purchase; it would be most unprofessional."
   ],
   "rate_offline": [
    "I had no fresh rate to hand, {sir}, so I used the one from {date}.",
@@ -3272,6 +3464,10 @@
    "{name}. Sıkıcı masraflar en cesur olanlardır, {sir}.",
    "Faturalar ödendi, {sir}. Işıklar yanmaya devam ediyor, sizin hakkınızdaki iyi düşüncelerim de."
   ],
+  "tr.book_bought": [
+   "Harika, {sir}. Defter artık sonsuza dek sizin. En güzel deriyle ciltleyeceğim.",
+   "Artık hep sizin, {sir}. Kalem yeniden elinizde."
+  ],
   "tr.book_new": [
    "Yeni bir defter: “{name}”, {sir}. Temiz sayfalar, büyük umutlar.",
    "“{name}” hazır, {sir}. Kendi ellerimle ciltledim."
@@ -3395,6 +3591,13 @@
    "Defterde {count} kayıt var, {sir}, hiçbiri kaybolmadı.",
    "Şimdiye kadar {count} kayıt, {sir}. Defter nadiren bu kadar düzenli olmuştur."
   ],
+  "tr.purchase_failed": [
+   "Kasa pek iş birliği yapmadı, {sir}. Birazdan yeniden deneyelim mi?"
+  ],
+  "tr.purchase_restored": [
+   "Satın alımınız yerine döndü, {sir}.",
+   "Her şey yolunda, {sir}: App Store hatırlıyor, ben de."
+  ],
   "tr.rate_offline": [
    "Elimde güncel bir kur yoktu, {sir}; {date} tarihli kuru kullandım.",
    "Ulaşabildiğim en yeni kur {date} tarihliydi, {sir}; şimdilik onunla idare edeceğiz."
@@ -3516,6 +3719,19 @@
    "{name}. Diş hekimi selam söylüyor, {sir}.",
    "“Küçük mutluluklar” başlığına kaydedildi, {sir}. Gayet saygın bir kategori."
   ],
+  "tr.trial_last_day": [
+   "Son ücretsiz gün, {sir}. Yarından itibaren bu defter, sizin olana dek dinlenecek; her kayıt güvende."
+  ],
+  "tr.trial_over": [
+   "Ücretsiz hafta bitti, {sir}. Defter dinleniyor, her kayıt güvende: dilediğiniz zaman okuyun, kopyalayın, dışa aktarın."
+  ],
+  "tr.trial_started": [
+   "Yedi gün, {sir}, kalem sizde. Mürekkebi ben hazır tutarım.",
+   "Ücretsiz hafta başladı, {sir}. Siz rahatça yazın, hesabı ben tutarım."
+  ],
+  "tr.trial_two_days": [
+   "Ücretsiz haftadan iki gün kaldı, {sir}. Acele yok, ben yalnızca takvimi tutuyorum."
+  ],
   "treats": [
    "{name}, {sir}. A small sweetness. The ledger pretends not to see.",
    "Treats, {sir}. I have filed them discreetly, behind the vegetables.",
@@ -3529,6 +3745,26 @@
    "{name}. The biscuit tin rejoices, {sir}.",
    "{name}, {sir}. A sweet note in an otherwise sensible symphony.",
    "Filed, {sir}. The ledger has a sweet tooth too; it simply hides it better."
+  ],
+  "trial_last_day": [
+   "The last free day, {sir}. From tomorrow this book rests until it is yours for good; every entry stays safe.",
+   "Today is the last free day, {sir}. Tomorrow the book takes a nap, with every entry safely tucked in.",
+   "Final free day, {sir}. No pressure whatsoever; I have merely cleared my throat."
+  ],
+  "trial_over": [
+   "The free week is over, {sir}. The book rests with every entry safe: read, copy and export it whenever you like.",
+   "The free week has ended, {sir}. The book is resting, not sulking: everything inside is safe and readable.",
+   "Seven days, {sir}, and not one of them wasted. The book now waits patiently, as all good books do."
+  ],
+  "trial_started": [
+   "Seven days, {sir}, and the pen is yours. I shall keep the ink warm.",
+   "The free week begins, {sir}. Write freely; I shall do the counting.",
+   "Seven free days, {sir}. Spend them lavishly; I shall count them carefully."
+  ],
+  "trial_two_days": [
+   "Two days of the free week remain, {sir}. No hurry; I merely keep the calendar.",
+   "Two free days left, {sir}. I mention it as one mentions the weather: lightly, but with intent.",
+   "Forty-eight hours of free ink remain, {sir}. Use them well; I certainly shall."
   ],
   "uk.added": [
    "{name} записано, {sir}. Охайно і без жодного осуду.",
@@ -3638,6 +3874,13 @@
    "Рахунки сплачено, {sir}. Світло горить, а моя думка про вас лишається найкращою.",
    "{name}, {sir}. Доросла частина місяця, виконана з гідністю.",
    "Сплачено й записано, {sir}. Комунальники можуть спати спокійно."
+  ],
+  "uk.book_bought": [
+   "Чудово, {sir}. Книга ваша назавжди. Оправлю її в найкращу шкіру.",
+   "Ваша назавжди, {sir}. Перо знову у ваших руках.",
+   "Дякую, {sir}. Книга ваша назавжди; я вже начистив корінець.",
+   "Чудово, {sir}. Сплачено раз — ваше назавжди. Я подбаю, щоб усе було в порядку.",
+   "Щиро вдячний, {sir}. Перо знову у вашій руці, і цього разу назавжди."
   ],
   "uk.book_new": [
    "Нова книга «{name}», {sir}. Чисті сторінки, великі надії.",
@@ -3776,7 +4019,17 @@
    "{name}. Записано десь між «найнеобхіднішим» і «тим, що загубиться в глибині шафи», {sir}.",
    "Відповідальна справа, {sir}. Я б зааплодував, але руки зайняті чеками.",
    "Продукти записано, {sir}. Десь одна морквина зараз почувається дуже цінною.",
-   "{name} записано. Домашня кухня — тихий герой кожного сімейного бюджету, {sir}."
+   "{name} записано. Домашня кухня — тихий герой кожного сімейного бюджету, {sir}.",
+   "Знову {name}, {sir}. Рутина — хребет цивілізації і холодильника.",
+   "Як завжди, {sir}. Я міг би записати це й сам, але не смію.",
+   "Хліб, молоко і вічне коло життя, {sir}. Записано.",
+   "Ще один похід до крамниці, {sir}. Візок уже сам знає дорогу.",
+   "{name} записано. Ні скандалу, ні подвигу — лише шляхетна справа харчування, {sir}.",
+   "Знову продукти, {sir}. Такими темпами на касі почнуть надсилати вам святкові листівки.",
+   "Записано, {sir}. Цілком звичайний чек, а в моїй професії це висока похвала.",
+   "{name}. Холодильник поповнено, книга ледь нудьгує. Усе гаразд, {sir}.",
+   "Та сама крамниця, той самий кошик, той самий бездоганний смак, {sir}.",
+   "Провізія, {sir}. Якби чеки носили уніформу, цей був би випрасуваний і бездоганний."
   ],
   "uk.hello": [
    "До ваших послуг, {sir}. Щось запишемо чи просто помилуємося книгою?",
@@ -3832,6 +4085,16 @@
   "uk.profile_card": [
    "{count} записів у книзі, {sir}, і жоден не загубився.",
    "Уже {count} записів, {sir}. Книга витрат рідко була в кращому порядку."
+  ],
+  "uk.purchase_failed": [
+   "Каса трохи забарилася, {sir}. Спробуймо ще раз за хвилинку?",
+   "Каса чхнула, {sir}. Спробуємо ще раз за хвилинку?",
+   "App Store трохи соромиться, {sir}. Хвилинку терпіння — і ще одна спроба."
+  ],
+  "uk.purchase_restored": [
+   "Вашу покупку повернуто на місце, {sir}.",
+   "Усе гаразд, {sir}: App Store пам'ятає, і я теж.",
+   "Відновлено, {sir}. Я ніколи не забуваю покупок — це було б вкрай непрофесійно."
   ],
   "uk.rate_offline": [
    "Свіжого курсу під рукою не було, {sir}, тож я взяв курс на {date}.",
@@ -3982,6 +4245,26 @@
    "Записано в розділ «маленькі радощі», {sir}. Цілком поважна категорія.",
    "{name}, {sir}. Солодка нота в цілком розважливій симфонії.",
    "Записано, {sir}. Книга теж ласунка, просто краще це приховує."
+  ],
+  "uk.trial_last_day": [
+   "Останній безкоштовний день, {sir}. Від завтра ця книга відпочиває, доки не стане вашою назавжди; кожен запис збережено.",
+   "Сьогодні останній безкоштовний день, {sir}. Завтра книга задрімає, а кожен запис буде дбайливо вкритий ковдрою.",
+   "Останній безкоштовний день, {sir}. Жодного тиску; я лише ледь чутно кашлянув."
+  ],
+  "uk.trial_over": [
+   "Безкоштовний тиждень минув, {sir}. Книга відпочиває, усі записи цілі: переглядайте, копіюйте й експортуйте коли завгодно.",
+   "Безкоштовний тиждень скінчився, {sir}. Книга відпочиває, а не ображається: усе всередині ціле й доступне для читання.",
+   "Сім днів, {sir}, і жодного змарнованого. Тепер книга терпляче чекає, як і годиться добрим книгам."
+  ],
+  "uk.trial_started": [
+   "Сім днів, {sir}, і перо ваше. Я стежитиму, щоб чорнило не висохло.",
+   "Безкоштовний тиждень почався, {sir}. Пишіть вільно, а рахувати буду я.",
+   "Сім безкоштовних днів, {sir}. Витрачайте їх щедро, а я лічитиму їх ретельно."
+  ],
+  "uk.trial_two_days": [
+   "Від безкоштовного тижня лишилося два дні, {sir}. Без поспіху, я лише стежу за календарем.",
+   "Лишилося два безкоштовні дні, {sir}. Кажу це так, як кажуть про погоду: легко, але не без натяку.",
+   "Лишилося сорок вісім годин безкоштовного чорнила, {sir}. Використайте їх з толком, я вже точно використаю."
   ]
  },
  "words": {

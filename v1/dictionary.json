@@ -1628,6 +1628,9 @@
   "amazon": {
    "category": "other"
   },
+  "apfel gala": {
+   "category": "food"
+  },
   "apfel pink lady": {
    "category": "food",
    "tags": [
@@ -2178,6 +2181,9 @@
   "gruener tee": {
    "category": "food"
   },
+  "gugelhupf marmor": {
+   "category": "food"
+  },
   "gurken": {
    "category": "food"
   },
@@ -2437,6 +2443,9 @@
   "kinder riegel 10": {
    "category": "sweets"
   },
+  "kinder-party haribo tropi fru": {
+   "category": "sweets"
+  },
   "kindergarten": {
    "category": "commitments"
   },
@@ -2525,6 +2534,12 @@
    "tags": [
     "frozen"
    ]
+  },
+  "koch-sahne 15% 2 stk paprika geraeuch": {
+   "category": "household"
+  },
+  "koriander gem knorr fix carbo pico-balla weiss": {
+   "category": "food"
   },
   "kpur h brustfilet": {
    "category": "food",
@@ -2618,6 +2633,9 @@
     "vegetables"
    ]
   },
+  "mini pfannkuchen": {
+   "category": "snacks"
+  },
   "morbier adc": {
    "category": "food"
   },
@@ -2641,6 +2659,9 @@
   },
   "mönch neih": {
    "category": "alcohol"
+  },
+  "nesquik schoko": {
+   "category": "sweets"
   },
   "nessmer earl grey": {
    "category": "food",
@@ -3053,6 +3074,9 @@
   },
   "оренда": {
    "category": "commitments"
+  },
+  "пʼяна вишня": {
+   "category": "sweets"
   },
   "пенсійне": {
    "category": "commitments"
