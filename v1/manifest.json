@@ -7,14 +7,14 @@
    "version": 2
   },
   "dictionary.json": {
-   "bytes": 49769,
-   "sha256": "e18281b60e72445d67ebc7662ae1f538999096a0fc2906d13e24767a3241777b",
-   "version": 16
+   "bytes": 75492,
+   "sha256": "f96d64af67ffa200d993ad9df942cfcc7386337e88f3116033f5de87a0dda13d",
+   "version": 20
   },
   "phrases.json": {
-   "bytes": 270219,
-   "sha256": "9a1980b8c823ac903d39b03a494fd8f6ebe34d92af78a9847d19d0c47ce1f46e",
-   "version": 30
+   "bytes": 278404,
+   "sha256": "ee6106807aa14e8282f0ebb49f7896a4a4940839c7e45148ee3d24761d1bb6a0",
+   "version": 32
   },
   "receipt-rules.json": {
    "bytes": 18059,
