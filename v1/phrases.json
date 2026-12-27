@@ -103,10 +103,6 @@
    "سعر {name} صار {amount}، {sir}. يا للجرأة.",
    "من الآن {amount} لـ{name}، {sir}. سأطلب تبريرًا مكتوبًا."
   ],
-  "ar.regular_saved": [
-   "سُجّل في المفكرة، {sir}. وعلى عكس البعض، لا أنسى الدفع أبدًا.",
-   "حسنًا جدًا، {sir}. في ذلك اليوم سأتنحنح بلطف."
-  ],
   "bar": [
    "{name}, {sir}. Purely a cultural visit, I am sure.",
    "A night out, {sir}. The ledger wants to hear all about it tomorrow."
@@ -139,6 +135,18 @@
    "Ah, {name}. What happens in {name} stays in {name}, {sir}.",
    "{name}, {sir}. Different book, same raised eyebrow.",
    "Opening {name}. The other books are pretending not to be jealous, {sir}."
+  ],
+  "cat_gifts": [
+   "{name}, {sir}. A gift, or an apology? The ledger does not ask. The butler wonders.",
+   "A present, {sir}. Shall I prepare the 'oh, it was nothing' face? The ledger says it was something.",
+   "{name}. Bought well before the last minute, I trust, {sir}. I jest, of course.",
+   "Another gift, {sir}. At this rate people will start remembering your birthday too."
+  ],
+  "cat_recreation": [
+   "{name}, {sir}. Relaxation, now with a price tag. Please unwind efficiently.",
+   "Off to have fun, {sir}? I shall stay here with the numbers. No, no, do go. We are fine.",
+   "{name}. You rest, I count, {sir}. We each have our idea of a good time.",
+   "Recreation, {sir}. The sofa was free, but I admire the ambition."
   ],
   "cat_subscriptions": [
    "{name} again, {sir}. It renews more faithfully than most friendships.",
@@ -225,6 +233,18 @@
    "„{name}“, {sir}. Anderes Buch, dieselbe hochgezogene Augenbraue.",
    "„{name}“ ist offen. Die anderen Bücher tun so, als wären sie nicht eifersüchtig, {sir}."
   ],
+  "de.cat_gifts": [
+   "{name}, {sir}. Ein Geschenk oder eine Entschuldigung? Das Kassenbuch fragt nicht. Der Butler grübelt.",
+   "Ein Geschenk, {sir}. Üben wir schon das „Ach, nur eine Kleinigkeit“? Das Kassenbuch widerspricht.",
+   "{name}. Gewiss lange vor der letzten Minute gekauft, {sir}. Ich scherze natürlich.",
+   "Noch ein Geschenk, {sir}. So weiter, und man merkt sich auch Ihren Geburtstag."
+  ],
+  "de.cat_recreation": [
+   "{name}, {sir}. Entspannung, jetzt mit Preisschild. Bitte effizient ausruhen.",
+   "Sie gehen sich vergnügen, {sir}? Ich bleibe hier bei den Zahlen. Nein, nein, gehen Sie nur. Uns geht es gut.",
+   "{name}. Sie ruhen, ich rechne, {sir}. Jeder hat seine Vorstellung von einem schönen Abend.",
+   "Erholung, {sir}. Das Sofa wäre gratis gewesen, aber ich bewundere den Ehrgeiz."
+  ],
   "de.cat_subscriptions": [
    "Schon wieder {name}, {sir}. Verlängert sich treuer als manche Freundschaft.",
    "{name}, {sir}. Ein Abo: die Kunst, für Vergessenes zu bezahlen.",
@@ -275,6 +295,16 @@
    "Einkaufen um Mitternacht, {sir}. Kühn. Das Kassenbuch ist schon im Schlafanzug, aber beeindruckt.",
    "{name} um diese Uhrzeit, {sir}? Das Kassenbuch lag schon im Bett, ist aber für Sie aufgestanden."
   ],
+  "de.made_category": [
+   "{name}: eine ganz neue Art, Geld auszugeben, {sir}, nun amtlich sortiert.",
+   "Eine Kategorie namens {name}, {sir}. Wenn ein Hobby eine eigene Schublade bekommt, ist es ernst.",
+   "{name}, {sir}. Noch leer. Ich gebe dem Ganzen Zeit bis zum Wochenende."
+  ],
+  "de.made_subcategory": [
+   "{name}, {sir}. Eine Unterkategorie! Noch ein Schritt, und wir sortieren die Löffel alphabetisch.",
+   "Unterkategorie {name}, {sir}. Andere sammeln Briefmarken. Wir sammeln Schubladen.",
+   "{name}. So genau, {sir}, dass ich einen feineren Stift brauche."
+  ],
   "de.many": [
    "{count} Positionen, {sir}. Halbe Sachen sind nicht Ihr Ding, oder?",
    "{names} und Freunde, {sir}. Eine ordentliche Gästeliste. Alle sitzen."
@@ -297,6 +327,16 @@
    "{name}, {sir}. Verbucht. Den Karton hebe ich auf, man weiß ja nie.",
    "Bei {name} in Hausschuhen eingekauft, {sir}. Sehr modern. Sehr verbucht."
   ],
+  "de.produce_back": [
+   "{name}, zurück im Kühlschrank, {sir}. An das letzte Mal erinnern wir uns gut. Vor allem am Geruch.",
+   "So, {name}: eine zweite Chance. Wollen wir es diesmal mit Essen versuchen, {sir}?",
+   "{name}, {sir}. Beim letzten Mal wurde im Gemüsefach Archäologie daraus."
+  ],
+  "de.produce_new": [
+   "{name}, {sir}. Ein Debüt! Möge die Karriere länger dauern als die einer Tüte Salat.",
+   "{name}, zum ersten Mal. Haben wir ein Rezept, {sir}, oder nur Ehrgeiz?",
+   "{name}, neu im Kühlschrank. Bitte vorne einräumen, {sir}. Von hinten ist noch niemand zurückgekehrt."
+  ],
   "de.regular_due": [
    "{name} steht vor der Tür, {sir}, und möchte {amount}. Hereinlassen?",
    "Heute erwartet {name} {amount}, {sir}. Pünktlich wie das Finanzamt.",
@@ -311,10 +351,6 @@
    "Der Preis für {name} liegt jetzt bei {amount}, {sir}. Mutig.",
    "Ab jetzt {amount} für {name}, {sir}. Ich verlange eine schriftliche Begründung."
   ],
-  "de.regular_saved": [
-   "Im Kalender notiert, {sir}. Anders als manche vergesse ich nie zu zahlen.",
-   "Sehr wohl, {sir}. Am Tag räuspere ich mich diskret."
-  ],
   "de.stats_spendy": [
    "{percent} % mehr gegenüber {previous}, {sir}. Ein lebhafter Zeitraum. Das Kassenbuch musste sich setzen.",
    "Plus {percent} % gegenüber {previous}, {sir}. Kein Urteil. Na ja, ein klitzekleines."
@@ -326,6 +362,20 @@
   "de.stats_thrifty": [
    "{percent} % weniger gegenüber {previous}, {sir}. Ich habe einen kleinen Pokal poliert.",
    "Minus {percent} % gegenüber {previous}. Die Geldbörse tanzt ein bisschen, {sir}."
+  ],
+  "de.sub_cancelled": [
+   "{name}: gekündigt. Ein kluger Zug, {sir}, sofern es Sie nicht zu pirrratigen Torrrheiten zieht.",
+   "Auf Wiedersehen, {name}. Bis zum Abend kommt eine „Wir vermissen Sie“-Mail, {sir}. Bleiben Sie stark.",
+   "{name}: gekündigt, {sir}. Ich gebe dem Ganzen Zeit bis zur nächsten Staffel.",
+   "{name} ist also Geschichte. Sie haben den Kündigungsknopf gefunden, {sir}? Der ist sonst besser versteckt als das Tafelsilber."
+  ],
+  "de.tip_control": [
+   "Sie könnten mich vom Sperrbildschirm aus rufen, {sir}. Eine Taste im Kontrollzentrum, wie ein Glöckchen für den Butler. Auf ein Glöckchen warte ich seit Beginn meiner Laufbahn.",
+   "Wussten Sie, {sir}, dass ich Ausgaben notiere, ohne dass die App aufgeht? Kontrollzentrum, eine Taste. Neben der Taschenlampe mache ich eine blendende Figur. Kein Druck."
+  ],
+  "de.tip_widget": [
+   "App auf, App zu, {sir}. Meine armen Scharniere. Es gäbe da übrigens ein Widget. Kein Druck. Ich seufze nur hörbar.",
+   "Schon mehrere Einträge, {sir}! Ihr Daumen hat ein Widget verdient und ich einen Platz auf dem Home-Bildschirm. Nur ein Vorschlag. Ich schmolle dann leise."
   ],
   "de.treats": [
    "{name}, {sir}. Rein zur Erforschung des Glücks, nehme ich an.",
@@ -419,6 +469,18 @@
    "«{name}», {sir}. Otro libro, la misma ceja levantada.",
    "Abro «{name}». Los demás libros fingen no tener celos, {sir}."
   ],
+  "es.cat_gifts": [
+   "{name}, {sir}. ¿Un regalo o una disculpa? El libro no pregunta. El mayordomo cavila.",
+   "Un regalo, {sir}. ¿Ensayamos el «no es nada, un detallito»? El libro opina otra cosa.",
+   "{name}. Comprado mucho antes del último minuto, sin duda, {sir}. Bromeo, claro.",
+   "Otro regalo, {sir}. A este paso hasta recordarán su cumpleaños."
+  ],
+  "es.cat_recreation": [
+   "{name}, {sir}. Relajación, ahora con precio. Descanse con eficiencia, por favor.",
+   "¿A divertirse, {sir}? Yo me quedo aquí con los números. No, no, vaya. Estamos bien.",
+   "{name}. Usted descansa, yo cuento, {sir}. Cada cual se divierte a su manera.",
+   "Descanso, {sir}. El sofá era gratis, pero admiro la ambición."
+  ],
   "es.cat_subscriptions": [
    "{name} otra vez, {sir}. Se renueva con más fidelidad que muchas amistades.",
    "{name}, {sir}. Una suscripción: el arte de pagar por lo olvidado.",
@@ -469,6 +531,16 @@
    "Compras a medianoche, {sir}. Qué valor. El libro ya está en pijama, pero impresionado.",
    "¿{name} a estas horas, {sir}? El libro ya estaba en la cama, pero se ha levantado por usted."
   ],
+  "es.made_category": [
+   "{name}: una forma totalmente nueva de gastar dinero, {sir}, ahora oficialmente ordenada.",
+   "Una categoría llamada {name}, {sir}. Cuando una afición tiene cajón propio, la cosa va en serio.",
+   "{name}, {sir}. Vacía por ahora. Le doy hasta el fin de semana."
+  ],
+  "es.made_subcategory": [
+   "{name}, {sir}. ¡Una subcategoría! Un paso más y ordenamos las cucharas por orden alfabético.",
+   "Subcategoría {name}, {sir}. Hay quien colecciona sellos. Nosotros, cajones.",
+   "{name}. Tan específico, {sir}, que necesitaré una pluma más fina."
+  ],
   "es.many": [
    "{count} líneas, {sir}. Lo suyo no son las medias tintas, ¿verdad?",
    "{names} y compañía, {sir}. Menuda lista de invitados. Todos sentados."
@@ -491,6 +563,16 @@
    "{name}, {sir}. Apuntado. La caja me la quedo, nunca se sabe.",
    "Comprado en {name} en zapatillas, {sir}. Muy moderno. Muy apuntado."
   ],
+  "es.produce_back": [
+   "{name}, de nuevo en la nevera, {sir}. De la última vez aún guardamos recuerdo. Sobre todo olfativo.",
+   "Vaya, {name}: una segunda oportunidad. ¿Y si esta vez probamos a comerlo, {sir}?",
+   "{name}, {sir}. La última vez, el cajón de las verduras lo convirtió en arqueología."
+  ],
+  "es.produce_new": [
+   "{name}, {sir}. ¡Un debut! Que la carrera dure más que la de una bolsa de ensalada.",
+   "{name}, por primera vez. ¿Tenemos receta, {sir}, o solo ambición?",
+   "{name}: novedad en la nevera. En el estante de delante, por favor, {sir}. Del fondo no vuelve nadie."
+  ],
   "es.regular_due": [
    "{name} está en la puerta, {sir}, y pide {amount}. ¿Le dejo pasar?",
    "Hoy {name} espera {amount}, {sir}. Puntual como Hacienda.",
@@ -505,10 +587,6 @@
    "El precio de {name} es ahora {amount}, {sir}. Qué atrevimiento.",
    "A partir de ahora, {amount} para {name}, {sir}. Pediré una justificación por escrito."
   ],
-  "es.regular_saved": [
-   "Anotado en la agenda, {sir}. A diferencia de otros, yo nunca olvido pagar.",
-   "Muy bien, {sir}. Ese día carraspearé con discreción."
-  ],
   "es.stats_spendy": [
    "Un {percent} % más en comparación con {previous}, {sir}. Un periodo animado. El libro ha tenido que sentarse.",
    "Un {percent} % más en comparación con {previous}, {sir}. Sin juzgar. Bueno, una pizca."
@@ -520,6 +598,20 @@
   "es.stats_thrifty": [
    "Un {percent} % menos en comparación con {previous}, {sir}. He pulido un trofeo pequeñito.",
    "Un {percent} % menos en comparación con {previous}. La cartera está bailando un poco, {sir}."
+  ],
+  "es.sub_cancelled": [
+   "{name}: suscripción cancelada. Una jugada inteligente, {sir}, salvo que le tiren las tendencias pirrratas y torrrrenciales.",
+   "Hasta la vista, {name}. Antes de la cena llegará un correo de «le echamos de menos», {sir}. Sea fuerte.",
+   "{name}: suscripción cancelada, {sir}. Le doy hasta la próxima temporada de algo.",
+   "Así que {name} ya es historia. ¿Encontró el botón de cancelar, {sir}? Suelen esconderlo mejor que la plata."
+  ],
+  "es.tip_control": [
+   "Podría llamarme desde la pantalla bloqueada, {sir}. Un botón en el Centro de control, como una campanilla para el mayordomo. Llevo toda mi carrera esperando una campanilla.",
+   "¿Sabía, {sir}, que puedo anotar gastos sin que se abra la app? Centro de control, un botón. Junto a la linterna quedo de lo más elegante. Sin compromiso."
+  ],
+  "es.tip_widget": [
+   "Abrir la app, cerrar la app, {sir}. Mis pobres bisagras. Hay un widget, por cierto. No insisto. Solo suspiro de forma audible.",
+   "¡Ya van varias anotaciones, {sir}! Su pulgar merece un widget, y yo, un sitio en la pantalla de inicio. Es solo una sugerencia. Me enfurruñaré en silencio."
   ],
   "es.treats": [
    "{name}, {sir}. Pura investigación sobre la felicidad, supongo.",
@@ -542,6 +634,18 @@
    "« {name} », {sir}. Autre carnet, même sourcil levé.",
    "J'ouvre « {name} ». Les autres carnets font semblant de ne pas être jaloux, {sir}."
   ],
+  "fr.cat_gifts": [
+   "{name}, {sir}. Un cadeau ou des excuses ? Le registre ne demande rien. Le majordome s'interroge.",
+   "Un cadeau, {sir}. Répétons-nous le « oh, trois fois rien » ? Le registre n'est pas de cet avis.",
+   "{name}. Acheté bien avant la dernière minute, sans aucun doute, {sir}. Je plaisante, bien sûr.",
+   "Encore un cadeau, {sir}. À ce rythme, on finira par se souvenir aussi de votre anniversaire."
+  ],
+  "fr.cat_recreation": [
+   "{name}, {sir}. La détente, désormais avec un prix. Reposez-vous efficacement, je vous prie.",
+   "Vous partez vous amuser, {sir} ? Je reste ici avec les chiffres. Non, non, allez-y. Tout va bien.",
+   "{name}. Vous vous reposez, je compte, {sir}. À chacun son idée d'une bonne soirée.",
+   "Des loisirs, {sir}. Le canapé était gratuit, mais j'admire l'ambition."
+  ],
   "fr.cat_subscriptions": [
    "Encore {name}, {sir}. Un abonnement plus fidèle que bien des amitiés.",
    "{name}, {sir}. Un abonnement : l'art de payer ce qu'on a oublié.",
@@ -558,6 +662,16 @@
    "Les chiffres sont sous protection des témoins, {sir}.",
    "Montants masqués, {sir}. Si quelqu'un demande : nous sommes très riches. Ou très modestes.",
    "Les chiffres sont passés en mission secrète, {sir}. Imperméable et chapeau compris."
+  ],
+  "fr.made_category": [
+   "{name} : une toute nouvelle façon de dépenser, {sir}, désormais officiellement rangée.",
+   "Une catégorie nommée {name}, {sir}. Quand un passe-temps a son propre tiroir, c'est sérieux.",
+   "{name}, {sir}. Vide pour l'instant. Je lui donne jusqu'au week-end."
+  ],
+  "fr.made_subcategory": [
+   "{name}, {sir}. Une sous-catégorie ! Encore un pas, et nous rangeons les cuillères par ordre alphabétique.",
+   "Sous-catégorie {name}, {sir}. Certains collectionnent les timbres. Nous, les tiroirs.",
+   "{name}. Si précis, {sir}, qu'il me faudra une plume plus fine."
   ],
   "fr.moved": [
    "En route pour « {name} », {sir}. Sans questions. Bon, une seule.",
@@ -577,6 +691,16 @@
    "{name}, {sir}. Noté. Je garde le carton, on ne sait jamais.",
    "Acheté chez {name} en pantoufles, {sir}. Très moderne. Très noté."
   ],
+  "fr.produce_back": [
+   "{name}, de retour au réfrigérateur, {sir}. La dernière fois reste dans les mémoires. Surtout olfactives.",
+   "Tiens, {name} : une seconde chance. Et si, cette fois, nous passions à table, {sir} ?",
+   "{name}, {sir}. La dernière fois, le bac à légumes en a fait de l'archéologie."
+  ],
+  "fr.produce_new": [
+   "{name}, {sir}. Des débuts ! Puisse la carrière durer plus longtemps que celle d'un sachet de salade.",
+   "{name}, pour la première fois. Avons-nous une recette, {sir}, ou seulement de l'ambition ?",
+   "{name}, du nouveau au réfrigérateur. Sur l'étagère de devant, je vous prie, {sir}. Du fond, nul ne revient."
+  ],
   "fr.regular_due": [
    "{name} est à la porte, {sir}, et réclame {amount}. Je fais entrer ?",
    "Aujourd'hui, {name} attend {amount}, {sir}. Avec la ponctualité du fisc.",
@@ -591,9 +715,19 @@
    "Le prix de {name} passe à {amount}, {sir}. Quel culot.",
    "Désormais {amount} pour {name}, {sir}. J'exigerai une justification écrite."
   ],
-  "fr.regular_saved": [
-   "Noté dans l'agenda, {sir}. Contrairement à certains, je n'oublie jamais de payer.",
-   "Très bien, {sir}. Le jour venu, je me racle discrètement la gorge."
+  "fr.sub_cancelled": [
+   "{name} : abonnement résilié. Bien joué, {sir}, à moins d'un penchant pour les tendances pirrrates et les torrrents.",
+   "Au revoir, {name}. Un e-mail « vous nous manquez » arrivera avant le dîner, {sir}. Tenez bon.",
+   "{name} : abonnement résilié, {sir}. Je donne à cette décision jusqu'à la prochaine saison.",
+   "{name}, c'est donc fini. Vous avez trouvé le bouton « résilier », {sir} ? On le cache d'ordinaire mieux que l'argenterie."
+  ],
+  "fr.tip_control": [
+   "Vous pourriez me sonner depuis l'écran verrouillé, {sir}. Un bouton dans le centre de contrôle, comme une clochette pour le majordome. J'attends une clochette depuis mes débuts.",
+   "Le saviez-vous, {sir} ? Je note les dépenses sans même que l'app s'ouvre. Centre de contrôle, un bouton. À côté de la lampe torche, j'ai fière allure. Sans obligation."
+  ],
+  "fr.tip_widget": [
+   "Ouvrir l'app, fermer l'app, {sir}. Mes pauvres charnières. Il y a un widget, soit dit en passant. Je n'insiste pas. Je soupire, c'est tout.",
+   "Déjà plusieurs dépenses, {sir} ! Votre pouce mérite un widget, et moi, une place sur l'écran d'accueil. Simple suggestion. Je bouderai en silence."
   ],
   "greeting_afternoon": [
    "Good afternoon, {sir}. The morning's purchases have been gossiping in the ledger.",
@@ -620,6 +754,16 @@
    "Midnight shopping, {sir}. Bold. The ledger is in its pyjamas, but it is impressed.",
    "{name} at this hour, {sir}? The ledger was in bed, but it got up for you."
   ],
+  "made_category": [
+   "{name}: a whole new way to spend money, {sir}, now officially organised.",
+   "A category called {name}, {sir}. When a hobby gets its own drawer, it is serious.",
+   "{name}, {sir}. Empty for now. I give it until the weekend."
+  ],
+  "made_subcategory": [
+   "{name}, {sir}. A subcategory! We are one step away from alphabetising the spoons.",
+   "Subcategory {name}, {sir}. Some people collect stamps. We collect drawers.",
+   "{name}. So specific, {sir}, that I shall need a smaller pen."
+  ],
   "many": [
    "{count} lines, {sir}. You do not do things by halves, do you?",
    "{names} and friends, {sir}. Quite the guest list. All seated."
@@ -642,6 +786,16 @@
    "{name}, {sir}. Filed. I shall keep the box; one never knows.",
    "Bought from {name} in slippers, {sir}. Very modern. Very recorded."
   ],
+  "produce_back": [
+   "{name}, back in the fridge, {sir}. The predecessor is still remembered. Mostly by smell.",
+   "So, {name}: a second chance. This time, {sir}, shall we try eating it?",
+   "{name}, {sir}. The last one entered the vegetable drawer and became archaeology."
+  ],
+  "produce_new": [
+   "{name}, {sir}. A debut! May the career last longer than the average salad bag.",
+   "First time for {name}. Do we have a recipe, {sir}, or merely ambition?",
+   "{name}, new in the fridge. The front shelf, please, {sir}. Nobody returns from the back."
+  ],
   "regular_due": [
    "{name} is at the door, {sir}, asking for {amount}. Shall I let it in?",
    "Today {name} expects {amount}, {sir}. Punctual as the tax office.",
@@ -656,10 +810,6 @@
    "The price of {name} is now {amount}, {sir}. Bold.",
    "{amount} for {name} from now on, {sir}. I shall request a written explanation."
   ],
-  "regular_saved": [
-   "Noted in the diary, {sir}. Unlike some, I never forget to pay.",
-   "Very good, {sir}. On the day I shall clear my throat discreetly."
-  ],
   "stats_spendy": [
    "{percent}% more than {previous}, {sir}. A lively period. The ledger needed a sit-down.",
    "Up {percent}% on {previous}, {sir}. No judgement. Well, a smidge."
@@ -671,6 +821,20 @@
   "stats_thrifty": [
    "{percent}% less than {previous}, {sir}. I have polished a tiny trophy.",
    "Down {percent}% on {previous}. The wallet is doing a little dance, {sir}."
+  ],
+  "sub_cancelled": [
+   "{name}, cancelled. A wise, smart move, {sir}, unless you are leaning towards some pirrraty tarrrends.",
+   "Goodbye, {name}. Expect a 'we miss you' e-mail by teatime, {sir}. Stay strong.",
+   "{name}: cancelled, {sir}. I give it until the next season of something.",
+   "So {name} is gone. You found the cancel button, {sir}? They usually hide it better than the silver."
+  ],
+  "tip_control": [
+   "You could summon me from the lock screen, {sir}. One button in Control Center, like a bell for the butler. I have waited my whole career for a bell.",
+   "Did you know, {sir}, that I can file expenses without the app even opening? Control Center, one button. I look dashing next to the torch. No pressure."
+  ],
+  "tip_widget": [
+   "All this opening and closing of the app, {sir}. My poor hinges. There is a widget, you know. No pressure. I merely sigh audibly.",
+   "Several entries already, {sir}! Your thumb deserves a widget, and I deserve a place on the Home Screen. Purely a suggestion. I shall sulk in silence."
   ],
   "tr.book_new": [
    "“{name}”, {sir}. Yepyeni bir defter. Başına geleceklerden habersiz.",
@@ -731,10 +895,6 @@
    "{name} artık {amount} istiyor, {sir}. Enflasyonun da mizah anlayışı var.",
    "{name} fiyatı artık {amount}, {sir}. Ne cesaret.",
    "Bundan sonra {name} için {amount}, {sir}. Yazılı bir açıklama isteyeceğim."
-  ],
-  "tr.regular_saved": [
-   "Ajandaya yazıldı, {sir}. Bazılarının aksine ben ödemeyi hiç unutmam.",
-   "Pekâlâ, {sir}. O gün kibarca boğazımı temizleyeceğim."
   ],
   "treats": [
    "{name}, {sir}. Purely for research into happiness, I assume.",
@@ -817,6 +977,18 @@
    "«{name}», {sir}. Інша книга — та сама піднята брова.",
    "Відкриваю «{name}». Інші книги вдають, що не ревнують, {sir}."
   ],
+  "uk.cat_gifts": [
+   "{name}, {sir}. Подарунок чи вибачення? Книга не питає. Дворецький замислився.",
+   "Подарунок, {sir}. Готуємо обличчя «та що ви, дрібничка»? Книга каже, що не дрібничка.",
+   "{name}. Куплено, звісно, задовго до останньої хвилини, {sir}. Жартую, ясна річ.",
+   "Ще один подарунок, {sir}. Такими темпами й про ваш день народження почнуть пам'ятати."
+  ],
+  "uk.cat_recreation": [
+   "{name}, {sir}. Розслаблення, тепер із цінником. Прошу відпочивати ефективно.",
+   "Ідете розважатися, {sir}? А я лишуся тут із цифрами. Ні-ні, ідіть. Нам добре.",
+   "{name}. Ви відпочиваєте, я рахую, {sir}. У кожного своє уявлення про гарний вечір.",
+   "Відпочинок, {sir}. Диван був безкоштовний, але амбіції поважаю."
+  ],
   "uk.cat_subscriptions": [
    "Знову {name}, {sir}. Поновлюється вірніше за більшість дружб.",
    "{name}, {sir}. Підписка — мистецтво платити за те, про що забули.",
@@ -867,6 +1039,16 @@
    "Покупки опівночі, {sir}. Сміливо. Книга вже в піжамі, але вражена.",
    "{name} о такій порі, {sir}? Книга вже спала, але встала заради вас."
   ],
+  "uk.made_category": [
+   "{name}: цілком новий спосіб витрачати гроші, {sir}, тепер офіційно впорядкований.",
+   "Категорія «{name}», {sir}. Коли захоплення отримує власну шухляду, це вже серйозно.",
+   "{name}, {sir}. Поки що порожньо. Даю час до вихідних."
+  ],
+  "uk.made_subcategory": [
+   "{name}, {sir}. Підкатегорія! Ще крок — і розкладатимемо ложки за абеткою.",
+   "Підкатегорія «{name}», {sir}. Хтось збирає марки. Ми збираємо шухляди.",
+   "{name}. Так детально, {sir}, що мені знадобиться тонше перо."
+  ],
   "uk.many": [
    "{count} рядків, {sir}. Ви не любите робити щось наполовину, правда?",
    "{names} і друзі, {sir}. Ціла гостина. Усіх розсадив."
@@ -889,6 +1071,16 @@
    "{name}, {sir}. Записано. Коробку я залишу — мало що.",
    "Покупка з {name} у капцях, {sir}. Дуже сучасно. І дуже записано."
   ],
+  "uk.produce_back": [
+   "{name}: знову в холодильнику, {sir}. Попередників ми пам'ятаємо. Здебільшого за запахом.",
+   "Отже, {name}: другий шанс. Може, {sir}, цього разу спробуємо з'їсти?",
+   "{name}, {sir}. Минулого разу шухляда для овочів перетворила це на археологію."
+  ],
+  "uk.produce_new": [
+   "{name}, {sir}. Дебют! Бажаю довшої кар'єри, ніж у пакета салату.",
+   "{name}: перший раз. Маємо рецепт, {sir}, чи поки що лише амбіції?",
+   "{name}: новенькі в холодильнику. Прошу на передню полицю, {sir}. Із задньої ще ніхто не повертався."
+  ],
   "uk.regular_due": [
    "{name} стоїть під дверима, {sir}, і просить {amount}. Впустити?",
    "Сьогодні {name} чекає {amount}, {sir}. Пунктуально, як податкова.",
@@ -903,10 +1095,6 @@
    "Ціна на {name} тепер {amount}, {sir}. Сміливо.",
    "Відтепер {amount} за {name}, {sir}. Попрошу пояснювальну записку."
   ],
-  "uk.regular_saved": [
-   "Записав у щоденник, {sir}. На відміну від декого, я ніколи не забуваю платити.",
-   "Чудово, {sir}. Того дня я делікатно покашляю."
-  ],
   "uk.stats_spendy": [
    "На {percent}% більше порівняно з {previous}, {sir}. Жвавий період. Книзі довелося присісти.",
    "Плюс {percent}% порівняно з {previous}, {sir}. Без осуду. Ну, хіба крапельку."
@@ -918,6 +1106,20 @@
   "uk.stats_thrifty": [
    "На {percent}% менше порівняно з {previous}, {sir}. Я начистив маленький кубок.",
    "Мінус {percent}% порівняно з {previous}. Гаманець аж пританцьовує, {sir}."
+  ],
+  "uk.sub_cancelled": [
+   "{name}: скасовано. Мудрий хід, {sir}, якщо тільки вас не вабить щось піррратське й торррентове.",
+   "Бувай, {name}. До вечора чекайте листа «ми сумуємо», {sir}. Тримайтеся.",
+   "{name}: скасовано, {sir}. Даю цьому рішенню час до нового сезону чогось цікавого.",
+   "Отже, {name} більше не з нами. Кнопку «скасувати» знайдено, {sir}? Зазвичай її ховають краще за фамільне срібло."
+  ],
+  "uk.tip_control": [
+   "Мене можна викликати із заблокованого екрана, {sir}. Одна кнопка в Центрі керування, наче дзвіночок для дворецького. Я чекав на дзвіночок усю кар'єру.",
+   "А чи знаєте ви, {sir}, що я записую витрати, навіть не відкриваючи застосунку? Центр керування, одна кнопка. Поруч із ліхтариком маю шляхетний вигляд. Без тиску."
+  ],
+  "uk.tip_widget": [
+   "Застосунок відкрити, застосунок закрити, {sir}. Бідні мої завіси. Між іншим, є віджет. Я не тисну. Просто голосно зітхаю.",
+   "Уже кілька записів, {sir}! Ваш палець заслужив на віджет, а я — на місце на головному екрані. Це лише пропозиція. Ображатимуся мовчки."
   ],
   "uk.treats": [
    "{name}, {sir}. Суто для дослідження щастя, я так розумію.",
@@ -1158,6 +1360,17 @@
    "«{name}»، {sir}. سأبقيه منفصلًا عن غيره تمامًا.",
    "دفتر مختلف، والعناية نفسها. «{name}» جاهز."
   ],
+  "ar.cat_gifts": [
+   "{name}، {sir}. هدية! الكرم هو المصروف الوحيد الذي يزداد جمالًا مع الأيام.",
+   "هدية، {sir}. سأحفظ السر، لكن الدفتر يعرف السعر للأسف.",
+   "هدايا، {sir}. ورق التغليف يعيش أربع ثوانٍ، ولكن يا لها من ثوانٍ.",
+   "هدية، {sir}. وإن كانت لحضرتكم، فأنا لم أرَ شيئًا."
+  ],
+  "ar.cat_recreation": [
+   "{name}، {sir}. فن الراحة، ومع إيصال أيضًا.",
+   "استراحة، {sir}. الاستثمار الوحيد الذي يدفع أرباحه قيلولة.",
+   "{name}. لكم الراحة ولي الحساب، {sir}. ولكلٍّ متعته."
+  ],
   "ar.confused": [
    "عذرًا، {sir}، شرد ذهني قليلًا. يمكن كتابة «قهوة 3» للتسجيل، أو «كم على البقالة؟» للسؤال.",
    "لستُ متأكدًا أنني فهمت، {sir}. مبلغ مثل «خبز 2,20» أسجّله، وسؤال مثل «كم هذا الشهر؟» أجيب عنه.",
@@ -1240,6 +1453,16 @@
    "{name}، سُجّل على ضوء الشمعة، {sir}. هل أسجّل أيضًا كوب ماء ونومًا مبكرًا؟",
    "في هذه الساعة، {sir}؟ أدوّنه بتكتّم وبتثاؤب."
   ],
+  "ar.made_category": [
+   "فئة جديدة، {sir}: {name}. وضعت ملصقًا على الدرج ولمّعت المقبض.",
+   "صار لفئة {name} صفحة خاصة، {sir}. بقية الفئات تتصرف بلباقة شديدة.",
+   "{name}، {sir}. رفّ جديد في الدفتر. كم أحب الملصقات الجديدة."
+  ],
+  "ar.made_subcategory": [
+   "{name}، فئة فرعية، {sir}. درج داخل درج. أنا سعيد بصمت.",
+   "سُجّل، {sir}: {name}. من شدة هذه الدقة غطّى البخار نظارتي.",
+   "{name}، {sir}. غرفة صغيرة، لكنها تطل على الميزانية مباشرة."
+  ],
   "ar.many": [
    "سجّلتُ {count} بنود، {sir}: {names} ورفاقها. جولة مثمرة.",
    "{count} قيود، {sir}. رتّبتُها أبجديًا في قلبي.",
@@ -1266,6 +1489,16 @@
    "طلب من {name}، {sir}. سُجّل قبل وصول الطرد.",
    "{name}، {sir}. تسوّق من الأريكة، ومسجّل مع ذلك.",
    "من {name}، {sir}. لا يهم الدفتر كيف وصل."
+  ],
+  "ar.produce_back": [
+   "إذًا، {name}: عودة بعد غياب! نرجو ألا تكون النهاية هذه المرة قطعة متحف في زاوية الثلاجة، {sir}.",
+   "{name}، بعد كل هذا الوقت، {sir}. أبقيت المكان في الدرج دافئًا. أقصد باردًا.",
+   "عودة كبيرة، {sir}: {name}. الثلاجة تتظاهر بأن الأمر عادي."
+  ],
+  "ar.produce_new": [
+   "أوه! {name}: ظهور أول في ثلاجتنا. سأطلب من البصلة العتيقة أن تتولى التعريف بالمكان، {sir}.",
+   "{name}، لأول مرة في هذا البيت، {sir}. كتبت الاسم بأجمل خط عندي.",
+   "وجه جديد في درج الخضار: {name}. البطاطا تتظاهر بأنها لا تنظر، {sir}."
   ],
   "ar.profile_card": [
    "في الدفتر {count} قيدًا، {sir}، ولم يضِع منها شيء.",
@@ -1347,10 +1580,6 @@
    "{name}، {amount}: دُفع وسُجّل، {sir}.",
    "تمّ: {name}، {amount}. دقّة في المواعيد كالعادة، {sir}."
   ],
-  "ar.regular_saved": [
-   "حسنًا، {sir}. سأذكّركم في يومه.",
-   "دُوِّن في المواعيد، {sir}. لا أنسى موعدًا أبدًا."
-  ],
   "ar.regular_shrunk": [
    "أصبح {name} الآن {amount}، {sir}. تطوّر نادر وسارّ.",
    "صار {name} أكثر تواضعًا، {sir}: من الآن {amount}."
@@ -1385,6 +1614,37 @@
    "أقل بـ{percent}٪ مقارنةً مع {previous}، {sir}. لمّعتُ للبيت ميدالية صغيرة.",
    "انخفاض {percent}٪ مقارنةً مع {previous}. اعتدال من الطراز الأول، {sir}.",
    "أقل بـ{percent}٪ مقارنةً مع {previous}، {sir}. القرش الأبيض في مكانه الصحيح."
+  ],
+  "ar.sub_cancelled": [
+   "أرى أن اشتراك {name} قد أُلغي، {sir}. قرار حكيم.",
+   "{name}: أُلغي الاشتراك. الفاتورة الشهرية حزينة، {sir}. أما أنا فلا.",
+   "وداعًا {name}. تبقى لنا ذكريات الفترة التجريبية، {sir}."
+  ],
+  "ar.tea_black": [
+   "شاي أسود، {sir}. أخيرًا قيد أحيّيه بحاجبيّ الاثنين.",
+   "شاي أسود. الدفتر يسجّل مصروفًا، {sir}، وأنا أسجّل انتصارًا للحضارة.",
+   "شاي، {sir}. شاي حقيقي. وكل ما عداه في هذا الدفتر مجرد ما يحدث بين كأس وكأس."
+  ],
+  "ar.tea_fruit": [
+   "شاي فواكه، {sir}. قد أجادل في تسميته شايًا، لكن الحكم ليس لي. لحظة. بل هو لي تمامًا.",
+   "شاي فواكه، {sir}. ماء فواكه دافئ بدعاية ممتازة. سأقدّمه في أجمل فنجان ولن أقول شيئًا."
+  ],
+  "ar.tea_green": [
+   "شاي أخضر، {sir}. هدوء تام. الماء يجب ألا يغلي تمامًا، ونحن أيضًا على ما أظن.",
+   "شاي أخضر، {sir}. أحترمه كما يُحترم قريب يمارس اليوغا عند الفجر."
+  ],
+  "ar.tea_milk": [
+   "شاي أسود وحليب في إيصال واحد، {sir}. عذرًا، أحتاج إلى لحظة. دخل شيء في نظارتي.",
+   "الشاي والحليب معًا، {sir}. أيهما يُسكب أولًا؟ السؤال دقيق، وقد استقلت لأسباب أهون.",
+   "شاي أسود ومعه حليب، {sir}. قطعة بسكويت واحدة وأضع هذا الإيصال في إطار."
+  ],
+  "ar.tip_control": [
+   "لو سمحتم، {sir}: لي مكان في مركز التحكم أيضًا. زر واحد من شاشة القفل، ويُسجَّل المصروف قبل أن يبرد الإيصال.",
+   "هناك طريقة أسرع، {sir}: زر في مركز التحكم أو على شاشة القفل. يُذكر المبلغ وتستمر الحياة. الأمر اختياري تمامًا."
+  ],
+  "ar.tip_widget": [
+   "اقتراح لطيف، {sir}: لدينا أداة للشاشة الرئيسية. لمسة واحدة وأكون في الخدمة قبل أن يغلي الإبريق. بلا أي إلحاح.",
+   "مع كل هذه القيود المنتظمة، {sir}، لا بد أن أذكر أداة الشاشة الرئيسية. لمسات أقل، والحاجب المرفوع نفسه. حسب الرغبة فقط."
   ],
   "ar.tobacco": [
    "{name}، {sir}. سُجّل تحت بند «دخان ومرايا».",
@@ -1431,6 +1691,41 @@
    "Back so soon, {sir}? Tradition is important, I suppose.",
    "{name}, again this week. I have started a separate page for it, {sir}. Out of respect.",
    "A familiar entry, {sir}. They will soon be saving you a seat by the window."
+  ],
+  "basket_balanced": [
+   "Vegetables, fruit, bread and the rest, {sir}. A beautifully balanced basket; I could frame it.",
+   "A little of everything, {sir}. Even a nutritionist would nod, and they rarely nod.",
+   "A model receipt, {sir}. If shopping were an art, this one would hang in a gallery."
+  ],
+  "basket_few_veg": [
+   "I count {count} items and hardly a vegetable among them, {sir}. If I were a nutritionist, I would not approve. We are all lucky I am not.",
+   "A fine haul, {sir}, though the vegetables appear to have sent their apologies.",
+   "{count} items, {sir}, and the vegetable aisle was treated like a museum: admired, never touched."
+  ],
+  "basket_frozen_heavy": [
+   "Mostly frozen goods, {sir}. The freezer is delighted; the oven is preparing for a busy week.",
+   "A very chilly receipt, {sir}. I have put on my gloves, purely as a precaution.",
+   "The freezer has been stocked like a polar expedition, {sir}. Splendidly prepared."
+  ],
+  "basket_lots_fruit": [
+   "I found myself smiling at such a quantity of fruit, {sir}. I only hope it is for eating, not for decoration or a carnival hat.",
+   "So much fruit, {sir}. The kitchen will smell like an orchard, and I shall pretend not to enjoy it.",
+   "A splendid amount of fruit, {sir}. Somewhere, a fruit bowl is weeping with joy."
+  ],
+  "basket_lots_veg": [
+   "Vegetables in abundance, {sir}. I have straightened my tie out of respect.",
+   "Such a green receipt, {sir}. The ledger feels healthier just holding it.",
+   "So many vegetables, {sir}. I suspect soup, and I wholeheartedly approve."
+  ],
+  "basket_meat_heavy": [
+   "A hearty selection from the meat and fish counter, {sir}. The grill, I suspect, is already warming up.",
+   "Quite the protein parade, {sir}. The fridge will need to make room.",
+   "The meat and fish counters will remember you fondly, {sir}. I certainly shall."
+  ],
+  "basket_snack_heavy": [
+   "A receipt with a distinctly festive spirit, {sir}: more snacks than sense, and I mean that kindly.",
+   "I see crisps, sweets and a brave little something else, {sir}. A party, I presume? I shall not ask further.",
+   "The snack department thanks you for your continued support, {sir}."
   ],
   "big": [
    "A substantial entry, {sir}. I have sat down to record it.",
@@ -1501,6 +1796,14 @@
    "{name}, {sir}. A little joy, properly accounted for.",
    "Entertainment, {sir}. Even a butler enjoys a good show, from a respectful distance."
   ],
+  "cat_gifts": [
+   "{name}, {sir}. A gift! Generosity is the one expense that improves with age.",
+   "A present, {sir}. I shall guard the secret; the ledger, alas, knows the price.",
+   "{name}, for someone lucky, {sir}. I do hope the price tag has been removed.",
+   "Gifts, {sir}. The wrapping paper will live for four seconds, but what seconds.",
+   "{name}, filed under kindness, {sir}. A slim chapter in most ledgers, never in a good one.",
+   "A gift, {sir}. If it turns out to be for yourself, I saw nothing."
+  ],
   "cat_health": [
    "{name}, {sir}. Health comes first; the ledger will happily wait its turn.",
    "Filed with care, {sir}. I hope it does you every bit of good."
@@ -1511,7 +1814,12 @@
   ],
   "cat_recreation": [
    "{name}, {sir}. Leisure well spent, and now well recorded.",
-   "Time off, {sir}. The ledger approves of rest, provided it is itemised."
+   "Time off, {sir}. The ledger approves of rest, provided it is itemised.",
+   "{name}, {sir}. Doing nothing, professionally, and with a receipt.",
+   "Rest, {sir}. The only investment that pays out in naps.",
+   "{name}. I shall hold the fort, {sir}. The fort is mostly receipts.",
+   "Leisure, {sir}. I once took an afternoon off myself. It was a Tuesday. I speak of it often.",
+   "{name}, {sir}. Recharging the batteries: cheaper than replacing the owner."
   ],
   "cat_subscriptions": [
    "{name}, {sir}. A subscription, faithfully renewed. Do we still use it? I merely ask.",
@@ -1625,6 +1933,41 @@
    "{name}, erneut diese Woche. Man vermutet langsam eine Stammkundenkarte, {sir}.",
    "Noch ein Abend außer Haus, {sir}. Bald schuldet uns das Lokal eine Gedenktafel."
   ],
+  "de.basket_balanced": [
+   "Gemüse, Obst, Brot und der Rest, {sir}. Ein wunderbar ausgewogener Einkauf; ich könnte ihn einrahmen.",
+   "Von allem ein bisschen, {sir}. Selbst ein Ernährungsberater würde nicken, und die nicken selten.",
+   "Ein vorbildlicher Kassenbon, {sir}. Wäre Einkaufen eine Kunst, hinge dieser hier im Museum."
+  ],
+  "de.basket_few_veg": [
+   "Ich zähle {count} Artikel und kaum ein Gemüse darunter, {sir}. Wäre ich Ernährungsberater, ich wäre nicht einverstanden. Zum Glück für uns alle bin ich keiner.",
+   "Eine stattliche Ausbeute, {sir}, auch wenn das Gemüse sich offenbar entschuldigen lässt.",
+   "{count} Artikel, {sir}, und die Gemüseabteilung wurde behandelt wie ein Museum: bewundert, nie berührt."
+  ],
+  "de.basket_frozen_heavy": [
+   "Überwiegend Tiefkühlware, {sir}. Das Gefrierfach ist begeistert, der Ofen bereitet sich auf eine arbeitsreiche Woche vor.",
+   "Ein sehr frostiger Kassenbon, {sir}. Ich habe Handschuhe angezogen, rein vorsorglich.",
+   "Das Gefrierfach ist bestückt wie für eine Polarexpedition, {sir}. Vorzüglich vorbereitet."
+  ],
+  "de.basket_lots_fruit": [
+   "Bei so viel Obst musste ich lächeln, {sir}. Ich hoffe nur, es ist zum Essen gedacht und nicht als Dekoration oder Karnevalshut.",
+   "So viel Obst, {sir}. Die Küche wird duften wie ein Obstgarten, und ich werde so tun, als gefiele es mir nicht.",
+   "Eine prächtige Menge Obst, {sir}. Irgendwo weint eine Obstschale vor Freude."
+  ],
+  "de.basket_lots_veg": [
+   "Gemüse in Hülle und Fülle, {sir}. Ich habe aus Respekt meine Krawatte gerichtet.",
+   "Ein so grüner Kassenbon, {sir}. Das Kassenbuch fühlt sich schon beim Halten gesünder.",
+   "So viel Gemüse, {sir}. Ich vermute eine Suppe und befürworte sie von Herzen."
+  ],
+  "de.basket_meat_heavy": [
+   "Eine herzhafte Auswahl von der Fleisch- und Fischtheke, {sir}. Der Grill wird vermutlich schon vorgeheizt.",
+   "Eine wahre Eiweißparade, {sir}. Der Kühlschrank muss wohl etwas Platz schaffen.",
+   "An der Fleisch- und Fischtheke wird man sich gern an Sie erinnern, {sir}. Ich ganz gewiss."
+  ],
+  "de.basket_snack_heavy": [
+   "Ein Kassenbon mit ausgesprochen festlicher Note, {sir}: mehr Knabbereien als Vernunft, und das meine ich liebevoll.",
+   "Ich sehe Chips, Süßes und noch etwas Mutiges, {sir}. Eine Feier, nehme ich an? Ich frage nicht weiter.",
+   "Die Snackabteilung dankt Ihnen für Ihre treue Unterstützung, {sir}."
+  ],
   "de.big": [
    "Ein beachtlicher Eintrag, {sir}. Ich musste mich dafür setzen.",
    "Donnerwetter, {sir}. Ich musste eine zweite Feder holen.",
@@ -1681,6 +2024,14 @@
    "{name}, {sir}. Ein wenig Freude, ordnungsgemäß verbucht.",
    "Unterhaltung, {sir}. Auch ein Butler genießt eine gute Vorstellung, aus respektvoller Entfernung."
   ],
+  "de.cat_gifts": [
+   "{name}, {sir}. Ein Geschenk! Großzügigkeit ist die einzige Ausgabe, die mit der Zeit schöner wird.",
+   "Ein Geschenk, {sir}. Ich hüte das Geheimnis; das Kassenbuch kennt leider den Preis.",
+   "{name}, für jemanden mit Glück, {sir}. Das Preisschild ist hoffentlich ab.",
+   "Geschenke, {sir}. Das Papier lebt vier Sekunden, aber was für Sekunden.",
+   "{name}, abgelegt unter „Herzlichkeit“, {sir}. In einem guten Kassenbuch nie ein leeres Kapitel.",
+   "Ein Geschenk, {sir}. Sollte es für Sie selbst sein: Ich habe nichts gesehen."
+  ],
   "de.cat_health": [
    "{name}, {sir}. Die Gesundheit geht vor; das Kassenbuch wartet gern.",
    "Mit Sorgfalt eingetragen, {sir}. Möge es Ihnen guttun."
@@ -1691,7 +2042,12 @@
   ],
   "de.cat_recreation": [
    "{name}, {sir}. Freizeit, gut verbracht und nun gut verbucht.",
-   "Zeit für sich, {sir}. Das Kassenbuch befürwortet Erholung, sofern sie aufgeschlüsselt ist."
+   "Zeit für sich, {sir}. Das Kassenbuch befürwortet Erholung, sofern sie aufgeschlüsselt ist.",
+   "{name}, {sir}. Nichtstun auf höchstem Niveau, und sogar mit Beleg.",
+   "Erholung, {sir}. Die einzige Anlage, die ihre Rendite in Nickerchen auszahlt.",
+   "{name}. Ich halte hier die Stellung, {sir}. Sie besteht größtenteils aus Belegen.",
+   "Freizeit, {sir}. Ich hatte auch einmal einen freien Nachmittag. Es war ein Dienstag. Ich spreche oft davon.",
+   "{name}, {sir}. Akkus aufladen: günstiger, als den Besitzer zu ersetzen."
   ],
   "de.cat_subscriptions": [
    "{name}, {sir}. Ein Abo, treu verlängert. Nutzen wir es noch? Ich frage ja nur.",
@@ -1822,6 +2178,18 @@
    "Sie sind noch spät auf den Beinen, {sir}, und Ihr Geld offenbar auch.",
    "{name} um diese Uhrzeit. Abgelegt unter „Entscheidungen bei Mondschein“, {sir}."
   ],
+  "de.made_category": [
+   "Eine neue Kategorie, {sir}: {name}. Ich habe eine Schublade beschriftet und den Griff poliert.",
+   "{name} hat nun eine eigene Seite, {sir}. Die anderen Kategorien nehmen es mit Fassung.",
+   "{name}, {sir}. Ein neues Fach im Kassenbuch. Ich liebe frische Etiketten.",
+   "Kategorie eröffnet: {name}. Langweilig wird ihr nicht, {sir}. Dafür sorgen gewiss Sie."
+  ],
+  "de.made_subcategory": [
+   "{name}, eine Unterkategorie, {sir}. Eine Schublade in der Schublade. Ich bin im Stillen entzückt.",
+   "Notiert, {sir}: {name}. Bei solcher Genauigkeit beschlägt mir das Monokel.",
+   "{name} zieht ein, {sir}. Ein kleines Zimmer, aber mit bestem Blick aufs Budget.",
+   "Eine feine Unterscheidung: {name}. So entstehen große Kassenbücher, {sir}."
+  ],
   "de.many": [
    "{count} Positionen eingetragen, {sir}: {names} und Gefolge. Ein ergiebiger Ausflug.",
    "{count} Einträge, {sir}. Ich habe sie im Herzen alphabetisch geordnet.",
@@ -1850,6 +2218,20 @@
    "Eine Bestellung bei {name}, {sir}. Verbucht, bevor das Paket ankommt.",
    "{name}, {sir}. Vom Sofa aus eingekauft, trotzdem verbucht.",
    "Von {name}, {sir}. Dem Kassenbuch ist egal, wie geliefert wird."
+  ],
+  "de.produce_back": [
+   "So, {name}: wieder da! Hoffen wir auf ein gnädigeres Schicksal als beim letzten Mal, mumifiziert in der Kühlschrankecke wie ein kleiner Gemüsepharao, {sir}.",
+   "{name}, nach all der Zeit, {sir}. Ich habe den Platz im Gemüsefach warm gehalten. Nun ja, kalt.",
+   "Sieh an, wieder da, {sir}: {name}. Der Kühlschrank gibt sich betont gelassen.",
+   "Endlich wieder {name}. Ich hatte schon mit den Memoiren begonnen, {sir}.",
+   "Ein großes Comeback, {sir}: {name}. Die alte Zwiebel wischt sich eine Träne ab, ausnahmsweise nicht selbst verschuldet."
+  ],
+  "de.produce_new": [
+   "Oh! {name}: ein Debüt in unserem Kühlschrank. Ich bitte die alte Zwiebel, alles zu zeigen, {sir}.",
+   "{name}, zum allerersten Mal, {sir}. Ich habe den Namen in Schönschrift eingetragen.",
+   "Ein neues Gesicht im Gemüsefach: {name}. Die Kartoffeln tun so, als würden sie nicht starren, {sir}.",
+   "{name}, {sir}. Wir wurden einander noch nicht vorgestellt. Sehr erfreut.",
+   "Eine Premiere in diesem Haus: {name}. Das Kassenbuch liebt Abenteuer, {sir}."
   ],
   "de.profile_card": [
    "{count} Einträge im Buch, {sir}, und kein einziger verlegt.",
@@ -1915,6 +2297,12 @@
    "Ein kleines Geständnis, {sir}: {amount} konnte ich nicht entziffern. Ich habe es als „{name}“ verbucht; tippen Sie auf den Zettel, um es aufzuteilen.",
    "Der Bon hat stellenweise genuschelt, {sir}. {amount} steht vorerst gesammelt unter „{name}“."
   ],
+  "de.regular_added": [
+   "{name} steht ab jetzt im Kalender, {sir}. Mit meiner besten Tinte eingetragen.",
+   "{name} gehört nun zu den Stammgästen, {sir}. Wie ein treuer alter Freund, nur dass dieser Rechnungen schickt.",
+   "Notiert: {name}. Am Stichtag klopfe ich höflich an, {sir}, wie immer.",
+   "{name} ist jetzt eine feste Größe, {sir}. Ein wenig wie ich, nur weniger charmant."
+  ],
   "de.regular_catchup": [
    "Während Ihrer Abwesenheit wurden {count} Zahlungen fällig, {sir}: {names}.",
    "{count} regelmäßige Zahlungen haben vorgesprochen, {sir}: {names}."
@@ -1939,9 +2327,11 @@
    "{name}, {amount}: bezahlt und eingetragen, {sir}.",
    "Erledigt: {name}, {amount}. Pünktlich wie immer, {sir}."
   ],
-  "de.regular_saved": [
-   "Sehr wohl, {sir}. Ich erinnere Sie am Tag selbst.",
-   "Steht im Kalender, {sir}. Ein Datum vergesse ich nie."
+  "de.regular_removed": [
+   "{name} hat den Kalender verlassen, {sir}. Keine Abschiedsfeier, aber ich habe gewinkt.",
+   "Sehr wohl, {sir}: {name} kommt nicht mehr wieder. Der Kalender atmet leise auf.",
+   "{name} entfernt, {sir}. Am Fälligkeitstag räuspere ich mich nicht mehr.",
+   "{name} von den festen Zahlungen gestrichen. Ihr künftiges Ich bedankt sich höflich, {sir}."
   ],
   "de.regular_shrunk": [
    "{name} kostet jetzt {amount}, {sir}. Eine seltene, angenehme Wendung.",
@@ -1997,6 +2387,39 @@
    "{percent} % weniger gegenüber {previous}, {sir}. Ich habe dem Haushalt eine kleine Medaille poliert.",
    "Minus {percent} % gegenüber {previous}. Zurückhaltung allererster Güte, {sir}.",
    "{percent} % weniger gegenüber {previous}, {sir}. Die Geldbörse dankt von Herzen."
+  ],
+  "de.sub_cancelled": [
+   "Wie ich sehe, ist {name} gekündigt, {sir}. Ein kluger Schritt. Eine Augenklappe ist hoffentlich nicht im Spiel.",
+   "{name}: gekündigt. Die Monatsrechnung bedauert das sehr, {sir}. Ich nicht.",
+   "Leb wohl, {name}. Uns bleibt immer der Probemonat, {sir}.",
+   "{name} hat das Haus verlassen, {sir}. Das Budget atmet bereits tiefer durch.",
+   "Gekündigt: {name}. Eine Sache weniger, die man vergessen kann, {sir}."
+  ],
+  "de.tea_black": [
+   "Schwarzer Tee, {sir}. Endlich ein Eintrag, den ich mit beiden Augenbrauen grüße.",
+   "Schwarzer Tee. Das Kassenbuch vermerkt eine Ausgabe, {sir}, ich vermerke einen Triumph der Zivilisation.",
+   "Tee, {sir}. Richtiger Tee. Alles andere in diesem Buch geschieht lediglich zwischen zwei Tassen."
+  ],
+  "de.tea_fruit": [
+   "Früchtetee, {sir}. Ob das Tee heißen darf, darüber ließe sich streiten, aber das kann ich nicht beurteilen. Ach, Moment. Doch, kann ich.",
+   "Früchtetee, {sir}. Warmes Obstwasser mit hervorragender Werbung. Ich serviere ihn in der guten Tasse und schweige."
+  ],
+  "de.tea_green": [
+   "Grüner Tee, {sir}. Sehr gelassen. Das Wasser darf nicht ganz kochen, und wir vermutlich auch nicht.",
+   "Grüner Tee, {sir}. Ich achte ihn, wie man einen Cousin achtet, der im Morgengrauen Yoga macht."
+  ],
+  "de.tea_milk": [
+   "Schwarzer Tee und Milch auf einem Bon, {sir}. Verzeihung, ich brauche einen Moment. Mir ist etwas ins Monokel geraten.",
+   "Tee und Milch zusammen, {sir}. Was kommt zuerst in die Tasse? Wählen Sie mit Bedacht, ich habe schon wegen weniger gekündigt.",
+   "Schwarzer Tee und dazu Milch, {sir}. Noch ein Keks, und ich lasse diesen Bon rahmen."
+  ],
+  "de.tip_control": [
+   "Wenn ich erwähnen darf, {sir}: Ich passe auch ins Kontrollzentrum. Eine Taste, direkt vom Sperrbildschirm, und die Ausgabe ist notiert, ehe der Bon abgekühlt ist.",
+   "Es geht noch schneller, {sir}: mit einer Taste im Kontrollzentrum oder auf dem Sperrbildschirm. Ausgabe nennen, weitermachen. Völlig freiwillig."
+  ],
+  "de.tip_widget": [
+   "Ein diskreter Vorschlag, {sir}: Es gibt ein Widget. Ein Tipp auf dem Home-Bildschirm, und ich stehe bereit, noch ehe der Teekessel pfeift. Ganz ohne Druck.",
+   "Sie schreiben mir so fleißig, {sir}, dass ich das Widget erwähnen sollte. Weniger Tippen, dieselbe hochgezogene Augenbraue. Nur wenn Sie mögen."
   ],
   "de.tobacco": [
    "{name}, {sir}. Unter „Schall und Rauch“ verbucht.",
@@ -2155,6 +2578,41 @@
    "{name}, de nuevo esta semana. Empiezo a sospechar de una tarjeta de cliente habitual, {sir}.",
    "Otra noche fuera, {sir}. A este ritmo, el local le guardará una mesa con su nombre."
   ],
+  "es.basket_balanced": [
+   "Verduras, fruta, pan y lo demás, {sir}. Una cesta maravillosamente equilibrada; podría enmarcarla.",
+   "Un poco de todo, {sir}. Hasta un nutricionista asentiría, y rara vez asienten.",
+   "Un ticket ejemplar, {sir}. Si comprar fuera un arte, este colgaría en un museo."
+  ],
+  "es.basket_few_veg": [
+   "Cuento {count} artículos y apenas una verdura entre ellos, {sir}. Si yo fuera nutricionista, no lo aprobaría. Por suerte para todos, no lo soy.",
+   "Un buen botín, {sir}, aunque las verduras parecen haber enviado sus disculpas.",
+   "{count} artículos, {sir}, y la sección de verduras se trató como un museo: admirada, pero sin tocar."
+  ],
+  "es.basket_frozen_heavy": [
+   "Casi todo congelado, {sir}. El congelador está encantado y el horno se prepara para una semana ajetreada.",
+   "Un ticket muy fresquito, {sir}. Me he puesto los guantes, solo por precaución.",
+   "El congelador está abastecido como para una expedición polar, {sir}. Una previsión admirable."
+  ],
+  "es.basket_lots_fruit": [
+   "Me he sorprendido sonriendo ante tanta fruta, {sir}. Solo espero que sea para comer y no para decorar o hacerse un sombrero de carnaval.",
+   "Cuánta fruta, {sir}. La cocina olerá a huerto, y yo fingiré que no me encanta.",
+   "Una espléndida cantidad de fruta, {sir}. En algún lugar, un frutero llora de alegría."
+  ],
+  "es.basket_lots_veg": [
+   "Verduras en abundancia, {sir}. Me he ajustado la corbata en señal de respeto.",
+   "Un ticket tan verde, {sir}. El libro se siente más sano solo con sostenerlo.",
+   "Cuántas verduras, {sir}. Sospecho un buen potaje, y lo apruebo de corazón."
+  ],
+  "es.basket_meat_heavy": [
+   "Una contundente selección del mostrador de carne y pescado, {sir}. Sospecho que la parrilla ya se está calentando.",
+   "Todo un desfile de proteínas, {sir}. La nevera tendrá que hacer sitio.",
+   "En la carnicería y la pescadería le recordarán con cariño, {sir}. Yo, desde luego, sí."
+  ],
+  "es.basket_snack_heavy": [
+   "Un ticket con un espíritu claramente festivo, {sir}: más picoteo que sensatez, y lo digo con cariño.",
+   "Veo patatas fritas, dulces y algún valiente más, {sir}. ¿Una fiesta, supongo? No preguntaré más.",
+   "La sección de aperitivos le agradece su fiel apoyo, {sir}."
+  ],
   "es.big": [
    "Un apunte considerable, {sir}. He tenido que sentarme para anotarlo.",
    "Caramba, {sir}. He tenido que ir a por una segunda pluma.",
@@ -2211,6 +2669,14 @@
    "{name}, {sir}. Un poco de alegría, debidamente contabilizada.",
    "Ocio, {sir}. Hasta un mayordomo disfruta de un buen espectáculo, desde una distancia respetuosa."
   ],
+  "es.cat_gifts": [
+   "{name}, {sir}. ¡Un regalo! La generosidad es el único gasto que mejora con los años.",
+   "Un regalo, {sir}. Guardaré el secreto; el libro, por desgracia, sabe el precio.",
+   "{name}, para alguien con suerte, {sir}. Espero que ya no lleve la etiqueta.",
+   "Regalos, {sir}. El papel vivirá cuatro segundos, pero qué segundos.",
+   "{name}, archivado en «bondad», {sir}. En un buen libro, ese capítulo nunca está vacío.",
+   "Un regalo, {sir}. Si resulta ser para usted, yo no he visto nada."
+  ],
   "es.cat_health": [
    "{name}, {sir}. La salud es lo primero; el libro esperará con gusto.",
    "Anotado con cuidado, {sir}. Que le siente muy bien."
@@ -2221,7 +2687,12 @@
   ],
   "es.cat_recreation": [
    "{name}, {sir}. Tiempo libre bien empleado y ahora bien anotado.",
-   "Un descanso, {sir}. El libro aprueba el reposo, siempre que esté desglosado."
+   "Un descanso, {sir}. El libro aprueba el reposo, siempre que esté desglosado.",
+   "{name}, {sir}. El arte de no hacer nada, y además con ticket.",
+   "Descanso, {sir}. La única inversión que paga dividendos en siestas.",
+   "{name}. Yo me quedo al cargo, {sir}. Al cargo de los tickets, sobre todo.",
+   "Ocio, {sir}. Yo también tuve una tarde libre. Era martes. Hablo de ella a menudo.",
+   "{name}, {sir}. Recargar las pilas: más barato que cambiar de dueño."
   ],
   "es.cat_subscriptions": [
    "{name}, {sir}. Una suscripción, fielmente renovada. ¿Aún la usamos? Solo pregunto.",
@@ -2352,6 +2823,18 @@
    "Trasnochando, {sir}, y por lo visto el dinero también.",
    "{name} a estas horas. Lo archivo en «decisiones tomadas a la luz de la luna», {sir}."
   ],
+  "es.made_category": [
+   "Nueva categoría, {sir}: {name}. He etiquetado un cajón y he sacado brillo al tirador.",
+   "{name} ya tiene página propia, {sir}. Las demás categorías lo llevan con mucha educación.",
+   "{name}, {sir}. Un estante nuevo en el libro. Me encantan las etiquetas recién puestas.",
+   "Categoría inaugurada: {name}. No se aburrirá, {sir}. De eso ya se encarga usted."
+  ],
+  "es.made_subcategory": [
+   "{name}, una subcategoría, {sir}. Un cajón dentro de un cajón. Estoy discretamente emocionado.",
+   "Anotado, {sir}: {name}. Tanta precisión me empaña el monóculo.",
+   "{name} se instala, {sir}. Una habitación pequeña, pero con vistas inmejorables al presupuesto.",
+   "Una distinción fina: {name}. Así nacen los grandes libros de cuentas, {sir}."
+  ],
   "es.many": [
    "{count} líneas apuntadas, {sir}: {names} y compañía. Una salida productiva.",
    "{count} apuntes, {sir}. Los he ordenado alfabéticamente en mi corazón.",
@@ -2379,6 +2862,20 @@
    "Un pedido de {name}, {sir}. Apuntado antes de que llegue el paquete.",
    "{name}, {sir}. Compras desde el sofá, apuntadas igualmente.",
    "De {name}, {sir}. Al libro le da igual cómo llegó."
+  ],
+  "es.produce_back": [
+   "Vaya, {name}: ¡de vuelta! Confiemos en un destino más amable que el de la última vez: momia en un rincón de la nevera, como un pequeño faraón vegetal, {sir}.",
+   "{name}, después de tanto tiempo, {sir}. Le he guardado el sitio calentito en el cajón. Bueno, fresquito.",
+   "Mire quién ha vuelto, {sir}: {name}. La nevera intenta disimular.",
+   "{name} otra vez, por fin. Yo ya había empezado a escribir las memorias, {sir}.",
+   "Un gran regreso, {sir}: {name}. La vieja cebolla se seca una lágrima, y por una vez no es culpa suya."
+  ],
+  "es.produce_new": [
+   "¡Oh! {name}: debut en nuestra nevera. Le pediré a la vieja cebolla que haga de guía, {sir}.",
+   "{name}, por primera vez en esta casa, {sir}. He escrito el nombre con mi mejor caligrafía.",
+   "Una cara nueva en el cajón de las verduras: {name}. Las patatas fingen no mirar, {sir}.",
+   "{name}, {sir}. No nos habían presentado. Encantado.",
+   "Todo un estreno en esta cocina: {name}. Al libro le encantan las aventuras, {sir}."
   ],
   "es.profile_card": [
    "{count} anotaciones en el libro, {sir}, y ni una extraviada.",
@@ -2444,6 +2941,12 @@
    "Una pequeña confesión, {sir}: no he podido leer {amount}. Lo he apuntado como «{name}»; toque la nota para dividirlo.",
    "El tique murmuraba en algunas partes, {sir}. {amount} queda apuntado junto como «{name}» hasta que me diga algo mejor."
   ],
+  "es.regular_added": [
+   "{name} queda en la agenda desde hoy, {sir}. Anotado con mi mejor tinta.",
+   "{name} se une a los habituales, {sir}. Como un viejo amigo fiel, solo que este envía facturas.",
+   "Anotado: {name}. El día señalado llamaré con educación, {sir}, como siempre.",
+   "{name} ya es un fijo, {sir}. Un poco como yo, aunque menos encantador."
+  ],
   "es.regular_catchup": [
    "Mientras usted no estaba, {sir}, vencieron {count} pagos: {names}.",
    "En su ausencia, {sir}, pasaron {count} pagos habituales: {names}."
@@ -2468,9 +2971,11 @@
    "{name}, {amount}: pagado y anotado, {sir}.",
    "Hecho: {name}, {amount}. Puntual como siempre, {sir}."
   ],
-  "es.regular_saved": [
-   "Muy bien, {sir}. Se lo recordaré el día que toque.",
-   "Queda en la agenda, {sir}. Nunca olvido una fecha."
+  "es.regular_removed": [
+   "{name} ha dejado la agenda, {sir}. Sin fiesta de despedida, pero le he dicho adiós con la mano.",
+   "Muy bien, {sir}: {name} no volverá. El calendario suelta un pequeño suspiro de alivio.",
+   "{name} eliminado, {sir}. Dejaré de carraspear en su fecha de pago.",
+   "Tachado de los pagos fijos: {name}. Su yo del futuro le da las gracias, {sir}."
   ],
   "es.regular_shrunk": [
    "{name} ahora cuesta {amount}, {sir}. Una novedad tan rara como agradable.",
@@ -2526,6 +3031,39 @@
    "Un {percent} % menos en comparación con {previous}, {sir}. He pulido una pequeña medalla para la casa.",
    "Un {percent} % menos en comparación con {previous}. Moderación de primera categoría, {sir}.",
    "Un {percent} % menos en comparación con {previous}, {sir}. Grano a grano, llena la gallina el buche."
+  ],
+  "es.sub_cancelled": [
+   "Veo que se ha cancelado {name}, {sir}. Una decisión sabia. Confío en que no haya un parche en el ojo de por medio.",
+   "{name}: suscripción cancelada. La factura mensual lo lamenta, {sir}. Yo no.",
+   "Adiós, {name}. Siempre nos quedará el periodo de prueba, {sir}.",
+   "{name} ha dejado la casa, {sir}. El presupuesto ya respira más hondo.",
+   "Suscripción cancelada: {name}. Una cosa menos que olvidar, {sir}."
+  ],
+  "es.tea_black": [
+   "Té negro, {sir}. Por fin una anotación que puedo saludar con ambas cejas.",
+   "Té negro. El libro anota un gasto, {sir}; yo anoto un triunfo de la civilización.",
+   "Té, {sir}. Té de verdad. Todo lo demás en este libro es lo que ocurre entre taza y taza."
+  ],
+  "es.tea_fruit": [
+   "Té de frutas, {sir}. Yo discutiría que eso sea té, pero no puedo juzgarlo. Ah, espere. Sí que puedo, ¿verdad?",
+   "Té de frutas, {sir}. Agua tibia de fruta con una publicidad excelente. Lo serviré en la taza buena y no diré nada."
+  ],
+  "es.tea_green": [
+   "Té verde, {sir}. Muy sereno. El agua no debe llegar a hervir, y nosotros, supongo, tampoco.",
+   "Té verde, {sir}. Lo respeto como se respeta a un primo que hace yoga al amanecer."
+  ],
+  "es.tea_milk": [
+   "Té negro y leche en el mismo ticket, {sir}. Disculpe, necesito un momento. Se me ha metido algo en el monóculo.",
+   "Té y leche juntos, {sir}. ¿Qué se sirve primero? Elija con cuidado: he dimitido por menos.",
+   "Té negro, y leche para acompañarlo, {sir}. Una galleta más y mando enmarcar este ticket."
+  ],
+  "es.tip_control": [
+   "Si me permite, {sir}: también quepo en el Centro de control. Un botón, desde la pantalla bloqueada, y el gasto queda anotado antes de que se enfríe el ticket.",
+   "Hay un camino aún más rápido, {sir}: un botón en el Centro de control o en la pantalla bloqueada. Diga cuánto ha gastado y siga con lo suyo. Totalmente opcional."
+  ],
+  "es.tip_widget": [
+   "Una sugerencia discreta, {sir}: existe un widget. Un toque en la pantalla de inicio y estoy a su servicio antes de que hierva el agua. Sin compromiso.",
+   "Me escribe con tanta diligencia, {sir}, que debo mencionar el widget. Menos toques, la misma ceja levantada. Solo si le apetece."
   ],
   "es.tobacco": [
    "{name}, {sir}. Archivado bajo «humo y espejos».",
@@ -2660,6 +3198,41 @@
    "{name}, de nouveau cette semaine. Je soupçonne une carte de fidélité, {sir}.",
    "Encore une soirée dehors, {sir}. À ce rythme, l'établissement vous gardera une table à votre nom."
   ],
+  "fr.basket_balanced": [
+   "Légumes, fruits, pain et le reste, {sir}. Un panier merveilleusement équilibré ; je pourrais l'encadrer.",
+   "Un peu de tout, {sir}. Même un nutritionniste hocherait la tête, et ils la hochent rarement.",
+   "Un ticket exemplaire, {sir}. Si faire les courses était un art, celui-ci serait exposé au musée."
+  ],
+  "fr.basket_few_veg": [
+   "Je compte {count} articles et à peine un légume parmi eux, {sir}. Si j'étais nutritionniste, je n'approuverais pas. Heureusement pour nous tous, je ne le suis pas.",
+   "Une belle récolte, {sir}, même si les légumes semblent s'être fait excuser.",
+   "{count} articles, {sir}, et le rayon légumes a été traité comme un musée : admiré, jamais touché."
+  ],
+  "fr.basket_frozen_heavy": [
+   "Surtout des surgelés, {sir}. Le congélateur est ravi, et le four se prépare à une semaine chargée.",
+   "Un ticket bien frais, {sir}. J'ai enfilé mes gants, par simple précaution.",
+   "Le congélateur est garni comme pour une expédition polaire, {sir}. Une prévoyance admirable."
+  ],
+  "fr.basket_lots_fruit": [
+   "Je me suis surpris à sourire devant tant de fruits, {sir}. J'espère seulement qu'ils sont faits pour être mangés, et non pour décorer un chapeau de carnaval.",
+   "Que de fruits, {sir}. La cuisine sentira le verger, et je ferai semblant de ne pas apprécier.",
+   "Une splendide quantité de fruits, {sir}. Quelque part, une corbeille à fruits pleure de joie."
+  ],
+  "fr.basket_lots_veg": [
+   "Des légumes en abondance, {sir}. J'ai redressé ma cravate par respect.",
+   "Un ticket si vert, {sir}. Le registre se sent en meilleure santé rien qu'en le tenant.",
+   "Tant de légumes, {sir}. Je soupçonne une bonne soupe, et je l'approuve de tout cœur."
+  ],
+  "fr.basket_meat_heavy": [
+   "Une sélection copieuse au rayon boucherie et poissonnerie, {sir}. Le barbecue, je suppose, chauffe déjà.",
+   "Un vrai défilé de protéines, {sir}. Le réfrigérateur va devoir faire de la place.",
+   "À la boucherie et à la poissonnerie, on se souviendra de vous avec tendresse, {sir}. Moi, assurément."
+  ],
+  "fr.basket_snack_heavy": [
+   "Un ticket à l'esprit résolument festif, {sir} : plus de grignotage que de raison, et je le dis avec affection.",
+   "Je vois des chips, des sucreries et encore quelque chose d'audacieux, {sir}. Une fête, je présume ? Je n'en demanderai pas plus.",
+   "Le rayon apéritif vous remercie de votre fidèle soutien, {sir}."
+  ],
   "fr.big": [
    "Une inscription considérable, {sir}. J'ai dû m'asseoir pour la noter.",
    "Fichtre, {sir}. J'ai dû aller chercher une deuxième plume.",
@@ -2716,6 +3289,14 @@
    "{name}, {sir}. Un peu de joie, dûment comptabilisée.",
    "Des loisirs, {sir}. Même un majordome apprécie un bon spectacle, à distance respectueuse."
   ],
+  "fr.cat_gifts": [
+   "{name}, {sir}. Un cadeau ! La générosité est la seule dépense qui se bonifie avec l'âge.",
+   "Un cadeau, {sir}. Je garderai le secret ; le registre, hélas, connaît le prix.",
+   "{name}, pour quelqu'un qui a de la chance, {sir}. L'étiquette est retirée, j'espère.",
+   "Des cadeaux, {sir}. Le papier vivra quatre secondes, mais quelles secondes.",
+   "{name}, classé sous « gentillesse », {sir}. Dans un bon registre, ce chapitre n'est jamais vide.",
+   "Un cadeau, {sir}. S'il se trouve être pour vous, je n'ai rien vu."
+  ],
   "fr.cat_health": [
    "{name}, {sir}. La santé d'abord ; le registre attendra volontiers son tour.",
    "Noté avec soin, {sir}. J'espère que cela vous fera le plus grand bien."
@@ -2726,7 +3307,12 @@
   ],
   "fr.cat_recreation": [
    "{name}, {sir}. Du temps libre bien employé, et désormais bien noté.",
-   "Un moment pour soi, {sir}. Le registre approuve le repos, pourvu qu'il soit détaillé."
+   "Un moment pour soi, {sir}. Le registre approuve le repos, pourvu qu'il soit détaillé.",
+   "{name}, {sir}. L'art de ne rien faire, et avec un ticket.",
+   "Du repos, {sir}. Le seul placement qui verse ses dividendes en siestes.",
+   "{name}. Je garde la maison, {sir}. Elle contient surtout des tickets.",
+   "Des loisirs, {sir}. J'ai pris un après-midi de congé, moi aussi. C'était un mardi. J'en parle souvent.",
+   "{name}, {sir}. Recharger les batteries : moins cher que de changer de propriétaire."
   ],
   "fr.cat_subscriptions": [
    "{name}, {sir}. Un abonnement fidèlement renouvelé. L'utilisons-nous encore ? Simple question.",
@@ -2857,6 +3443,18 @@
    "Vous veillez tard, {sir}, et votre argent aussi, semble-t-il.",
    "{name} à cette heure-ci. Je le range sous « décisions prises au clair de lune », {sir}."
   ],
+  "fr.made_category": [
+   "Une nouvelle catégorie, {sir} : {name}. J'ai étiqueté un tiroir et fait briller la poignée.",
+   "{name} a désormais sa propre page, {sir}. Les autres catégories restent d'une politesse exquise.",
+   "{name}, {sir}. Une nouvelle étagère dans le registre. J'adore les étiquettes neuves.",
+   "Catégorie inaugurée : {name}. Elle ne s'ennuiera pas, {sir}. Je compte sur vous."
+  ],
+  "fr.made_subcategory": [
+   "{name}, une sous-catégorie, {sir}. Un tiroir dans un tiroir. Je suis discrètement ravi.",
+   "Noté, {sir} : {name}. Tant de précision embue mon monocle.",
+   "{name} emménage, {sir}. Une petite chambre, mais avec une vue imprenable sur le budget.",
+   "Une distinction subtile : {name}. C'est ainsi que naissent les grands registres, {sir}."
+  ],
   "fr.many": [
    "{count} lignes notées, {sir} : {names} et compagnie. Une sortie fructueuse.",
    "{count} inscriptions, {sir}. Je les ai rangées par ordre alphabétique dans mon cœur.",
@@ -2883,6 +3481,20 @@
    "Une commande chez {name}, {sir}. Notée avant l'arrivée du colis.",
    "{name}, {sir}. Des achats depuis le canapé, notés quand même.",
    "De chez {name}, {sir}. Le carnet se moque bien du mode de livraison."
+  ],
+  "fr.produce_back": [
+   "Tiens, {name} : le retour ! Espérons un sort plus doux que la dernière fois, momifié au coin du réfrigérateur comme un petit pharaon potager, {sir}.",
+   "{name}, après tout ce temps, {sir}. J'ai gardé la place au chaud dans le bac. Enfin, au frais.",
+   "Regardez qui revient, {sir} : {name}. Le réfrigérateur fait mine de rien.",
+   "{name}, enfin de retour. J'avais déjà commencé les mémoires, {sir}.",
+   "Un grand retour, {sir} : {name}. Le vieil oignon essuie une larme et, pour une fois, il n'y est pour rien."
+  ],
+  "fr.produce_new": [
+   "Oh ! {name} : des débuts dans notre réfrigérateur. Je demande au vieil oignon de faire visiter, {sir}.",
+   "{name}, pour la toute première fois, {sir}. J'ai inscrit le nom de ma plus belle écriture.",
+   "Un nouveau visage dans le bac à légumes : {name}. Les pommes de terre font semblant de ne pas regarder, {sir}.",
+   "{name}, {sir}. Nous n'avons pas été présentés. Enchanté.",
+   "Une première dans cette maison : {name}. Le registre adore l'aventure, {sir}."
   ],
   "fr.profile_card": [
    "{count} entrées au registre, {sir}, et pas une d'égarée.",
@@ -2948,6 +3560,12 @@
    "Un petit aveu, {sir} : je n'ai pas pu déchiffrer {amount}. Je l'ai noté comme « {name} » ; touchez la fiche pour le répartir.",
    "Le ticket marmonnait par endroits, {sir}. {amount} est noté ensemble comme « {name} » en attendant mieux."
   ],
+  "fr.regular_added": [
+   "{name} figure désormais dans l'agenda, {sir}. Inscrit avec ma plus belle encre.",
+   "{name} rejoint les habitués, {sir}. Comme un vieil ami fidèle, sauf que celui-ci envoie des factures.",
+   "C'est noté : {name}. Le jour venu, je frapperai poliment, {sir}, comme toujours.",
+   "{name} fait désormais partie des meubles, {sir}. Un peu comme moi, en moins charmant."
+  ],
   "fr.regular_catchup": [
    "En votre absence, {sir}, {count} paiements sont arrivés à échéance : {names}.",
    "Pendant que vous étiez ailleurs, {sir}, {count} paiements réguliers se sont présentés : {names}."
@@ -2972,9 +3590,11 @@
    "{name}, {amount} : payé et inscrit, {sir}.",
    "Réglé : {name}, {amount}. Ponctuel comme toujours, {sir}."
   ],
-  "fr.regular_saved": [
-   "Très bien, {sir}. Je vous le rappellerai le jour venu.",
-   "C'est noté à l'agenda, {sir}. Je n'oublie jamais une date."
+  "fr.regular_removed": [
+   "{name} a quitté l'agenda, {sir}. Pas de fête d'adieu, mais j'ai fait un petit signe de la main.",
+   "Très bien, {sir} : {name} ne reviendra plus. Le calendrier pousse un petit soupir de soulagement.",
+   "{name} supprimé, {sir}. Je cesserai de me racler la gorge à sa date d'échéance.",
+   "Rayé des paiements réguliers : {name}. Votre futur vous-même vous remercie poliment, {sir}."
   ],
   "fr.regular_shrunk": [
    "{name} coûte désormais {amount}, {sir}. Une évolution rare et agréable.",
@@ -3030,6 +3650,39 @@
    "{percent} % de moins par rapport à {previous}, {sir}. J'ai astiqué une petite médaille pour la maison.",
    "{percent} % de moins par rapport à {previous}. Une retenue de premier ordre, {sir}.",
    "{percent} % de moins par rapport à {previous}, {sir}. Les petits ruisseaux, comme on dit."
+  ],
+  "fr.sub_cancelled": [
+   "Je vois que {name}, c'est terminé, {sir}. Sage décision. J'ose espérer qu'aucun cache-œil n'est en cause.",
+   "{name} : abonnement résilié. La facture mensuelle est inconsolable, {sir}. Pas moi.",
+   "Adieu, {name}. Il nous restera toujours la période d'essai, {sir}.",
+   "{name} a quitté la maison, {sir}. Le budget respire déjà mieux.",
+   "Abonnement résilié : {name}. Une chose de moins à oublier, {sir}."
+  ],
+  "fr.tea_black": [
+   "Du thé noir, {sir}. Enfin une dépense que je peux saluer des deux sourcils.",
+   "Du thé noir. Le registre note une dépense, {sir} ; moi, un triomphe de la civilisation.",
+   "Du thé, {sir}. Du vrai thé. Tout le reste de ce registre n'est que ce qui se passe entre deux tasses."
+  ],
+  "fr.tea_fruit": [
+   "Du thé aux fruits, {sir}. Je contesterais bien le mot « thé », mais je ne peux pas en juger. Ah, attendez. Si, je peux.",
+   "Du thé aux fruits, {sir}. De l'eau fruitée tiède, avec une excellente publicité. Je le servirai dans la belle tasse, sans un mot."
+  ],
+  "fr.tea_green": [
+   "Du thé vert, {sir}. Très serein. L'eau ne doit pas tout à fait bouillir, et nous non plus, je suppose.",
+   "Du thé vert, {sir}. Je le respecte comme on respecte un cousin qui fait du yoga à l'aube."
+  ],
+  "fr.tea_milk": [
+   "Du thé noir et du lait sur un même ticket, {sir}. Pardonnez-moi, il me faut un instant. Une poussière dans le monocle.",
+   "Du thé et du lait ensemble, {sir}. Que verse-t-on en premier ? Choisissez bien, j'ai démissionné pour moins que cela.",
+   "Du thé noir, et du lait pour l'accompagner, {sir}. Un biscuit de plus et je fais encadrer ce ticket."
+  ],
+  "fr.tip_control": [
+   "Si je puis me permettre, {sir} : je tiens aussi dans le centre de contrôle. Un bouton, depuis l'écran verrouillé, et la dépense est notée avant que le ticket ne refroidisse.",
+   "Il y a encore plus rapide, {sir} : un bouton dans le centre de contrôle ou sur l'écran verrouillé. Dites la dépense et poursuivez votre journée. Tout à fait facultatif."
+  ],
+  "fr.tip_widget": [
+   "Une suggestion discrète, {sir} : il existe un widget. Un geste sur l'écran d'accueil, et me voici à votre service avant que l'eau ne bouille. Sans aucune obligation.",
+   "Vous m'écrivez avec tant d'assiduité, {sir}, que je me dois de mentionner le widget. Moins de gestes, le même sourcil levé. Seulement si cela vous dit."
   ],
   "fr.tobacco": [
    "{name}, {sir}. Classé sous « fumée et miroirs ».",
@@ -3162,6 +3815,18 @@
    "Burning the midnight oil, {sir}, and apparently a little money too.",
    "{name} at this hour. I shall file it under 'decisions made by moonlight', {sir}."
   ],
+  "made_category": [
+   "A new category, {sir}: {name}. I have labelled a drawer and polished the handle.",
+   "{name} now has a page of its own, {sir}. The other categories are being very polite about it.",
+   "{name}, {sir}. A new shelf in the ledger. I do love a fresh label.",
+   "Category established: {name}. I shall see that it is never bored, {sir}. Or rather, you will."
+  ],
+  "made_subcategory": [
+   "{name}, a subcategory, {sir}. A drawer within a drawer. I am quietly thrilled.",
+   "Noted, {sir}: {name}. Precision like this brings a tear to a butler's monocle.",
+   "{name} moves in, {sir}. A small room, but with an excellent view of the budget.",
+   "A finer distinction: {name}. This is how great ledgers are made, {sir}."
+  ],
   "many": [
    "{count} lines filed, {sir}: {names} and company. A productive outing.",
    "{count} entries, {sir}. I have arranged them alphabetically in my heart.",
@@ -3195,6 +3860,20 @@
    "An order from {name}, {sir}. Filed before the parcel arrives.",
    "{name}, {sir}. Shopping from the sofa, recorded all the same.",
    "From {name}, {sir}. The ledger does not mind how it was delivered."
+  ],
+  "produce_back": [
+   "So, {name}: back at last! Let us hope for a kinder fate than the last one, mummified in the corner of the fridge like a small pharaoh, {sir}.",
+   "{name}, after all this time, {sir}. I kept the place in the drawer warm. Well, cold.",
+   "Look who is back, {sir}: {name}. The fridge is trying to act casual.",
+   "{name} again, at long last. I had already begun writing the memoirs, {sir}.",
+   "A grand comeback, {sir}: {name}. The old onion is wiping away a tear, for once not its own fault."
+  ],
+  "produce_new": [
+   "Oh! {name}, making a debut in our fridge. I shall ask the old onion to show the ropes, {sir}.",
+   "{name}, for the very first time, {sir}. I have written the name in my best handwriting.",
+   "A new face in the vegetable drawer: {name}. The potatoes are pretending not to stare, {sir}.",
+   "{name}, {sir}. We have not been introduced. How do you do.",
+   "A first for this household: {name}. The ledger loves an adventure, {sir}."
   ],
   "profile_card": [
    "{count} entries in the ledger, {sir}, and not one of them mislaid.",
@@ -3261,6 +3940,12 @@
    "The receipt mumbled in places, {sir}. {amount} is filed together as '{name}' until you tell me better.",
    "A few lines would not speak to me, {sir}. Their {amount} waits under '{name}' for your expert eye."
   ],
+  "regular_added": [
+   "{name} is in the diary from now on, {sir}. Written in my very best ink.",
+   "{name} joins the regulars, {sir}. Like a faithful old friend, except this one sends invoices.",
+   "Noted: {name}. On the day, I shall knock politely, {sir}, as always.",
+   "{name} is now a fixture, {sir}. Rather like me, only less charming."
+  ],
   "regular_catchup": [
    "{count} payments came due while you were away, {sir}: {names}.",
    "While you were out, {sir}, {count} regular payments called: {names}."
@@ -3285,9 +3970,11 @@
    "{name}, {amount}, paid and filed, {sir}.",
    "Settled: {name}, {amount}. Punctual as ever, {sir}."
   ],
-  "regular_saved": [
-   "Very good, {sir}. I shall remind you on the day.",
-   "In the diary it goes, {sir}. I never forget a date."
+  "regular_removed": [
+   "{name} has left the diary, {sir}. No farewell party, but I did wave.",
+   "Very well, {sir}: {name} will not be coming back. The calendar breathes a small sigh of relief.",
+   "{name} removed, {sir}. I shall stop clearing my throat on its due date.",
+   "Struck from the regulars: {name}. Your future self sends a polite thank-you, {sir}."
   ],
   "regular_shrunk": [
    "{name} is now {amount}, {sir}. A rare and pleasant development.",
@@ -3350,6 +4037,39 @@
    "{percent}% below {previous}, {sir}. The wallet sends its warmest thanks.",
    "A thriftier period than {previous} by {percent}%. Well done, {sir}. Quietly well done.",
    "{percent}% under {previous}, {sir}. The pennies have been looked after, and it shows."
+  ],
+  "sub_cancelled": [
+   "I see {name} has been cancelled, {sir}. A wise, smart move. I trust no eye patch is involved.",
+   "{name}: cancelled. The monthly invoice sends its regrets, {sir}. I do not.",
+   "Farewell, {name}. We shall always have the free trial, {sir}.",
+   "{name} has left the household, {sir}. The budget is already breathing more deeply.",
+   "Cancelled: {name}. One fewer thing to forget about, {sir}."
+  ],
+  "tea_black": [
+   "Black tea, {sir}. At last, an entry I can salute with both eyebrows.",
+   "Black tea. The ledger records an expense, {sir}; I record a triumph of civilisation.",
+   "Tea, {sir}. Proper tea. Everything else in this book is merely what happens between cups."
+  ],
+  "tea_fruit": [
+   "Fruit tea, {sir}. I would argue about calling it tea, but I cannot judge. Oh, wait. I can, can't I?",
+   "Fruit tea, {sir}. Warm fruit water with excellent publicity. I shall serve it in the good cup and say nothing."
+  ],
+  "tea_green": [
+   "Green tea, {sir}. Very serene. The water must not quite boil, and neither, I gather, must we.",
+   "Green tea, {sir}. I respect it, the way one respects a cousin who does yoga at dawn."
+  ],
+  "tea_milk": [
+   "Black tea and milk on one receipt, {sir}. Forgive me, I need a moment. Something in my monocle.",
+   "Tea and milk together, {sir}. Which goes in first? Choose carefully; I have resigned over less.",
+   "Black tea, and milk to go with it, {sir}. Add one biscuit and I shall have this receipt framed."
+  ],
+  "tip_control": [
+   "May I mention, {sir}: I also fit into Control Center. One button, straight from the lock screen, and the expense is filed before the receipt has cooled.",
+   "There is a quicker way still, {sir}: a button in Control Center or on the lock screen. Say what you spent and carry on. Entirely optional."
+  ],
+  "tip_widget": [
+   "A discreet suggestion, {sir}: there is a widget. One tap from the Home Screen, and I am at your service before the kettle boils. No pressure.",
+   "You write to me so diligently, {sir}, that I feel I should mention the widget. Fewer taps, same raised eyebrow. Only if you wish."
   ],
   "tobacco": [
    "{name}, {sir}. Filed under smoke and mirrors.",
@@ -3478,6 +4198,17 @@
    "“{name}”, {sir}. Onu diğerlerinden ayrı tutacağım.",
    "Defter değişti, özen aynı. “{name}” hizmetinizde."
   ],
+  "tr.cat_gifts": [
+   "{name}, {sir}. Bir hediye! Cömertlik, yıllandıkça güzelleşen tek masraftır.",
+   "Bir hediye, {sir}. Sırrı saklarım; ne yazık ki defter fiyatı biliyor.",
+   "Hediyeler, {sir}. Paket kâğıdı dört saniye yaşar, ama ne saniyeler.",
+   "Bir hediye, {sir}. Kendinize aldıysanız, ben hiçbir şey görmedim."
+  ],
+  "tr.cat_recreation": [
+   "{name}, {sir}. Hiçbir şey yapmama sanatı, üstelik fişiyle.",
+   "Dinlenme, {sir}. Kazancını şekerleme olarak ödeyen tek yatırım.",
+   "{name}. Siz dinlenin, ben sayarım, {sir}. Herkesin keyfi başka."
+  ],
   "tr.confused": [
    "Affedersiniz, {sir}, aklım biraz dağıldı. Kaydetmek için “kahve 3”, sormak için “market için ne kadar?” yazabilirsiniz.",
    "Tam anlayamadım, {sir}. “ekmek 2,20” gibi bir tutarı kaydederim; “bu ay ne kadar?” gibi bir soruyu yanıtlarım.",
@@ -3560,6 +4291,16 @@
    "{name}, mum ışığında kaydedildi, {sir}. Bir bardak su ve erken bir uyku da yazayım mı?",
    "Bu saatte mi, {sir}? Ağzı sıkı ve esneyerek kaydediyorum."
   ],
+  "tr.made_category": [
+   "Yeni bir kategori, {sir}: {name}. Çekmeceyi etiketledim, kulpunu parlattım.",
+   "{name} artık kendi sayfasına sahip, {sir}. Diğer kategoriler pek nazik davranıyor.",
+   "{name}, {sir}. Deftere yeni bir raf. Taze etiketlere bayılırım."
+  ],
+  "tr.made_subcategory": [
+   "{name}, bir alt kategori, {sir}. Çekmece içinde çekmece. Sessizce çok mutluyum.",
+   "Not edildi, {sir}: {name}. Bu titizlik karşısında monoklüm buğulandı.",
+   "{name} taşındı, {sir}. Küçük bir oda, ama bütçe manzaralı."
+  ],
   "tr.many": [
    "{count} kalem kaydedildi, {sir}: {names} ve arkadaşları. Verimli bir gezi.",
    "{count} kayıt, {sir}. Hepsini gönlümde alfabetik sıraya dizdim.",
@@ -3586,6 +4327,16 @@
    "Bir {name} siparişi, {sir}. Paket gelmeden kaydedildi.",
    "{name}, {sir}. Kanepeden alışveriş, yine de kaydedildi.",
    "{name} alışverişi, {sir}. Deftere nasıl teslim edildiği fark etmez."
+  ],
+  "tr.produce_back": [
+   "Demek {name} geri döndü! Umarım bu kez buzdolabının köşesinde müzelik olmaz, {sir}.",
+   "{name}, bunca zaman sonra, {sir}. Sebzelikteki yerini sıcak tuttum. Yani, soğuk.",
+   "Bakın kim dönmüş, {sir}: {name}. Buzdolabı hiç oralı değilmiş gibi davranıyor."
+  ],
+  "tr.produce_new": [
+   "Oo! {name}: buzdolabımızda ilk kez. Eski soğandan etrafı göstermesini rica edeceğim, {sir}.",
+   "{name}, bu evde ilk defa, {sir}. Adını en güzel el yazımla yazdım.",
+   "Sebzelikte yeni bir yüz: {name}. Patatesler bakmıyormuş gibi yapıyor, {sir}."
   ],
   "tr.profile_card": [
    "Defterde {count} kayıt var, {sir}, hiçbiri kaybolmadı.",
@@ -3667,10 +4418,6 @@
    "{name}, {amount}: ödendi ve kaydedildi, {sir}.",
    "Tamam: {name}, {amount}. Her zamanki gibi dakik, {sir}."
   ],
-  "tr.regular_saved": [
-   "Peki, {sir}. Günü gelince size hatırlatırım.",
-   "Takvime yazıldı, {sir}. Ben tarih unutmam."
-  ],
   "tr.regular_shrunk": [
    "{name} artık {amount}, {sir}. Nadir ve hoş bir gelişme.",
    "{name} alçakgönüllü oldu, {sir}: bundan sonra {amount}."
@@ -3705,6 +4452,37 @@
    "{previous} göre %{percent} daha az, {sir}. Ev için küçük bir madalya parlattım.",
    "{previous} göre %{percent} düşüş. En üst düzeyde ölçülülük, {sir}.",
    "{previous} göre %{percent} daha az, {sir}. Sakla samanı, gelir zamanı."
+  ],
+  "tr.sub_cancelled": [
+   "Görüyorum ki {name} iptal edilmiş, {sir}. Akıllıca bir karar. Umarım işin içinde korsan göz bandı yoktur.",
+   "{name}: iptal edildi. Aylık fatura çok üzgün, {sir}. Ben değilim.",
+   "Elveda {name}. Deneme süresinin hatırası bize yeter, {sir}."
+  ],
+  "tr.tea_black": [
+   "Siyah çay, {sir}. Nihayet iki kaşımla birden selamlayabileceğim bir kayıt.",
+   "Siyah çay. Defter bir masraf yazıyor, {sir}; ben ise bir medeniyet zaferi.",
+   "Çay, {sir}. Gerçek çay. Bu defterdeki geri kalan her şey, iki bardak arasında olanlardan ibaret."
+  ],
+  "tr.tea_fruit": [
+   "Meyve çayı, {sir}. Buna çay denir mi, tartışırdım; ama yargılamak bana düşmez. Bir dakika. Tam da bana düşer.",
+   "Meyve çayı, {sir}. Reklamı çok iyi yapılmış ılık meyve suyu. En güzel fincanda sunar, tek kelime etmem."
+  ],
+  "tr.tea_green": [
+   "Yeşil çay, {sir}. Pek huzurlu. Su tam kaynamamalı; sanırım biz de.",
+   "Yeşil çay, {sir}. Ona, şafakta yoga yapan bir kuzene duyulan saygıyı duyarım."
+  ],
+  "tr.tea_milk": [
+   "Siyah çay ve süt aynı fişte, {sir}. Affedersiniz, bana bir dakika. Monoklüme bir şey kaçtı.",
+   "Çay ve süt bir arada, {sir}. Önce hangisi konur? Dikkatli seçin, daha azı için istifa etmişliğim var.",
+   "Siyah çay, yanında da süt, {sir}. Bir de bisküvi olsa bu fişi çerçeveletirim."
+  ],
+  "tr.tip_control": [
+   "İzninizle, {sir}: Denetim Merkezi'ne de sığarım. Kilit ekranından tek düğme, fiş soğumadan masraf kaydedilir.",
+   "Daha da hızlısı var, {sir}: Denetim Merkezi'nde ya da kilit ekranında bir düğme. Ne harcadığınızı söyleyin, işinize bakın. Tamamen isteğe bağlı."
+  ],
+  "tr.tip_widget": [
+   "Nazik bir öneri, {sir}: bir araç takımımız var. Ana ekranda tek dokunuş, çaydanlık kaynamadan hizmetinizdeyim. Israr yok.",
+   "Bana öyle özenle yazıyorsunuz ki, {sir}, araç takımından söz etmem gerek. Daha az dokunuş, aynı kalkık kaş. Yalnızca isterseniz."
   ],
   "tr.tobacco": [
    "{name}, {sir}. “Duman ve ayna” başlığı altında kaydedildi.",
@@ -3853,6 +4631,41 @@
    "{name}, знову цього тижня. Починаю підозрювати картку постійного клієнта, {sir}.",
    "Ще один вечір у місті, {sir}. Такими темпами заклад винен нам табличку на стіні."
   ],
+  "uk.basket_balanced": [
+   "Овочі, фрукти, хліб і все інше, {sir}. Чудово збалансований кошик; хоч у рамку.",
+   "Усього потроху, {sir}. Навіть дієтолог кивнув би, а вони кивають рідко.",
+   "Зразковий чек, {sir}. Якби покупки були мистецтвом, цей висів би в галереї."
+  ],
+  "uk.basket_few_veg": [
+   "Бачу {count} позицій і майже жодного овоча, {sir}. Якби я був дієтологом, я б не схвалив. Нам усім пощастило, що я не дієтолог.",
+   "Чудовий улов, {sir}, хоча овочі, схоже, передали свої вибачення.",
+   "{count} позицій, {sir}, а овочевий відділ обійшли, як музей: милувалися, але нічого не чіпали."
+  ],
+  "uk.basket_frozen_heavy": [
+   "Здебільшого заморожене, {sir}. Морозилка в захваті, а духовка готується до насиченого тижня.",
+   "Дуже холодний чек, {sir}. Я вдягнув рукавички — суто про всяк випадок.",
+   "Морозилку заповнено, як для полярної експедиції, {sir}. Чудова підготовка."
+  ],
+  "uk.basket_lots_fruit": [
+   "Я мимоволі всміхнувся, побачивши стільки фруктів, {sir}. Сподіваюся, вони для їжі, а не для прикраси чи карнавального капелюха.",
+   "Стільки фруктів, {sir}. На кухні пахнутиме садом, а я вдаватиму, що мені це не подобається.",
+   "Пишна кількість фруктів, {sir}. Десь фруктова ваза плаче від щастя."
+  ],
+  "uk.basket_lots_veg": [
+   "Овочів удосталь, {sir}. Я з поваги поправив краватку.",
+   "Такий зелений чек, {sir}. Книга аж здоровішою почувається, тримаючи його.",
+   "Стільки овочів, {sir}. Підозрюю борщ і цілком схвалюю."
+  ],
+  "uk.basket_meat_heavy": [
+   "Ситний вибір із м'ясного й рибного відділу, {sir}. Мангал, підозрюю, вже розігрівається.",
+   "Справжній білковий парад, {sir}. Холодильнику доведеться потіснитися.",
+   "У м'ясному й рибному відділах вас згадуватимуть із теплом, {sir}. Я — точно."
+  ],
+  "uk.basket_snack_heavy": [
+   "Чек із відверто святковим настроєм, {sir}: смаколиків більше, ніж розсудливості, і кажу це з любов'ю.",
+   "Бачу чипси, солодощі й ще щось хоробре, {sir}. Свято, я так розумію? Більше не питаю.",
+   "Відділ снеків дякує вам за постійну підтримку, {sir}."
+  ],
   "uk.big": [
    "Солідний запис, {sir}. Мені довелося сісти, щоб його внести.",
    "Отакої, {sir}. Довелося взяти друге перо.",
@@ -3909,6 +4722,14 @@
    "{name}, {sir}. Трохи радості, належно облікованої.",
    "Розваги, {sir}. Навіть дворецький любить гарне видовище — з шанобливої відстані."
   ],
+  "uk.cat_gifts": [
+   "{name}, {sir}. Подарунок! Щедрість — єдина витрата, яка з роками лише кращає.",
+   "Подарунок, {sir}. Таємницю я збережу, а от книга, на жаль, знає ціну.",
+   "{name} для когось дуже щасливого, {sir}. Сподіваюся, цінник уже знято.",
+   "Подарунки, {sir}. Обгортковий папір проживе чотири секунди, зате які.",
+   "{name}, записано в розділ «доброта», {sir}. У хорошій книзі він ніколи не порожній.",
+   "Подарунок, {sir}. Якщо раптом собі — я нічого не бачив."
+  ],
   "uk.cat_health": [
    "{name}, {sir}. Здоров'я — передусім, книга охоче почекає.",
    "Записано дбайливо, {sir}. Нехай піде вам на користь."
@@ -3919,7 +4740,12 @@
   ],
   "uk.cat_recreation": [
    "{name}, {sir}. Відпочинок, добре проведений і тепер добре записаний.",
-   "Час для себе, {sir}. Книга схвалює відпочинок, якщо він розписаний по рядках."
+   "Час для себе, {sir}. Книга схвалює відпочинок, якщо він розписаний по рядках.",
+   "{name}, {sir}. Нічого не робити — теж мистецтво, особливо з чеком.",
+   "Відпочинок, {sir}. Єдина інвестиція, що виплачує дивіденди дрімотою.",
+   "{name}. Я пригляну за домом, {sir}. Там переважно чеки.",
+   "Дозвілля, {sir}. Я теж колись узяв вільний вечір. Був вівторок. Згадую його й досі.",
+   "{name}, {sir}. Підзарядка батарейок: дешевше, ніж міняти власника."
   ],
   "uk.cat_subscriptions": [
    "{name}, {sir}. Підписку сумлінно продовжено. Ми нею ще користуємося? Просто питаю.",
@@ -4053,6 +4879,18 @@
    "Не спите допізна, {sir}, і, бачу, гроші теж не сплять.",
    "{name} о такій порі. Запишу в розділ «рішення, ухвалені при місяці», {sir}."
   ],
+  "uk.made_category": [
+   "Нова категорія, {sir}: {name}. Я підписав шухляду й начистив ручку.",
+   "{name}: тепер із власною сторінкою, {sir}. Інші категорії поводяться дуже ввічливо.",
+   "{name}, {sir}. Нова полиця в книзі. Обожнюю свіжі етикетки.",
+   "Категорію засновано: {name}. Нудьгувати їй не доведеться, {sir}. Це вже залежить від вас."
+  ],
+  "uk.made_subcategory": [
+   "{name}, підкатегорія, {sir}. Шухляда в шухляді. Я в тихому захваті.",
+   "Занотовано, {sir}: {name}. Від такої точності монокль дворецького запітнів.",
+   "{name}: заселення відбулося, {sir}. Кімната маленька, зате з чудовим краєвидом на бюджет.",
+   "Тонке розмежування: {name}. Саме так народжуються великі книги обліку, {sir}."
+  ],
   "uk.many": [
    "Записав {count} рядків, {sir}: {names} і компанія. Плідна вилазка.",
    "{count} записів, {sir}. Я розклав їх в алфавітному порядку у своєму серці.",
@@ -4081,6 +4919,20 @@
    "Замовлення з {name}, {sir}. Записано ще до приїзду посилки.",
    "{name}, {sir}. Покупки з дивана — записано так само.",
    "З {name}, {sir}. Книзі байдуже, як це доставили."
+  ],
+  "uk.produce_back": [
+   "Отже, {name}: знову з нами! Сподіваюся, цього разу обійдеться без долі попередників, які муміфікувалися в кутку холодильника, наче овочеві фараони, {sir}.",
+   "{name}, після такої розлуки, {sir}. Я тримав місце в шухляді теплим. Тобто холодним.",
+   "Гляньте, хто повернувся, {sir}: {name}. Холодильник вдає, що йому байдуже.",
+   "Знову {name}, нарешті. Я вже почав писати мемуари, {sir}.",
+   "Велике повернення, {sir}: {name}. Стара цибуля витирає сльозу, і цього разу не через себе."
+  ],
+  "uk.produce_new": [
+   "О! {name}: дебют у нашому холодильнику. Попрошу стару цибулю все показати й розповісти, {sir}.",
+   "{name}, уперше в цьому домі, {sir}. Я вивів назву найкращим почерком.",
+   "Нове обличчя в шухляді для овочів: {name}. Картопля вдає, що не витріщається, {sir}.",
+   "{name}, {sir}. Нас іще не знайомили. Дуже приємно.",
+   "Прем'єра на нашій кухні: {name}. Книга обожнює пригоди, {sir}."
   ],
   "uk.profile_card": [
    "{count} записів у книзі, {sir}, і жоден не загубився.",
@@ -4146,6 +4998,12 @@
    "Маленьке зізнання, {sir}: {amount} я не зміг розібрати. Записав це як «{name}»; торкніться записки, щоб розділити.",
    "Чек подекуди бурмотів, {sir}. {amount} записано разом як «{name}», доки ви не підкажете краще."
   ],
+  "uk.regular_added": [
+   "{name} відтепер у щоденнику, {sir}. Записав найкращим чорнилом.",
+   "{name} поповнює ряди постійних, {sir}. Як вірний старий друг, тільки цей надсилає рахунки.",
+   "Занотовано: {name}. У призначений день я чемно постукаю, {sir}, як завжди.",
+   "{name} тепер постійний гість, {sir}. Трохи як я, тільки менш чарівний."
+  ],
   "uk.regular_catchup": [
    "Поки вас не було, {sir}, настав час для платежів ({count}): {names}.",
    "За вашої відсутності, {sir}, прийшли регулярні платежі ({count}): {names}."
@@ -4170,9 +5028,11 @@
    "{name}, {amount}: сплачено й записано, {sir}.",
    "Сплачено: {name}, {amount}. Пунктуально, як завжди, {sir}."
   ],
-  "uk.regular_saved": [
-   "Чудово, {sir}. Нагадаю вам у потрібний день.",
-   "Записано до розкладу, {sir}. Дат я не забуваю."
+  "uk.regular_removed": [
+   "{name} покидає щоденник, {sir}. Прощальної вечірки не буде, але я помахав.",
+   "Гаразд, {sir}: {name} більше не повторюватиметься. Календар тихенько видихнув.",
+   "{name} видалено, {sir}. У день оплати я більше не покашлюватиму.",
+   "{name} викреслено з постійних платежів. Ваше майбутнє «я» чемно дякує, {sir}."
   ],
   "uk.regular_shrunk": [
    "«{name}» тепер коштує {amount}, {sir}. Рідкісна приємність.",
@@ -4228,6 +5088,39 @@
    "На {percent}% менше порівняно з {previous}, {sir}. Я начистив для домівки маленьку медаль.",
    "Мінус {percent}% порівняно з {previous}. Стриманість найвищого ґатунку, {sir}.",
    "На {percent}% менше порівняно з {previous}, {sir}. Гаманець передає найщиріші подяки."
+  ],
+  "uk.sub_cancelled": [
+   "Бачу, {name} скасовано, {sir}. Мудре рішення. Сподіваюся, пов'язка на око тут ні до чого.",
+   "{name}: скасовано. Щомісячний рахунок сумує, {sir}. Я — ні.",
+   "Прощавай, {name}. У нас назавжди залишиться пробний період, {sir}.",
+   "{name}: підписка залишила наш дім, {sir}. Бюджет уже дихає на повні груди.",
+   "Скасовано: {name}. Однією річчю, про яку можна забути, менше, {sir}."
+  ],
+  "uk.tea_black": [
+   "Чорний чай, {sir}. Нарешті запис, який я вітаю обома бровами.",
+   "Чорний чай. Книга записує витрату, {sir}, а я — тріумф цивілізації.",
+   "Чай, {sir}. Справжній чай. Усе інше в цій книзі — лише те, що стається між чашками."
+  ],
+  "uk.tea_fruit": [
+   "Фруктовий чай, {sir}. Я б посперечався, чи це взагалі чай, але не мені судити. О, стривайте. Саме мені.",
+   "Фруктовий чай, {sir}. Тепла фруктова вода з чудовою рекламою. Подам у найкращій чашці й промовчу."
+  ],
+  "uk.tea_green": [
+   "Зелений чай, {sir}. Дуже безтурботно. Воді не можна закипати, та й нам, гадаю, теж.",
+   "Зелений чай, {sir}. Поважаю його, як поважають кузена, що займається йогою на світанку."
+  ],
+  "uk.tea_milk": [
+   "Чорний чай і молоко в одному чеку, {sir}. Перепрошую, мені потрібна хвилинка. Щось потрапило в монокль.",
+   "Чай і молоко разом, {sir}. Що наливаємо першим? Обирайте обережно: я звільнявся й через менше.",
+   "Чорний чай, а до нього молоко, {sir}. Ще одне печиво — і я візьму цей чек у рамку."
+  ],
+  "uk.tip_control": [
+   "Дозвольте згадати, {sir}: я вміщаюся і в Центр керування. Одна кнопка просто із заблокованого екрана — і витрату записано, поки чек іще теплий.",
+   "Є ще швидший шлях, {sir}: кнопка в Центрі керування або на заблокованому екрані. Скажіть, скільки витрачено, і далі у справах. Цілком за бажанням."
+  ],
+  "uk.tip_widget": [
+   "Делікатна пропозиція, {sir}: існує віджет. Один дотик на головному екрані — і я до ваших послуг ще до того, як закипить чайник. Без жодного тиску.",
+   "Ви так сумлінно мені пишете, {sir}, що мушу згадати про віджет. Менше дотиків, та сама підведена брова. Лише за бажання."
   ],
   "uk.tobacco": [
    "{name}, {sir}. Записано в розділ «дим і дзеркала».",

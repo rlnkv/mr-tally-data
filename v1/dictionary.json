@@ -802,7 +802,14 @@
    "épicerie",
    "=marché",
    "hypermarché",
-   "supérette"
+   "supérette",
+   "schwarztee",
+   "grüntee",
+   "früchtetee",
+   "kräutertee",
+   "earl grey",
+   "=чаю",
+   "=чаї"
   ],
   "gifts": [
    "gift",
@@ -1611,76 +1618,95 @@
  ],
  "products": {
   "acrylic colours 12 p pcs": {
-   "category": "recreation"
+   "category": "recreation",
+   "subcategory": "hobbies"
   },
   "actimel kids": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "agri marmelade": {
    "category": "sweets"
   },
   "almighurt erdb kuch": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "alpensalz": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "amazon": {
    "category": "other"
   },
   "apfel gala": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "apfel pink lady": {
    "category": "food",
+   "subcategory": "fruit",
    "tags": [
     "fruits"
    ]
   },
   "apfel pinklady": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "apothecary": {
-   "category": "health"
+   "category": "health",
+   "subcategory": "pharmacy"
   },
   "appel hering tomate": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "apple music": {
-   "category": "subscriptions"
+   "category": "subscriptions",
+   "subcategory": "subscriptions"
   },
   "argeta junior": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "avocado": {
    "category": "food",
+   "subcategory": "fruit",
    "tags": [
     "fruits"
    ]
   },
   "avocado klein st": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "avocado vorger": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "b1o-doppio passo": {
-   "category": "food"
+   "category": "alcohol",
+   "subcategory": "wine"
   },
   "babylove quetsch erd/": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "bakery": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "bananen bio": {
    "category": "food",
+   "subcategory": "fruit",
    "tags": [
     "fruits"
    ]
   },
   "bananen kg": {
    "category": "food",
+   "subcategory": "fruit",
    "tags": [
     "fruits"
    ]
@@ -1690,13 +1716,16 @@
    "place": "eating_out"
   },
   "barilla fusill1 b": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "barilla penne rig": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "basmati reis": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "bastel zubehor": {
    "category": "household"
@@ -1708,16 +1737,20 @@
    "category": "household"
   },
   "bauchscheiben": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "bauernkruste": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "bear fruit rolls": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "beer": {
    "category": "alcohol",
+   "subcategory": "beer",
    "tags": [
     "beer"
    ]
@@ -1735,13 +1768,16 @@
    "category": "household"
   },
   "bio apfel pink": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "bio bananen x": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "bio e baconwür": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "bio e fier ha dha g&g tratben drunchirs": {
    "category": "food"
@@ -1753,205 +1789,254 @@
    "category": "food"
   },
   "bio mini möhren": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "bio äpfel pink": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "bio-eier 0kt 10er": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "bio-eier okt 10er": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "biobb raeucherlachs": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "fish"
    ]
   },
   "biol speisequark 0%": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "bioland knäckebrot": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "bioland zwiebel": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "bjj": {
-   "category": "health",
+   "category": "recreation",
+   "subcategory": "sport",
    "tags": [
     "sport"
    ]
   },
   "blumerkohl st": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "blätterteig": {
    "category": "food"
   },
   "bo-kaiserbroetchen 1st": {
-   "category": "snacks"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "books": {
-   "category": "recreation",
+   "category": "entertainment",
+   "subcategory": "books",
    "tags": [
     "books"
    ]
   },
   "bread": {
    "category": "food",
+   "subcategory": "bread_bakery",
    "tags": [
     "bread"
    ]
   },
   "broccol1 st": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "brot ciabatta": {
    "category": "food",
+   "subcategory": "bread_bakery",
    "tags": [
     "bread"
    ]
   },
   "brush nylon h-black pcs": {
-   "category": "recreation"
+   "category": "recreation",
+   "subcategory": "hobbies"
   },
   "burrata apulien": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "butlerine brass polish": {
    "category": "household"
   },
   "buttercroissant": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "butterkäse": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "butterkäse [ogt]": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "bvg": {
-   "category": "transport"
+   "category": "transport",
+   "subcategory": "public_transport"
   },
   "bärenm h-m1lch 1 5": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "bärenm h-mi1ch 1 5": {
-   "category": "alcohol"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "bärenm h-milch 3 5": {
    "category": "food",
+   "subcategory": "dairy_eggs",
    "tags": [
     "milk"
    ]
   },
   "bärenn h-mi1ch 3 5": {
    "category": "food",
+   "subcategory": "dairy_eggs",
    "tags": [
     "milk"
    ]
   },
   "cafe": {
    "category": "food",
-   "place": "eating_out"
+   "place": "eating_out",
+   "subcategory": "cafe"
   },
   "caffee": {
    "category": "food",
-   "place": "groceries"
+   "place": "groceries",
+   "subcategory": "drinks"
   },
   "champignon": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "champignon w": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "chateau bel airg": {
-   "category": "alcohol"
+   "category": "alcohol",
+   "subcategory": "wine"
   },
   "claude": {
    "category": "subscriptions",
+   "subcategory": "subscriptions",
    "tags": [
     "ai"
    ]
   },
   "clementinen": {
    "category": "food",
+   "subcategory": "fruit",
    "tags": [
     "fruits"
    ]
   },
   "coffee": {
    "category": "food",
-   "place": "groceries"
+   "place": "groceries",
+   "subcategory": "drinks"
   },
   "corny erdb joghurt": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "corny free banane": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "corny schoko-bana": {
    "category": "food",
+   "subcategory": "snacks",
    "tags": [
     "kids"
    ]
   },
   "cranberries getrock": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "credit": {
    "category": "commitments"
   },
   "crunchips oriental": {
    "category": "snacks",
+   "subcategory": "snacks",
    "tags": [
     "chips"
    ]
   },
   "danone fruchtzwerg": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "danone fruchtzwerge": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "danone fruchtzwerge pecorino romano": {
    "category": "food"
   },
   "deko-artikel": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "home_decor"
   },
   "deko-hanger": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "home_decor"
   },
   "dekorative artikel": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "home_decor"
   },
   "del1 sardellenf11": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "dinner": {
    "category": "food"
   },
   "disney+": {
-   "category": "subscriptions"
+   "category": "subscriptions",
+   "subcategory": "subscriptions"
   },
   "dmbio bulgur": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "dmbio mangostücke gefrier": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "dop pas prim 0 751": {
    "category": "alcohol",
+   "subcategory": "wine",
    "tags": [
     "wine"
    ]
   },
   "doppio rosso 0 751 cementino m batt x": {
    "category": "alcohol",
+   "subcategory": "wine",
    "tags": [
     "wine"
    ]
@@ -1963,7 +2048,9 @@
    ]
   },
   "döner": {
-   "category": "food"
+   "category": "food",
+   "place": "eating_out",
+   "subcategory": "fast_food"
   },
   "e eter bdh": {
    "category": "alcohol"
@@ -1972,22 +2059,26 @@
    "category": "food"
   },
   "ebelin wattepads 140st": {
-   "category": "other"
+   "category": "beauty",
+   "subcategory": "cosmetics"
   },
   "edeka fromm": {
    "category": "food"
   },
   "eetangsnack knusprig original tao kae noieirdr": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "ehr alm wentg süss": {
    "category": "food"
   },
   "ehr almi kiwi/sta": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "ehr almi trend": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "ehr grand dessert": {
    "category": "food"
@@ -1996,28 +2087,34 @@
    "category": "food"
   },
   "ehrmann erdbeere": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "ehrmann kirsche": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "ehrmann pfirsich": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "eier bodenhaltung": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "eigenant": {
    "category": "other"
   },
   "eisbergsalat": {
    "category": "food",
+   "subcategory": "vegetables",
    "tags": [
     "vegetables"
    ]
   },
   "electricity": {
-   "category": "commitments"
+   "category": "commitments",
+   "subcategory": "energy"
   },
   "elmex sensitive prof rep&prev": {
    "category": "health"
@@ -2032,19 +2129,23 @@
    "category": "snacks"
   },
   "fin cheddar mix": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "finish": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "cleaning"
   },
   "finn crisp": {
    "category": "snacks"
   },
   "finn crisp snacks": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "flavor bomb mango": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "fron mini berliner": {
    "category": "snacks"
@@ -2053,97 +2154,116 @@
    "category": "snacks"
   },
   "fuchs knoblauch": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "funny frischchips": {
    "category": "snacks",
+   "subcategory": "snacks",
    "tags": [
     "chips"
    ]
   },
   "funny-fr chipsfri": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "funny-fr kess bbq": {
    "category": "snacks",
+   "subcategory": "snacks",
    "tags": [
     "chips"
    ]
   },
   "g&g avocados": {
    "category": "food",
+   "subcategory": "fruit",
    "tags": [
     "fruits"
    ]
   },
   "g&g brokkoli": {
    "category": "food",
+   "subcategory": "vegetables",
    "tags": [
     "vegetables"
    ]
   },
   "g&g clementinen": {
    "category": "food",
+   "subcategory": "fruit",
    "tags": [
     "fruits"
    ]
   },
   "g&g gehäckstangen": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "g&g getäckstangen": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "g&g kaffeefilter": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "kitchen"
   },
   "g&g knusperdinos": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "g&g nørv wei käse": {
    "category": "food",
+   "subcategory": "dairy_eggs",
    "tags": [
     "cheese"
    ]
   },
   "g&g puten-hackfle": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "meat"
    ]
   },
   "g&g räucherlachs": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "fish"
    ]
   },
   "g&g tatelessig": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "g&g trauben": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "gafts": {
    "category": "other"
   },
   "geflügel mortadella": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "gehackte tomaten": {
    "category": "food"
   },
   "ger christ rose": {
    "category": "alcohol",
+   "subcategory": "wine",
    "tags": [
     "wine"
    ]
   },
   "ger christ rot": {
    "category": "alcohol",
+   "subcategory": "wine",
    "tags": [
     "wine"
    ]
@@ -2152,13 +2272,15 @@
    "category": "household"
   },
   "geschirrschwamm kokos 2st": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "cleaning"
   },
   "gewürz spekulatius philadelphia natur sizzle sticks": {
    "category": "snacks"
   },
   "gifflar van roe": {
-   "category": "alcohol"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "gift": {
    "category": "gifts"
@@ -2167,10 +2289,12 @@
    "category": "food"
   },
   "gratinkäse ger light": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "griltrippe v s": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "meat"
    ]
@@ -2179,64 +2303,79 @@
    "category": "food"
   },
   "gruener tee": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "drinks"
   },
   "gugelhupf marmor": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "gurken": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "gym membership": {
-   "category": "recreation"
+   "category": "recreation",
+   "subcategory": "sport"
   },
   "h-kochsahne 12%": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "h-milch 3 5%": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "ha sammy sandwich": {
    "category": "food"
   },
   "hackfleisch gem": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "meat"
    ]
   },
   "har kinder-party": {
    "category": "sweets",
+   "subcategory": "sweets",
    "tags": [
     "kids"
    ]
   },
   "hari sau 6+r sort ab": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "haribo balla stixx": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "haribo berries": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "haribo pfirsiche": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "haribo tropifrutti": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "haribo wassermelo weih kochsahne": {
    "category": "sweets"
   },
   "haribtropifruttiminis1606": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "haus 9ci": {
    "category": "gifts"
   },
   "hausbrot": {
    "category": "food",
+   "subcategory": "bread_bakery",
    "tags": [
     "bread"
    ]
@@ -2251,7 +2390,8 @@
    "category": "food"
   },
   "heringsfilet ter": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "herz b 0 zw bag": {
    "category": "health"
@@ -2274,6 +2414,7 @@
   },
   "herz kesselchips": {
    "category": "snacks",
+   "subcategory": "snacks",
    "tags": [
     "chips"
    ]
@@ -2286,81 +2427,105 @@
   },
   "hã flügel xxl": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "meat"
    ]
   },
   "hähnchen-innenfilet": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "hähnchen-unterkeulen": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "icloud": {
-   "category": "subscriptions"
+   "category": "subscriptions",
+   "subcategory": "subscriptions"
   },
   "instant misosuppe wakame 8er": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant reisnudein tom yum cre amy mama55 075208": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant reisnudeln tom yum cre": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant reisnudeln tom yum cre amy55gmama1995(9*6)": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant reisnudeln tom yum cre amy55maa5080": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudein gedünstes ri naffeisch55gmama 450 pefp90r": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudein gedünstes ri ndfleisch \"mama\" t4t4 5*$)": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudein gedünstes ri ndfleisch55gmamam": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudein huhn mama": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudein hutin mama": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudeln gedünstes ri ncfleisch \"mama\" 44t9 5 18* 6)": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudeln gedünstes ri ndfieisch \"mama\" 454 51": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudeln gedünstes ri ndfleisch \"mama\" 4045 (e": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudeln gedünstes ri ndfleisch \"mama\" t5t9 518": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "instant-reisnudeln huhn mama": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "internet": {
-   "category": "commitments"
+   "category": "commitments",
+   "subcategory": "internet_phone"
   },
   "k käsewürstchen": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "meat"
    ]
   },
   "k räucher lachs": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "k saure sahne": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "k tortillas weizen": {
    "category": "food",
+   "subcategory": "bread_bakery",
    "tags": [
     "bread"
    ]
@@ -2369,52 +2534,65 @@
    "category": "other"
   },
   "k-bio eier": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "kaki/sharon": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "kartoffeln": {
    "category": "food",
+   "subcategory": "vegetables",
    "tags": [
     "vegetables"
    ]
   },
   "kasseler nacken": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "katenschinken gewürf": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "kbb lachsfi": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "fish"
    ]
   },
   "kbio lachsf": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "kbio lachsfi": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "kbio lim saftkonz": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "kellerbier": {
    "category": "alcohol",
+   "subcategory": "beer",
    "tags": [
     "beer"
    ]
   },
   "kerrygold ir butter": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "kettle chips": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "kgold gr ol1venö]": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "kids clothes": {
    "category": "clothes",
@@ -2423,40 +2601,50 @@
    ]
   },
   "kilkenny 1 pfand bio lam weisse": {
-   "category": "alcohol"
+   "category": "alcohol",
+   "subcategory": "beer"
   },
   "kim nori gewürzt bbq 'kc": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "snacks"
   },
   "kinder bueno white": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "kinder country": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "kinder joy": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "kinder riegel": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "kinder riegel 10": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "kinder-party haribo tropi fru": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "kindergarten": {
    "category": "commitments"
   },
   "kinderjoy": {
    "category": "sweets",
+   "subcategory": "sweets",
    "tags": [
     "kids"
    ]
   },
   "king prawns": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "kita": {
    "category": "commitments",
@@ -2464,6 +2652,7 @@
   },
   "kiwi": {
    "category": "food",
+   "subcategory": "fruit",
    "tags": [
     "fruits"
    ]
@@ -2472,10 +2661,12 @@
    "category": "household"
   },
   "klc basmati reis": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "klc emmen ger": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "klc geh tomaten": {
    "category": "food",
@@ -2487,31 +2678,38 @@
    "category": "food"
   },
   "klc küchentücher": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "kitchen"
   },
   "klc matjesfilet": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "fish"
    ]
   },
   "klc rohrzucker br": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "klc schinkenwürfel": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "meat"
    ]
   },
   "klc sonnenblumenöl": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "klc thun olivenöl": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "klcmatjesfilet": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "klebeband streudeko": {
    "category": "household"
@@ -2521,47 +2719,57 @@
    "place": "groceries"
   },
   "kn fix spagh carb": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "knoblauch": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "kntorti wr highprot": {
    "category": "snacks"
   },
   "knusperdinos": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "koch-sahne 15% 2 stk paprika geraeuch": {
-   "category": "household"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "koriander gem knorr fix carbo pico-balla weiss": {
    "category": "food"
   },
   "kpur h brustfilet": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "meat"
    ]
   },
   "kpur h minutensch": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "kr thyroxin 125": {
    "category": "health",
-   "place": "other"
+   "place": "other",
+   "subcategory": "pharmacy"
   },
   "kuerbis hokkaido x": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "kunstblume": {
-   "category": "other"
+   "category": "household",
+   "subcategory": "home_decor"
   },
   "käsestäbchen": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "käsestäbchen h-kochsahne 12% a> 0 59 х": {
    "category": "food"
@@ -2571,30 +2779,36 @@
   },
   "lachsf1let": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "fish"
    ]
   },
   "lachsfilet": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "landliebe joghurt": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "lays kräuterbutter": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "snacks"
   },
   "lerea yellow": {
    "category": "tobacco"
   },
   "lo passo d s 0 751": {
    "category": "alcohol",
+   "subcategory": "wine",
    "tags": [
     "wine"
    ]
   },
   "ma fix past funghi": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "mac cheese": {
    "category": "snacks"
@@ -2603,32 +2817,40 @@
    "category": "food"
   },
   "maggi jägersauce": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "malbec mendonza": {
-   "category": "food"
+   "category": "alcohol",
+   "subcategory": "wine"
   },
   "malz-mehrkombrot": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "mango": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "mangos": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "mars mixed minis": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "mcdonalds": {
    "category": "food",
-   "place": "eating_out"
+   "place": "eating_out",
+   "subcategory": "fast_food"
   },
   "milkanamilkanafssahne1906": {
    "category": "food"
   },
   "mini gurken": {
    "category": "food",
+   "subcategory": "vegetables",
    "tags": [
     "vegetables"
    ]
@@ -2637,22 +2859,27 @@
    "category": "snacks"
   },
   "morbier adc": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "movie": {
-   "category": "entertainment"
+   "category": "entertainment",
+   "subcategory": "events_cinema"
   },
   "mr. tally's own marmalade": {
    "category": "food"
   },
   "ms dornfel 0 751": {
-   "category": "food"
+   "category": "alcohol",
+   "subcategory": "wine"
   },
   "museum": {
-   "category": "entertainment"
+   "category": "entertainment",
+   "subcategory": "events_cinema"
   },
   "möhren bioland": {
    "category": "food",
+   "subcategory": "vegetables",
    "tags": [
     "vegetables"
    ]
@@ -2665,54 +2892,65 @@
   },
   "nessmer earl grey": {
    "category": "food",
+   "subcategory": "drinks",
    "tags": [
     "tea"
    ]
   },
   "netflix": {
-   "category": "subscriptions"
+   "category": "subscriptions",
+   "subcategory": "subscriptions"
   },
   "neuz schwarzb": {
-   "category": "alcohol"
+   "category": "alcohol",
+   "subcategory": "beer"
   },
   "nk mat kimchi in dose ch ongga fs#/2rf2 585": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "nk mat kimchi jongga f": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "nk mat kimchi vegan in dose 30 og jonggasfe*e*ioor": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "novantaceppi": {
    "category": "snacks"
   },
   "nutella croissant": {
-   "category": "sweets",
+   "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "oetk die ofenfris": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "oetk oferfrische": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "oetker ristorante detker bistorante": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "ofenfr schi-ananas": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
@@ -2724,19 +2962,20 @@
    "category": "household"
   },
   "paprika rot": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "paulaner": {
-   "category": "alcohol"
+   "category": "alcohol",
+   "subcategory": "beer"
   },
   "pecorino romano": {
-   "category": "alcohol",
-   "tags": [
-    "wine"
-   ]
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "pelmeni pute": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
@@ -2771,123 +3010,150 @@
   },
   "puten hackfleisch sie sparen 20% oder 0 56 eur!": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "meat"
    ]
   },
   "pökelbraten": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "qs putenhackfl gew": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "restaurant": {
-   "category": "food"
+   "category": "food",
+   "place": "eating_out",
+   "subcategory": "restaurant"
   },
   "rg birne pfl br": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "ristor fungi": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "ristor salame": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "ristor speciale": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "ristorante pizzasal": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "romatomaten": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "rorax rohrfrei": {
-   "category": "food",
-   "tags": [
-    "meat"
-   ]
+   "category": "household",
+   "subcategory": "cleaning"
   },
   "s-schaelripvacca1kgqs": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "s6 ofenbackfisch": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "sch nuggetz herzh": {
-   "category": "snacks",
+   "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "schweinefilet vac": {
-   "category": "alcohol"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "schäf dinkelbrot": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "schäf dlinkelbrot": {
    "category": "food",
+   "subcategory": "bread_bakery",
    "tags": [
     "bread"
    ]
   },
   "seeb wa inusskerne": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "seeberger cranberr": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "serrano schinken": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "sizzle sticks": {
-   "category": "snacks"
+   "category": "snacks",
+   "subcategory": "snacks"
   },
   "snackgurken": {
-   "category": "snacks"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "sojasauce kikkoman (pet)": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "speisekartoffeln": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "spielwaren": {
    "category": "other"
   },
   "spreew gew gurken": {
-   "category": "snacks"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "sprotten pf zitr 0": {
-   "category": "alcohol"
+   "category": "food",
+   "subcategory": "meat_fish"
   },
   "stickerset": {
    "category": "other"
   },
   "stretched can-white pcs": {
-   "category": "recreation"
+   "category": "recreation",
+   "subcategory": "hobbies"
   },
   "streudeko": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "home_decor"
   },
   "suesskartoffeln": {
    "category": "food",
+   "subcategory": "vegetables",
    "tags": [
     "vegetables"
    ]
@@ -2897,6 +3163,7 @@
   },
   "suss-sauer-sauce lkk": {
    "category": "food",
+   "subcategory": "pantry",
    "tags": [
     "sauce"
    ]
@@ -2908,13 +3175,16 @@
    "category": "tobacco"
   },
   "tallywick shortbread": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "teek hagebutte50er": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "drinks"
   },
   "telekom": {
-   "category": "commitments"
+   "category": "commitments",
+   "subcategory": "internet_phone"
   },
   "terea \"ellow": {
    "category": "tobacco"
@@ -2924,6 +3194,7 @@
   },
   "thunfischsteak sonn": {
    "category": "food",
+   "subcategory": "meat_fish",
    "tags": [
     "fish"
    ]
@@ -2935,16 +3206,20 @@
    "category": "other"
   },
   "toilettenpapier": {
-   "category": "household"
+   "category": "household",
+   "subcategory": "toiletries"
   },
   "tomaten mix": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "vegetables"
   },
   "tortilla wraps weiz": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "bread_bakery"
   },
   "tortilla wraps welz": {
    "category": "food",
+   "subcategory": "bread_bakery",
    "tags": [
     "bread"
    ]
@@ -2957,21 +3232,25 @@
   },
   "tradizion salame": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "tradizion speciale": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "trolli flavor bomb": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "trolli glotzer": {
    "category": "sweets",
+   "subcategory": "sweets",
    "tags": [
     "kids"
    ]
@@ -2981,24 +3260,29 @@
   },
   "wagner st -pizza": {
    "category": "food",
+   "subcategory": "frozen",
    "tags": [
     "frozen"
    ]
   },
   "watercolor br-nature pcs": {
-   "category": "recreation"
+   "category": "recreation",
+   "subcategory": "hobbies"
   },
   "weico kinderpunsch": {
    "category": "food",
+   "subcategory": "drinks",
    "tags": [
     "kids"
    ]
   },
   "weih kochcreme": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "weih kochsahne": {
    "category": "food",
+   "subcategory": "dairy_eggs",
    "tags": [
     "milk"
    ]
@@ -3008,40 +3292,48 @@
   },
   "wein-genuss": {
    "category": "alcohol",
+   "subcategory": "wine",
    "tags": [
     "wine"
    ]
   },
   "wein-genuss 0 751": {
-   "category": "alcohol"
+   "category": "alcohol",
+   "subcategory": "wine"
   },
   "weinahtsmarkt": {
    "category": "entertainment",
    "place": "eating_out"
   },
   "weth h-milch 1 5": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "dairy_eggs"
   },
   "wine": {
    "category": "alcohol",
+   "subcategory": "wine",
    "tags": [
     "wine"
    ]
   },
   "xxx-fairtrade bio ba x 1 99 euk/kg": {
-   "category": "household"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "zentis konfitüre": {
    "category": "sweets"
   },
   "zeus griec 01iv oe": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "pantry"
   },
   "zimtschnecke": {
-   "category": "sweets"
+   "category": "sweets",
+   "subcategory": "sweets"
   },
   "zitronen": {
-   "category": "food"
+   "category": "food",
+   "subcategory": "fruit"
   },
   "zuckers milschshoko": {
    "category": "food"
@@ -3051,6 +3343,7 @@
   },
   "zwiebeln rot": {
    "category": "food",
+   "subcategory": "vegetables",
    "tags": [
     "vegetables"
    ]
@@ -3060,10 +3353,13 @@
    "place": "eating_out"
   },
   "кафе": {
-   "category": "food"
+   "category": "food",
+   "place": "eating_out",
+   "subcategory": "cafe"
   },
   "концерт": {
-   "category": "entertainment"
+   "category": "entertainment",
+   "subcategory": "events_cinema"
   },
   "мiwзtя mozzarella ger": {
    "category": "food"
@@ -3073,7 +3369,8 @@
    "place": "eating_out"
   },
   "оренда": {
-   "category": "commitments"
+   "category": "commitments",
+   "subcategory": "rent"
   },
   "пʼяна вишня": {
    "category": "sweets"
@@ -3097,7 +3394,8 @@
    "category": "commitments"
   },
   "страховка": {
-   "category": "commitments"
+   "category": "commitments",
+   "subcategory": "insurance"
   },
   "туалет": {
    "category": "other"
@@ -3131,7 +3429,9 @@
     "bière",
     "biere",
     "corona",
-    "heineken"
+    "heineken",
+    "bira",
+    "بيرة"
    ],
    "spirits": [
     "vodka",
@@ -3159,7 +3459,12 @@
     "licor",
     "orujo",
     "rhum",
-    "pastis"
+    "pastis",
+    "горілка",
+    "виски",
+    "rakı",
+    "votka",
+    "viski"
    ],
    "wine": [
     "wine",
@@ -3182,7 +3487,9 @@
     "=vin",
     "=vins",
     "crémant",
-    "aperol"
+    "aperol",
+    "şarap",
+    "نبيذ"
    ]
   },
   "beauty": {
@@ -3538,7 +3845,12 @@
     "bollería",
     "=pain",
     "boulangerie",
-    "brioche"
+    "brioche",
+    "ekmek",
+    "خبز",
+    "الخبز",
+    "panecillo",
+    "viennoiserie"
    ],
    "cafe": [
     "coffee",
@@ -3586,7 +3898,7 @@
     "yogurt",
     "yoghurt",
     "=egg",
-    "=eggs",
+    "eggs",
     "cream",
     "mozzarella",
     "cheddar",
@@ -3599,7 +3911,7 @@
     "milch",
     "käse",
     "joghurt",
-    "=eier",
+    "eier",
     "=ei",
     "sahne",
     "schmand",
@@ -3629,12 +3941,12 @@
     "huevo",
     "=nata",
     "cuajada",
-    "=lait",
+    "lait",
     "fromage",
     "beurre",
     "yaourt",
-    "=œuf",
-    "=oeuf",
+    "œuf",
+    "oeuf",
     "=œufs",
     "=oeufs",
     "crème",
@@ -3645,7 +3957,25 @@
     "fruchtjoghurt",
     "fruit yogurt",
     "яйце кур",
-    "яйця кур"
+    "яйця кур",
+    "яйце",
+    "=süt",
+    "peynir",
+    "tereyağı",
+    "yumurta",
+    "yoğurt",
+    "حليب",
+    "جبن",
+    "جبنة",
+    "زبدة",
+    "بيض",
+    "البيض",
+    "لبن",
+    "اللبن",
+    "زبادي",
+    "لبنة",
+    "=сыр",
+    "fromagerie"
    ],
    "drinks": [
     "water",
@@ -3664,7 +3994,7 @@
     "energy drink",
     "red bull",
     "wasser",
-    "=saft",
+    "saft",
     "apfelsaft",
     "orangensaft",
     "limo",
@@ -3680,13 +4010,13 @@
     "сік",
     "лимонад",
     "=чай",
-    "=кава",
+    "кава",
     "кава мелена",
     "=кави",
     "квас",
     "компот",
     "=agua",
-    "=zumo",
+    "zumo",
     "refresco",
     "=té",
     "=café",
@@ -3702,7 +4032,24 @@
     "traubensaft",
     "jugo",
     "jus de",
-    "jus d'"
+    "jus d'",
+    "meyve suyu",
+    "kahve",
+    "=çay",
+    "=su",
+    "عصير",
+    "ماء",
+    "مياه",
+    "قهوة",
+    "شاي",
+    "الشاي",
+    "schwarztee",
+    "grüntee",
+    "früchtetee",
+    "kräutertee",
+    "earl grey",
+    "=чаю",
+    "=чаї"
    ],
    "fast_food": [
     "mcdonald",
@@ -3841,7 +4188,7 @@
     "platano",
     "naranja",
     "=uva",
-    "=uvas",
+    "uvas",
     "limón",
     "limon",
     "aguacate",
@@ -3870,7 +4217,20 @@
     "cerise",
     "pastèque",
     "clémentine",
-    "abricot"
+    "abricot",
+    "meyve",
+    "elma",
+    "=muz",
+    "portakal",
+    "üzüm",
+    "تفاح",
+    "موز",
+    "الموز",
+    "برتقال",
+    "عنب",
+    "العنب",
+    "ليمون",
+    "فواكه"
    ],
    "meat_fish": [
     "meat",
@@ -3920,7 +4280,7 @@
     "яловичин",
     "говядин",
     "свинин",
-    "=свин",
+    "свин",
     "ковбас",
     "колбас",
     "шинк",
@@ -3957,8 +4317,8 @@
     "marisco",
     "viande",
     "poulet",
-    "=bœuf",
-    "=boeuf",
+    "bœuf",
+    "boeuf",
     "=porc",
     "dinde",
     "saucisse",
@@ -3966,13 +4326,34 @@
     "lardon",
     "poisson",
     "saumon",
-    "=thon",
+    "thon",
     "crevette",
     "steak haché",
     "escalope pollo",
     "schnitzel",
     "escalope",
-    "albóndiga"
+    "albóndiga",
+    "курица",
+    "tavuk",
+    "=dana",
+    "kıyma",
+    "sucuk",
+    "salam",
+    "balık",
+    "دجاج",
+    "فروج",
+    "لحم",
+    "اللحم",
+    "لحمة",
+    "سمك",
+    "السمك",
+    "albóndigas",
+    "albondigas",
+    "medallón",
+    "medallon",
+    "sardina",
+    "boucherie",
+    "poissonnerie"
    ],
    "pantry": [
     "rice",
@@ -4056,7 +4437,7 @@
     "aceite",
     "vinagre",
     "avena",
-    "=miel",
+    "miel",
     "mermelada",
     "mostaza",
     "mayonesa",
@@ -4094,7 +4475,42 @@
     "black pepper",
     "pfeffer",
     "pimienta",
-    "poivre"
+    "poivre",
+    "сахар",
+    "pirinç",
+    "makarna",
+    "=tuz",
+    "=yağ",
+    "ketçap",
+    "=bal",
+    "mercimek",
+    "bulgur",
+    "zeytin",
+    "رز",
+    "الرز",
+    "أرز",
+    "الأرز",
+    "معكرونة",
+    "طحين",
+    "سكر",
+    "السكر",
+    "ملح",
+    "الملح",
+    "زيت",
+    "الزيت",
+    "كاتشب",
+    "عسل",
+    "العسل",
+    "عدس",
+    "العدس",
+    "حمص",
+    "الحمص",
+    "برغل",
+    "زيتون",
+    "cereales",
+    "lentejas",
+    "garbanzos",
+    "lentilles"
    ],
    "restaurant": [
     "restaurant",
@@ -4163,13 +4579,32 @@
     "frutos secos",
     "palomitas",
     "cacahuete",
-    "=pipas",
+    "pipas",
     "patatas fritas",
     "picoteo",
     "aperitivo",
     "cacahuète",
     "pop-corn",
-    "apéritif"
+    "apéritif",
+    "salzstangen",
+    "чипси",
+    "=cips",
+    "kuruyemiş",
+    "fıstık",
+    "çerez",
+    "kraker",
+    "snack",
+    "شيبس",
+    "مكسرات",
+    "فستق",
+    "بزر",
+    "تسالي",
+    "بوشار",
+    "сухарик",
+    "kartoffelchips",
+    "çekirdek",
+    "فشار",
+    "patatas fritas de bolsa"
    ],
    "sweets": [
     "sweets",
@@ -4222,7 +4657,43 @@
     "confiserie",
     "macaron",
     "gaufre",
-    "schokoladenkeks"
+    "schokoladenkeks",
+    "آيس كريم",
+    "печиво",
+    "морозиво",
+    "тістечк",
+    "çikolata",
+    "=şeker",
+    "=kek",
+    "kurabiye",
+    "bisküvi",
+    "dondurma",
+    "lokum",
+    "baklava",
+    "gofret",
+    "شوكولا",
+    "شوكولاتة",
+    "سكاكر",
+    "حلوى",
+    "بسكويت",
+    "بوظة",
+    "كنافة",
+    "معمول",
+    "بقلاوة",
+    "roshen",
+    "eiscreme",
+    "berliner",
+    "süßigkeiten",
+    "tatlı",
+    "كيك",
+    "كعكة",
+    "حلويات",
+    "tarta",
+    "churros",
+    "caramelos",
+    "dulces",
+    "bonbons",
+    "macarons"
    ],
    "vegetables": [
     "vegetable",
@@ -4349,7 +4820,36 @@
     "poireau",
     "radis",
     "haricot",
-    "endive"
+    "endive",
+    "pilz",
+    "огір",
+    "domates",
+    "patates",
+    "soğan",
+    "havuç",
+    "lahana",
+    "sebze",
+    "salatalık",
+    "biber",
+    "mantar",
+    "طماطم",
+    "بندورة",
+    "بطاطا",
+    "بطاطس",
+    "بصل",
+    "البصل",
+    "جزر",
+    "الجزر",
+    "ملفوف",
+    "خضار",
+    "خيار",
+    "فلفل",
+    "فطر",
+    "repollo",
+    "legume",
+    "salata",
+    "سلطة",
+    "ensalada"
    ]
   },
   "health": {

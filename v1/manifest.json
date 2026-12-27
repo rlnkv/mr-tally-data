@@ -2,19 +2,19 @@
  "_copyright": "© 2026 Oleksii Ralnikov. All rights reserved. Not open data. See LICENSE.md",
  "files": {
   "category-words-off.json": {
-   "bytes": 46418,
-   "sha256": "727f091d6a279502d46a20f0f841fef3ff52c1d64703d96b7c4ba4de83aba254",
-   "version": 2
+   "bytes": 46402,
+   "sha256": "c842f8621f21b136d97721c9e85190ba5f5d1e8898efffc0d6e34b71c69c2341",
+   "version": 3
   },
   "dictionary.json": {
-   "bytes": 75492,
-   "sha256": "f96d64af67ffa200d993ad9df942cfcc7386337e88f3116033f5de87a0dda13d",
-   "version": 20
+   "bytes": 87600,
+   "sha256": "262c5841a631702ce100d4df1c0ca7a6dabc796f5b65e16d1889054dfb17bb98",
+   "version": 22
   },
   "phrases.json": {
-   "bytes": 278404,
-   "sha256": "ee6106807aa14e8282f0ebb49f7896a4a4940839c7e45148ee3d24761d1bb6a0",
-   "version": 32
+   "bytes": 346350,
+   "sha256": "dc63d20479bb34e91116e2d94ef322ffa92d11de2c13d0895f502a2903cd4fca",
+   "version": 37
   },
   "receipt-rules.json": {
    "bytes": 18059,
